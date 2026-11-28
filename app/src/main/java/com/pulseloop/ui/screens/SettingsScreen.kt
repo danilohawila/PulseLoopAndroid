@@ -79,6 +79,8 @@ fun SettingsScreen(
         CoachProviderMode.USER_GEMINI_KEY -> providerStore.geminiModel
         CoachProviderMode.USER_OPENROUTER_KEY -> providerStore.openRouterModel
         CoachProviderMode.USER_MINIMAX_KEY -> providerStore.minimaxModel
+        CoachProviderMode.USER_OPENCODE_KEY -> providerStore.openCodeModel
+        CoachProviderMode.USER_OPENCODE_GO_KEY -> providerStore.openCodeGoModel
         // Local: the model name, or just "Local" for a server (llama.cpp) that ignores the field.
         CoachProviderMode.LOCAL_OPENAI_COMPAT ->
             providerStore.localModel.ifBlank { stringResource(R.string.coach_local_short) }

@@ -13,6 +13,8 @@ enum class CoachProviderMode(val rawValue: String, val label: String) {
     USER_GEMINI_KEY("userGeminiKey", "Gemini (your key)"),
     USER_OPENROUTER_KEY("userOpenRouterKey", "OpenRouter (your key)"),
     USER_MINIMAX_KEY("userMiniMaxKey", "MiniMax (your key)"),
+    USER_OPENCODE_KEY("userOpenCodeKey", "OpenCode Console (your key)"),
+    USER_OPENCODE_GO_KEY("userOpenCodeGoKey", "OpenCode Go (your key)"),
     /** Any OpenAI-Chat-Completions-compatible server the user runs themselves — Ollama,
      *  llama.cpp, vLLM, SGLang, LM Studio. The API key is optional here; the readiness sentinel
      *  is the base URL. See `docs/local-llm-coach.md`. */
@@ -41,6 +43,10 @@ data class CoachProviderSettings(
     val openRouterModel: String = OpenRouterModel.DEFAULT.slug,
     /** MiniMax model slug (see [MiniMaxModel] presets). */
     val minimaxModel: String = MiniMaxModel.DEFAULT.slug,
+    /** OpenCode Console model slug (see [OpenCodeConsoleModel] presets). */
+    val openCodeModel: String = OpenCodeConsoleModel.DEFAULT.slug,
+    /** OpenCode Go model slug (see [OpenCodeGoModel] presets). */
+    val openCodeGoModel: String = OpenCodeGoModel.DEFAULT.slug,
     /** OpenRouter-only: route only through providers that don't log/train on
      *  prompts (sends `provider.data_collection = "deny"`). */
     val orPrivacyRouting: Boolean = false,
@@ -77,6 +83,14 @@ data class CoachProviderSettings(
      *  the stored slug is blank. */
     val resolvedMinimaxModel: String
         get() = minimaxModel.trim().ifEmpty { MiniMaxModel.DEFAULT.slug }
+
+    /** The OpenCode Console model slug to use; falls back to the default preset only when blank. */
+    val resolvedOpenCodeModel: String
+        get() = openCodeModel.trim().ifEmpty { OpenCodeConsoleModel.DEFAULT.slug }
+
+    /** The OpenCode Go model slug to use; falls back to the default preset only when blank. */
+    val resolvedOpenCodeGoModel: String
+        get() = openCodeGoModel.trim().ifEmpty { OpenCodeGoModel.DEFAULT.slug }
 
     /** The local base URL with surrounding whitespace gone; blank when unconfigured. There's no
      *  default to fall back to — every engine listens on a different port. */

@@ -76,6 +76,15 @@ object CoachPricingCatalog {
         "minimax-m2.1" to CoachModelPrice(0.30, 0.03, 1.20),
         "minimax-m2.1-highspeed" to CoachModelPrice(0.60, 0.03, 2.40),
         "minimax-m2" to CoachModelPrice(0.30, 0.03, 1.20),
+        // OpenCode Console & Go (native slugs; API also returns exact `usage.cost`).
+        "claude-sonnet-5-5" to CoachModelPrice(2.00, 0.10, 10.00),
+        "claude-opus-5-5" to CoachModelPrice(4.00, 0.20, 20.00),
+        "claude-haiku-5-5" to CoachModelPrice(0.10, 0.01, 0.50),
+        "glm-5.3-flash" to CoachModelPrice(0.15, 0.03, 0.50),
+        "glm-5.3" to CoachModelPrice(1.40, 0.28, 4.40),
+        "kimi-k3.1-pro" to CoachModelPrice(2.00, 0.20, 10.00),
+        "kimi-k3" to CoachModelPrice(0.60, 0.15, 2.50),
+        "deepseek-v4.1-flash" to CoachModelPrice(0.15, 0.003, 0.60),
     )
 
     /** The model strings that always cost $0 (local / scripted). */
