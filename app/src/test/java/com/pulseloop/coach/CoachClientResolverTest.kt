@@ -5,6 +5,7 @@ import com.pulseloop.coach.local.LocalOpenAICompatClient
 import com.pulseloop.coach.minimax.MiniMaxClient
 import com.pulseloop.coach.openai.OpenAIResponse
 import com.pulseloop.coach.openai.ResponsesClient
+import com.pulseloop.coach.opencode.OpenCodeClient
 import com.pulseloop.coach.openrouter.OpenRouterClient
 import org.junit.Assert.*
 import org.junit.Test
@@ -74,6 +75,23 @@ class CoachClientResolverTest {
         )
         assertEquals("mm-key", res.key)
         assertTrue(res.client is MiniMaxClient)
+    }
+
+    @Test
+    fun testOpenCodeModesReturnOpenCodeClient() {
+        val console = CoachClientResolver.resolve(
+            settings(CoachProviderMode.USER_OPENCODE_KEY),
+            openAIKey = "sk", geminiKey = null, openRouterKey = null, openCodeKey = "oc-key",
+        )
+        assertEquals("oc-key", console.key)
+        assertTrue(console.client is OpenCodeClient)
+
+        val go = CoachClientResolver.resolve(
+            settings(CoachProviderMode.USER_OPENCODE_GO_KEY),
+            openAIKey = "sk", geminiKey = null, openRouterKey = null, openCodeGoKey = "go-key",
+        )
+        assertEquals("go-key", go.key)
+        assertTrue(go.client is OpenCodeClient)
     }
 
     @Test
@@ -169,6 +187,10 @@ class CoachClientResolverTest {
             s.copy(providerMode = CoachProviderMode.USER_OPENROUTER_KEY), "gpt-5.4"))
         assertEquals("MiniMax-M2", CoachClientResolver.activeModel(
             s.copy(providerMode = CoachProviderMode.USER_MINIMAX_KEY), "gpt-5.4"))
+        assertEquals(OpenCodeConsoleModel.DEFAULT.slug, CoachClientResolver.activeModel(
+            s.copy(providerMode = CoachProviderMode.USER_OPENCODE_KEY), "gpt-5.4"))
+        assertEquals(OpenCodeGoModel.DEFAULT.slug, CoachClientResolver.activeModel(
+            s.copy(providerMode = CoachProviderMode.USER_OPENCODE_GO_KEY), "gpt-5.4"))
         assertEquals("qwen3:8b", CoachClientResolver.activeModel(
             s.copy(providerMode = CoachProviderMode.LOCAL_OPENAI_COMPAT, localModel = "qwen3:8b"), "gpt-5.4"))
         assertEquals("gpt-5.4", CoachClientResolver.activeModel(
@@ -198,6 +220,26 @@ class CoachClientResolverTest {
     fun testBlankOpenRouterModelFallsBackToDefault() {
         val s = CoachProviderSettings(openRouterModel = "   ")
         assertEquals(OpenRouterModel.DEFAULT.slug, s.resolvedOpenRouterModel)
+    }
+
+    @Test
+    fun testBlankOpenCodeModelsFallBackToDefaults() {
+        val s = CoachProviderSettings(openCodeModel = "  ", openCodeGoModel = "")
+        assertEquals(OpenCodeConsoleModel.DEFAULT.slug, s.resolvedOpenCodeModel)
+        assertEquals(OpenCodeGoModel.DEFAULT.slug, s.resolvedOpenCodeGoModel)
+    }
+
+    @Test
+    fun testOpenCodeMissingKeyYieldsNullSentinelButStillAClient() {
+        for (mode in listOf(CoachProviderMode.USER_OPENCODE_KEY, CoachProviderMode.USER_OPENCODE_GO_KEY)) {
+            val res = CoachClientResolver.resolve(
+                settings(mode),
+                openAIKey = "sk", geminiKey = null, openRouterKey = null,
+                openCodeKey = " ", openCodeGoKey = "",
+            )
+            assertNull(res.key)
+            assertTrue(res.client is OpenCodeClient)
+        }
     }
 
     @Test

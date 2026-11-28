@@ -113,6 +113,48 @@ enum class MiniMaxModel(val slug: String, val blurb: String) {
 }
 
 /**
+ * Curated OpenCode Console (pay-as-you-go) model slugs surfaced in Settings. The live model list
+ * (`GET https://opencode.ai/inference/v1/models`) populates the rest of the catalog.
+ */
+enum class OpenCodeConsoleModel(val slug: String, val blurb: String, val reasoningEfforts: List<ReasoningEffort>) {
+    CLAUDE_SONNET("claude-sonnet-5-5", "Balanced, low hallucination (default)", ReasoningEffort.LOW_TO_MAX),
+    CLAUDE_OPUS("claude-opus-5-5", "Most capable Claude", ReasoningEffort.LOW_TO_MAX),
+    CLAUDE_HAIKU("claude-haiku-5-5", "Fastest, lowest-cost Claude", ReasoningEffort.LOW_TO_MAX),
+    GPT_SOL("gpt-6.1-sol", "OpenAI balanced flagship", ReasoningEffort.LOW_TO_MAX),
+    GPT_LUNA("gpt-6-luna", "Lower cost & latency", listOf(ReasoningEffort.NONE) + ReasoningEffort.LOW_TO_MAX),
+    GEMINI_ARGON("gemini-4-argon", "Multimodal & deep reasoning", ReasoningEffort.COMMON),
+    GEMINI_FLASH("gemini-3.8-flash", "Fast & capable vision", ReasoningEffort.COMMON),
+    GLM("glm-5.3", "Open-weights reasoning, 0-day retention", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX)),
+    DEEPSEEK("deepseek-v4.1-flash", "Fast open reasoning, low cost", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX));
+
+    val label: String get() = slug
+
+    companion object {
+        val DEFAULT = CLAUDE_SONNET
+    }
+}
+
+/**
+ * Curated OpenCode Go (monthly subscription) model slugs surfaced in Settings. The live model list
+ * (`GET https://opencode.ai/inference/go/v1/models`) populates the rest of the catalog.
+ */
+enum class OpenCodeGoModel(val slug: String, val blurb: String, val reasoningEfforts: List<ReasoningEffort>) {
+    GLM("glm-5.3", "Balanced agentic reasoning, 0-day retention (default)", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX)),
+    KIMI_PRO("kimi-k3.1-pro", "Strong coding & reasoning, 0-day retention", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX)),
+    DEEPSEEK("deepseek-v4.1-flash", "Fast open reasoning, high allowance", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX)),
+    GEMINI_ARGON("gemini-4-argon", "Multimodal & deep reasoning", ReasoningEffort.COMMON),
+    CLAUDE_HAIKU("claude-haiku-5-5", "Fastest Claude", ReasoningEffort.LOW_TO_MAX),
+    GPT_LUNA("gpt-6-luna", "Fast OpenAI reasoning", listOf(ReasoningEffort.NONE) + ReasoningEffort.LOW_TO_MAX),
+    GLM_FLASH("glm-5.3-flash", "Fast & lightweight, 0-day retention", listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX));
+
+    val label: String get() = slug
+
+    companion object {
+        val DEFAULT = GLM
+    }
+}
+
+/**
  * Ported from [CoachModel] in CoachSettings.swift.
  * Preset OpenAI model choices. The stored model (`ApiKeyStore.model`) is a free
  * string (so a new model can be typed/served without a code change); these are

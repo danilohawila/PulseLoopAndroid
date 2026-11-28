@@ -51,6 +51,8 @@ import com.pulseloop.coach.config.LocalStructuredOutput
 import com.pulseloop.coach.local.LocalCapabilityProbe
 import com.pulseloop.coach.local.LocalEndpoint
 import com.pulseloop.coach.config.MiniMaxModel
+import com.pulseloop.coach.config.OpenCodeConsoleModel
+import com.pulseloop.coach.config.OpenCodeGoModel
 import com.pulseloop.coach.config.OpenRouterModel
 import com.pulseloop.data.DemoDataSeeder
 import com.pulseloop.data.PulseLoopDatabase
@@ -224,10 +226,68 @@ fun CoachSettingsScreen(onBack: () -> Unit) {
                 // Readiness differs by provider: the local mode is gated by the server address,
                 // not a key, so the old key-only check told a correctly-configured user their
                 // "API key" was missing.
-                val isLocal = providerStore.providerMode == CoachProviderMode.LOCAL_OPENAI_COMPAT
-                val ready = if (isLocal) providerStore.hasLocalBaseUrl else keyStore.apiKey.isNotBlank()
-                val activeModel = if (isLocal) providerStore.localModel.ifBlank { context.getString(R.string.coach_local_server) }
-                    else selectedModel
+                var providerMode by remember { mutableStateOf(providerStore.providerMode) }
+                var geminiKey by remember { mutableStateOf(providerStore.geminiApiKey) }
+                var geminiKeyVisible by remember { mutableStateOf(false) }
+                var orKey by remember { mutableStateOf(providerStore.openRouterApiKey) }
+                var orKeyVisible by remember { mutableStateOf(false) }
+                var minimaxKey by remember { mutableStateOf(providerStore.minimaxApiKey) }
+                var minimaxKeyVisible by remember { mutableStateOf(false) }
+                var ocKey by remember { mutableStateOf(providerStore.openCodeApiKey) }
+                var ocKeyVisible by remember { mutableStateOf(false) }
+                var ocGoKey by remember { mutableStateOf(providerStore.openCodeGoApiKey) }
+                var ocGoKeyVisible by remember { mutableStateOf(false) }
+                var geminiModel by remember { mutableStateOf(providerStore.geminiModel) }
+                var orModel by remember { mutableStateOf(providerStore.openRouterModel) }
+                var minimaxModel by remember { mutableStateOf(providerStore.minimaxModel) }
+                var ocModel by remember { mutableStateOf(providerStore.openCodeModel) }
+                var ocGoModel by remember { mutableStateOf(providerStore.openCodeGoModel) }
+                var orPrivacy by remember { mutableStateOf(providerStore.orPrivacyRouting) }
+                var orSort by remember { mutableStateOf(providerStore.orProviderSort) }
+                var reasoningEffort by remember { mutableStateOf(providerStore.reasoningEffort) }
+                // Bumped on every key save/remove so the model picker refetches the provider's
+                // list with the new key; the key fields' own state changes per keystroke.
+                var keySaves by remember { mutableIntStateOf(0) }
+                // The provider's live model list (CoachModelCatalog), for the Reasoning picker.
+                var liveListing by remember { mutableStateOf<com.pulseloop.coach.config.CoachModelCatalog.Result.Success?>(null) }
+                var imageInput by remember { mutableStateOf(providerStore.imageInputEnabled) }
+                // Local / self-hosted (docs/local-llm-coach.md).
+                var localBaseUrl by remember { mutableStateOf(providerStore.localBaseUrl) }
+                var localKey by remember { mutableStateOf(providerStore.localApiKey) }
+                var localKeyVisible by remember { mutableStateOf(false) }
+                var localModel by remember { mutableStateOf(providerStore.localModel) }
+                var localToolCalling by remember { mutableStateOf(providerStore.localToolCalling) }
+                var localStructured by remember { mutableStateOf(providerStore.localStructuredOutput) }
+                var localMaxTokens by remember { mutableStateOf(providerStore.localMaxTokens.takeIf { it > 0 }?.toString() ?: "") }
+                var localTimeout by remember { mutableStateOf(providerStore.localTimeoutSeconds.toString()) }
+                // Discovered via GET /v1/models; advisory, the typed slug always wins.
+                var localDiscovered by remember { mutableStateOf<List<String>>(emptyList()) }
+                var localProbeBusy by remember { mutableStateOf(false) }
+                var localProbeResult by remember { mutableStateOf<String?>(null) }
+                var localProbeNotes by remember { mutableStateOf<List<String>>(emptyList()) }
+                var localProbeOk by remember { mutableStateOf(false) }
+
+                val isLocal = providerMode == CoachProviderMode.LOCAL_OPENAI_COMPAT
+                val ready = keySaves.let {
+                    when (providerMode) {
+                        CoachProviderMode.USER_GEMINI_KEY -> providerStore.hasGeminiKey
+                        CoachProviderMode.USER_OPENROUTER_KEY -> providerStore.hasOpenRouterKey
+                        CoachProviderMode.USER_MINIMAX_KEY -> providerStore.hasMinimaxKey
+                        CoachProviderMode.USER_OPENCODE_KEY -> providerStore.hasOpenCodeKey
+                        CoachProviderMode.USER_OPENCODE_GO_KEY -> providerStore.hasOpenCodeGoKey
+                        CoachProviderMode.LOCAL_OPENAI_COMPAT -> localBaseUrl.isNotBlank()
+                        else -> keyStore.apiKey.isNotBlank()
+                    }
+                }
+                val activeModel = when (providerMode) {
+                    CoachProviderMode.USER_GEMINI_KEY -> geminiModel
+                    CoachProviderMode.USER_OPENROUTER_KEY -> orModel
+                    CoachProviderMode.USER_MINIMAX_KEY -> minimaxModel
+                    CoachProviderMode.USER_OPENCODE_KEY -> ocModel
+                    CoachProviderMode.USER_OPENCODE_GO_KEY -> ocGoModel
+                    CoachProviderMode.LOCAL_OPENAI_COMPAT -> localModel.ifBlank { context.getString(R.string.coach_local_server) }
+                    else -> selectedModel
+                }
                 Text(
                     if (coachEnabled && ready) stringResource(R.string.coach_status_active, activeModel)
                     else if (coachEnabled && isLocal) stringResource(R.string.coach_status_server_needed)
@@ -267,49 +327,13 @@ fun CoachSettingsScreen(onBack: () -> Unit) {
                 if (coachEnabled) {
                     HorizontalDivider(Modifier.padding(vertical = 8.dp))
 
-                    // Provider picker — ported from CoachSettingsSection.swift (iOS #9/#22).
-                    // Key/model/provider changes apply from the next message (the orchestrator
-                    // resolves a fresh client per turn).
-                    var providerMode by remember { mutableStateOf(providerStore.providerMode) }
-                    var geminiKey by remember { mutableStateOf(providerStore.geminiApiKey) }
-                    var geminiKeyVisible by remember { mutableStateOf(false) }
-                    var orKey by remember { mutableStateOf(providerStore.openRouterApiKey) }
-                    var orKeyVisible by remember { mutableStateOf(false) }
-                    var minimaxKey by remember { mutableStateOf(providerStore.minimaxApiKey) }
-                    var minimaxKeyVisible by remember { mutableStateOf(false) }
-                    var geminiModel by remember { mutableStateOf(providerStore.geminiModel) }
-                    var orModel by remember { mutableStateOf(providerStore.openRouterModel) }
-                    var minimaxModel by remember { mutableStateOf(providerStore.minimaxModel) }
-                    var orPrivacy by remember { mutableStateOf(providerStore.orPrivacyRouting) }
-                    var orSort by remember { mutableStateOf(providerStore.orProviderSort) }
-                    var reasoningEffort by remember { mutableStateOf(providerStore.reasoningEffort) }
-                    // Bumped on every key save/remove so the model picker refetches the provider's
-                    // list with the new key; the key fields' own state changes per keystroke.
-                    var keySaves by remember { mutableIntStateOf(0) }
-                    // The provider's live model list (CoachModelCatalog), for the Reasoning picker.
-                    var liveListing by remember { mutableStateOf<com.pulseloop.coach.config.CoachModelCatalog.Result.Success?>(null) }
-                    var imageInput by remember { mutableStateOf(providerStore.imageInputEnabled) }
-                    // Local / self-hosted (docs/local-llm-coach.md).
-                    var localBaseUrl by remember { mutableStateOf(providerStore.localBaseUrl) }
-                    var localKey by remember { mutableStateOf(providerStore.localApiKey) }
-                    var localKeyVisible by remember { mutableStateOf(false) }
-                    var localModel by remember { mutableStateOf(providerStore.localModel) }
-                    var localToolCalling by remember { mutableStateOf(providerStore.localToolCalling) }
-                    var localStructured by remember { mutableStateOf(providerStore.localStructuredOutput) }
-                    var localMaxTokens by remember { mutableStateOf(providerStore.localMaxTokens.takeIf { it > 0 }?.toString() ?: "") }
-                    var localTimeout by remember { mutableStateOf(providerStore.localTimeoutSeconds.toString()) }
-                    // Discovered via GET /v1/models; advisory, the typed slug always wins.
-                    var localDiscovered by remember { mutableStateOf<List<String>>(emptyList()) }
-                    var localProbeBusy by remember { mutableStateOf(false) }
-                    var localProbeResult by remember { mutableStateOf<String?>(null) }
-                    var localProbeNotes by remember { mutableStateOf<List<String>>(emptyList()) }
-                    var localProbeOk by remember { mutableStateOf(false) }
-
                     val providerOptions = listOf(
                         CoachProviderMode.USER_OPENAI_KEY to "OpenAI",
                         CoachProviderMode.USER_GEMINI_KEY to "Google Gemini",
                         CoachProviderMode.USER_OPENROUTER_KEY to stringResource(R.string.coach_provider_openrouter),
                         CoachProviderMode.USER_MINIMAX_KEY to "MiniMax",
+                        CoachProviderMode.USER_OPENCODE_KEY to "OpenCode Console",
+                        CoachProviderMode.USER_OPENCODE_GO_KEY to "OpenCode Go",
                         CoachProviderMode.LOCAL_OPENAI_COMPAT to stringResource(R.string.coach_provider_local),
                     )
                     val providerLabel = providerOptions.firstOrNull { it.first == providerMode }?.second ?: "OpenAI"
@@ -476,6 +500,54 @@ fun CoachSettingsScreen(onBack: () -> Unit) {
                                 onValue = { minimaxKey = it }, onVisibility = { minimaxKeyVisible = !minimaxKeyVisible },
                                 onSave = { providerStore.minimaxApiKey = minimaxKey; keySaves++ },
                                 onRemove = { minimaxKey = ""; providerStore.minimaxApiKey = ""; keySaves++ },
+                            )
+                        }
+                        CoachProviderMode.USER_OPENCODE_KEY -> {
+                            CoachModelPicker(
+                                provider = providerMode, providerName = "OpenCode Console", selected = ocModel,
+                                presets = OpenCodeConsoleModel.entries.map { it.slug to it.blurb },
+                                savedKey = keySaves.let { providerStore.openCodeApiKey },
+                                onPick = { ocModel = it; providerStore.openCodeModel = it },
+                                onListing = { liveListing = it },
+                            )
+                            OutlinedTextField(
+                                value = ocModel,
+                                onValueChange = { ocModel = it; providerStore.openCodeModel = it },
+                                label = { Text(stringResource(R.string.coach_model_name)) },
+                                modifier = Modifier.fillMaxWidth(),
+                                singleLine = true,
+                            )
+                            Spacer(Modifier.height(8.dp))
+                            KeyField(
+                                label = stringResource(R.string.coach_key_label, "OpenCode Console"), value = ocKey, visible = ocKeyVisible,
+                                saved = providerStore.hasOpenCodeKey,
+                                onValue = { ocKey = it }, onVisibility = { ocKeyVisible = !ocKeyVisible },
+                                onSave = { providerStore.openCodeApiKey = ocKey; keySaves++ },
+                                onRemove = { ocKey = ""; providerStore.openCodeApiKey = ""; keySaves++ },
+                            )
+                        }
+                        CoachProviderMode.USER_OPENCODE_GO_KEY -> {
+                            CoachModelPicker(
+                                provider = providerMode, providerName = "OpenCode Go", selected = ocGoModel,
+                                presets = OpenCodeGoModel.entries.map { it.slug to it.blurb },
+                                savedKey = keySaves.let { providerStore.openCodeGoApiKey },
+                                onPick = { ocGoModel = it; providerStore.openCodeGoModel = it },
+                                onListing = { liveListing = it },
+                            )
+                            OutlinedTextField(
+                                value = ocGoModel,
+                                onValueChange = { ocGoModel = it; providerStore.openCodeGoModel = it },
+                                label = { Text(stringResource(R.string.coach_model_name)) },
+                                modifier = Modifier.fillMaxWidth(),
+                                singleLine = true,
+                            )
+                            Spacer(Modifier.height(8.dp))
+                            KeyField(
+                                label = stringResource(R.string.coach_key_label, "OpenCode Go"), value = ocGoKey, visible = ocGoKeyVisible,
+                                saved = providerStore.hasOpenCodeGoKey,
+                                onValue = { ocGoKey = it }, onVisibility = { ocGoKeyVisible = !ocGoKeyVisible },
+                                onSave = { providerStore.openCodeGoApiKey = ocGoKey; keySaves++ },
+                                onRemove = { ocGoKey = ""; providerStore.openCodeGoApiKey = ""; keySaves++ },
                             )
                         }
                         CoachProviderMode.LOCAL_OPENAI_COMPAT -> {
@@ -727,11 +799,14 @@ fun CoachSettingsScreen(onBack: () -> Unit) {
                     // matching CoachClientResolver.resolvedReasoningEffort, which won't send it.
                     val effortProvider = if (providerMode in setOf(
                             CoachProviderMode.USER_GEMINI_KEY, CoachProviderMode.USER_OPENROUTER_KEY,
-                            CoachProviderMode.USER_MINIMAX_KEY, CoachProviderMode.LOCAL_OPENAI_COMPAT,
+                            CoachProviderMode.USER_MINIMAX_KEY, CoachProviderMode.USER_OPENCODE_KEY,
+                            CoachProviderMode.USER_OPENCODE_GO_KEY, CoachProviderMode.LOCAL_OPENAI_COMPAT,
                         )) providerMode else CoachProviderMode.USER_OPENAI_KEY
                     val effortModel = when (effortProvider) {
                         CoachProviderMode.USER_GEMINI_KEY -> geminiModel
                         CoachProviderMode.USER_OPENROUTER_KEY -> orModel
+                        CoachProviderMode.USER_OPENCODE_KEY -> ocModel
+                        CoachProviderMode.USER_OPENCODE_GO_KEY -> ocGoModel
                         CoachProviderMode.USER_OPENAI_KEY -> selectedModel
                         else -> ""
                     }
@@ -762,6 +837,8 @@ fun CoachSettingsScreen(onBack: () -> Unit) {
                     // has a hosted web search, so hide the toggle for both (each client drops the
                     // tool anyway — this is the UI half).
                     if (providerMode != CoachProviderMode.USER_MINIMAX_KEY &&
+                        providerMode != CoachProviderMode.USER_OPENCODE_KEY &&
+                        providerMode != CoachProviderMode.USER_OPENCODE_GO_KEY &&
                         providerMode != CoachProviderMode.LOCAL_OPENAI_COMPAT) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                             Column(Modifier.weight(1f)) {

@@ -6,6 +6,7 @@ import com.pulseloop.coach.local.LocalOpenAICompatClient
 import com.pulseloop.coach.minimax.MiniMaxClient
 import com.pulseloop.coach.openai.OpenAIResponsesClient
 import com.pulseloop.coach.openai.ResponsesClient
+import com.pulseloop.coach.opencode.OpenCodeClient
 import com.pulseloop.coach.openrouter.OpenRouterClient
 import com.pulseloop.coach.tools.CoachSettings
 import com.pulseloop.settings.ApiKeyStore
@@ -37,6 +38,8 @@ object CoachClientResolver {
         geminiKey: String?,
         openRouterKey: String?,
         minimaxKey: String? = null,
+        openCodeKey: String? = null,
+        openCodeGoKey: String? = null,
         localKey: String? = null,
         openAIClientFactory: (String) -> ResponsesClient = { OpenAIResponsesClient(it) },
     ): Resolution = when (settings.providerMode) {
@@ -55,6 +58,22 @@ object CoachClientResolver {
         CoachProviderMode.USER_MINIMAX_KEY -> {
             val key = minimaxKey?.takeIf { it.isNotBlank() }
             Resolution(key, MiniMaxClient(apiKey = key ?: "", model = settings.resolvedMinimaxModel))
+        }
+        CoachProviderMode.USER_OPENCODE_KEY -> {
+            val key = openCodeKey?.takeIf { it.isNotBlank() }
+            Resolution(key, OpenCodeClient(
+                apiKey = key ?: "",
+                model = settings.resolvedOpenCodeModel,
+                endpoint = OpenCodeClient.CONSOLE_ENDPOINT,
+            ))
+        }
+        CoachProviderMode.USER_OPENCODE_GO_KEY -> {
+            val key = openCodeGoKey?.takeIf { it.isNotBlank() }
+            Resolution(key, OpenCodeClient(
+                apiKey = key ?: "",
+                model = settings.resolvedOpenCodeGoModel,
+                endpoint = OpenCodeClient.GO_ENDPOINT,
+            ))
         }
         CoachProviderMode.LOCAL_OPENAI_COMPAT -> {
             // Readiness is a base URL that would actually work — `validate`, not `isNotBlank`.
@@ -93,6 +112,8 @@ object CoachClientResolver {
         geminiKey = store.geminiApiKey,
         openRouterKey = store.openRouterApiKey,
         minimaxKey = store.minimaxApiKey,
+        openCodeKey = store.openCodeApiKey,
+        openCodeGoKey = store.openCodeGoApiKey,
         localKey = store.localApiKey,
         openAIClientFactory = openAIClientFactory,
     )
@@ -142,6 +163,8 @@ object CoachClientResolver {
             CoachProviderMode.USER_GEMINI_KEY -> settings.geminiModel
             CoachProviderMode.USER_OPENROUTER_KEY -> settings.resolvedOpenRouterModel
             CoachProviderMode.USER_MINIMAX_KEY -> settings.resolvedMinimaxModel
+            CoachProviderMode.USER_OPENCODE_KEY -> settings.resolvedOpenCodeModel
+            CoachProviderMode.USER_OPENCODE_GO_KEY -> settings.resolvedOpenCodeGoModel
             // Reported verbatim for attribution — including blank, which is a valid llama.cpp
             // setup. `CoachPricingCatalog` prices this provider at $0 regardless of the string.
             CoachProviderMode.LOCAL_OPENAI_COMPAT -> settings.resolvedLocalModel

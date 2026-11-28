@@ -24,6 +24,10 @@ object ReasoningEfforts {
                 OpenAIModel.entries.firstOrNull { it.slug == slug }?.reasoningEfforts
             CoachProviderMode.USER_OPENROUTER_KEY ->
                 OpenRouterModel.entries.firstOrNull { it.slug == slug }?.reasoningEfforts ?: live?.reasoningEfforts
+            CoachProviderMode.USER_OPENCODE_KEY ->
+                OpenCodeConsoleModel.entries.firstOrNull { it.slug == slug }?.reasoningEfforts ?: live?.reasoningEfforts
+            CoachProviderMode.USER_OPENCODE_GO_KEY ->
+                OpenCodeGoModel.entries.firstOrNull { it.slug == slug }?.reasoningEfforts ?: live?.reasoningEfforts
             CoachProviderMode.USER_GEMINI_KEY ->
                 GeminiModel.entries.firstOrNull { it.slug == slug }?.reasoningEfforts ?: geminiLevels(slug)
             // Neither client sends a `reasoning` field (MiniMax reasons inline; see the local

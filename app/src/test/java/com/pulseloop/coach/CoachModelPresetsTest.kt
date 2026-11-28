@@ -31,7 +31,23 @@ class CoachModelPresetsTest {
     fun testEveryReasoningPresetListsAtLeastOneLevel() {
         OpenAIModel.entries.forEach { assertTrue(it.slug, it.reasoningEfforts.isNotEmpty()) }
         OpenRouterModel.entries.forEach { assertTrue(it.slug, it.reasoningEfforts.isNotEmpty()) }
+        OpenCodeConsoleModel.entries.forEach { assertTrue(it.slug, it.reasoningEfforts.isNotEmpty()) }
+        OpenCodeGoModel.entries.forEach { assertTrue(it.slug, it.reasoningEfforts.isNotEmpty()) }
         GeminiModel.entries.forEach { assertTrue(it.slug, it.reasoningEfforts.isNotEmpty()) }
+    }
+
+    @Test
+    fun testOpenCodeDefaultsAndPricingCoverage() {
+        assertEquals("claude-sonnet-5-5", OpenCodeConsoleModel.DEFAULT.slug)
+        assertEquals("glm-5.3", OpenCodeGoModel.DEFAULT.slug)
+        for (preset in OpenCodeConsoleModel.entries) {
+            assertNotNull("Missing price for Console preset ${preset.slug}",
+                com.pulseloop.coach.usage.CoachPricingCatalog.price(preset.slug))
+        }
+        for (preset in OpenCodeGoModel.entries) {
+            assertNotNull("Missing price for Go preset ${preset.slug}",
+                com.pulseloop.coach.usage.CoachPricingCatalog.price(preset.slug))
+        }
     }
 
     @Test

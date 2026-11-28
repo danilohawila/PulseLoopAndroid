@@ -45,6 +45,18 @@ class CoachProviderSettingsStore(context: Context) {
 
     val hasMinimaxKey: Boolean get() = minimaxApiKey.isNotBlank()
 
+    var openCodeApiKey: String
+        get() = prefs.getString(KEY_OPENCODE_API_KEY, "") ?: ""
+        set(value) { prefs.edit().putString(KEY_OPENCODE_API_KEY, value).apply() }
+
+    val hasOpenCodeKey: Boolean get() = openCodeApiKey.isNotBlank()
+
+    var openCodeGoApiKey: String
+        get() = prefs.getString(KEY_OPENCODE_GO_API_KEY, "") ?: ""
+        set(value) { prefs.edit().putString(KEY_OPENCODE_GO_API_KEY, value).apply() }
+
+    val hasOpenCodeGoKey: Boolean get() = openCodeGoApiKey.isNotBlank()
+
     /** Gemini model slug (see [GeminiModel] presets). Retired 2.x slugs are remapped to the
      *  current rolling alias on read so no one stays stuck on a deprecated model (issue #22). */
     var geminiModel: String
@@ -61,6 +73,16 @@ class CoachProviderSettingsStore(context: Context) {
     var minimaxModel: String
         get() = prefs.getString(KEY_MINIMAX_MODEL, MiniMaxModel.DEFAULT.slug) ?: MiniMaxModel.DEFAULT.slug
         set(value) { prefs.edit().putString(KEY_MINIMAX_MODEL, value).apply() }
+
+    /** OpenCode Console model slug (see [OpenCodeConsoleModel] presets). */
+    var openCodeModel: String
+        get() = prefs.getString(KEY_OPENCODE_MODEL, OpenCodeConsoleModel.DEFAULT.slug) ?: OpenCodeConsoleModel.DEFAULT.slug
+        set(value) { prefs.edit().putString(KEY_OPENCODE_MODEL, value).apply() }
+
+    /** OpenCode Go model slug (see [OpenCodeGoModel] presets). */
+    var openCodeGoModel: String
+        get() = prefs.getString(KEY_OPENCODE_GO_MODEL, OpenCodeGoModel.DEFAULT.slug) ?: OpenCodeGoModel.DEFAULT.slug
+        set(value) { prefs.edit().putString(KEY_OPENCODE_GO_MODEL, value).apply() }
 
     /** OpenRouter-only: exclude providers that log/train on prompts. */
     var orPrivacyRouting: Boolean
@@ -140,6 +162,8 @@ class CoachProviderSettingsStore(context: Context) {
         geminiModel = geminiModel,
         openRouterModel = openRouterModel,
         minimaxModel = minimaxModel,
+        openCodeModel = openCodeModel,
+        openCodeGoModel = openCodeGoModel,
         orPrivacyRouting = orPrivacyRouting,
         orProviderSort = orProviderSort,
         reasoningEffort = reasoningEffort,
@@ -157,9 +181,13 @@ class CoachProviderSettingsStore(context: Context) {
         private const val KEY_GEMINI_API_KEY = "gemini_api_key"
         private const val KEY_OPENROUTER_API_KEY = "openrouter_api_key"
         private const val KEY_MINIMAX_API_KEY = "minimax_api_key"
+        private const val KEY_OPENCODE_API_KEY = "opencode_api_key"
+        private const val KEY_OPENCODE_GO_API_KEY = "opencode_go_api_key"
         private const val KEY_GEMINI_MODEL = "gemini_model"
         private const val KEY_OPENROUTER_MODEL = "openrouter_model"
         private const val KEY_MINIMAX_MODEL = "minimax_model"
+        private const val KEY_OPENCODE_MODEL = "opencode_model"
+        private const val KEY_OPENCODE_GO_MODEL = "opencode_go_model"
         private const val KEY_OR_PRIVACY_ROUTING = "openrouter_privacy_routing"
         private const val KEY_OR_PROVIDER_SORT = "openrouter_provider_sort"
         private const val KEY_REASONING_EFFORT = "coach_reasoning_effort"

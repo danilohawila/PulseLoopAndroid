@@ -95,6 +95,35 @@ class CoachModelCatalogTest {
         )
     }
 
+    @Test
+    fun `opencode listing keeps paid chat models with their reasoning levels and drops free or non-chat models`() {
+        val body = """{"object":"list","data":[
+            {"id":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","type":"chat",
+             "capabilities":{"tools":{"supported":true},"reasoning":{"supported":true,"effort":["low","medium","high","xhigh","max"]}}},
+            {"id":"glm-5.3","name":"GLM-5.3","type":"chat",
+             "capabilities":{"tools":{"supported":true},"reasoning":{"supported":true,"effort":["low","high","max"]}}},
+            {"id":"kimi-k2.7-code","name":"Kimi K2.7 Code","type":"chat",
+             "capabilities":{"tools":{"supported":true}}},
+            {"id":"beam-free","name":"Beam Free","type":"chat","capabilities":{"tools":{"supported":true}}},
+            {"id":"big-pickle","name":"Big Pickle","type":"chat","capabilities":{"tools":{"supported":true}}},
+            {"id":"text-embedding-3-small","name":"Embedding","type":"embedding"}
+        ]}"""
+        val entries = CoachModelCatalog.parseOpenCode(body).associateBy { it.id }
+        assertEquals(setOf("claude-sonnet-5-5", "glm-5.3", "kimi-k2.7-code"), entries.keys)
+        assertEquals(ReasoningEffort.LOW_TO_MAX, entries.getValue("claude-sonnet-5-5").reasoningEfforts)
+        assertEquals(
+            listOf(ReasoningEffort.LOW, ReasoningEffort.HIGH, ReasoningEffort.MAX),
+            entries.getValue("glm-5.3").reasoningEfforts,
+        )
+        assertEquals(emptyList<ReasoningEffort>(), entries.getValue("kimi-k2.7-code").reasoningEfforts)
+        // Reasoning resolution for OpenCode Console & Go (preset + live fallback).
+        val console = CoachProviderMode.USER_OPENCODE_KEY
+        val go = CoachProviderMode.USER_OPENCODE_GO_KEY
+        assertNull(ReasoningEfforts.resolve(go, "glm-5.3", "medium"))
+        assertEquals("high", ReasoningEfforts.resolve(go, "glm-5.3", "high"))
+        assertNull(ReasoningEfforts.resolve(console, "kimi-k2.7-code", "high", entries.getValue("kimi-k2.7-code")))
+    }
+
     // ── Reasoning levels ────────────────────────────────────────────────
 
     @Test

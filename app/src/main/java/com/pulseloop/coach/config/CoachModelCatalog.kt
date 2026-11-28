@@ -86,6 +86,8 @@ object CoachModelCatalog {
                 CoachProviderMode.USER_OPENAI_KEY -> parseOpenAI(get(url, mapOf("Authorization" to "Bearer $apiKey")))
                 CoachProviderMode.USER_OPENROUTER_KEY -> parseOpenRouter(get(url, mapOf("Authorization" to "Bearer $apiKey")))
                 CoachProviderMode.USER_MINIMAX_KEY -> parseIds(get(url, mapOf("Authorization" to "Bearer $apiKey")))
+                CoachProviderMode.USER_OPENCODE_KEY,
+                CoachProviderMode.USER_OPENCODE_GO_KEY -> parseOpenCode(get(url, mapOf("Authorization" to "Bearer $apiKey")))
                 else -> emptyList()
             }
             if (entries.isEmpty()) return Result.Failure("The provider listed no usable models.")
@@ -165,6 +167,32 @@ object CoachModelCatalog {
     internal fun parseIds(body: String): List<Entry> =
         dataArray(body).mapNotNull { (it as? JsonObject)?.string("id") }.distinct().sorted().map { Entry(it) }
 
+    /**
+     * OpenCode's inference model lists (`/inference/v1/models` and `/inference/go/v1/models`).
+     * Keeps `type == "chat"` models that support tools; drops free-tier models (`-free`), which
+     * return HTTP 403 outside OpenCode itself. Extracts `capabilities.reasoning.effort` when
+     * present so the Reasoning picker offers each model's exact levels.
+     */
+    internal fun parseOpenCode(body: String): List<Entry> =
+        dataArray(body).mapNotNull { it as? JsonObject }.mapNotNull { m ->
+            val id = m.string("id") ?: return@mapNotNull null
+            val type = m.string("type")
+            if ((type != null && type != "chat") || id.endsWith("-free") || id == "big-pickle") return@mapNotNull null
+            val caps = m["capabilities"] as? JsonObject
+            val toolsSupported = ((caps?.get("tools") as? JsonObject)?.get("supported") as? JsonPrimitive)?.booleanOrNull
+            if (toolsSupported == false) return@mapNotNull null
+            val reasoning = caps?.get("reasoning") as? JsonObject
+            val reasoningSupported = (reasoning?.get("supported") as? JsonPrimitive)?.booleanOrNull
+            val efforts = (reasoning?.get("effort") as? JsonArray)
+                ?.mapNotNull { ReasoningEffort.fromRaw((it as? JsonPrimitive)?.contentOrNull) }
+                ?.sortedBy { it.ordinal }
+            Entry(
+                id = id,
+                name = m.string("name"),
+                reasoningEfforts = efforts ?: if (reasoningSupported == true) null else emptyList(),
+            )
+        }.distinctBy { it.id }.sortedBy { it.id }
+
     // ── Internals ────────────────────────────────────────────────────────
 
     private suspend fun fetchGemini(url: String, apiKey: String): List<Entry> {
@@ -205,6 +233,8 @@ object CoachModelCatalog {
         CoachProviderMode.USER_OPENROUTER_KEY to "https://openrouter.ai/api/v1/models",
         // Global host, as MiniMaxClient uses.
         CoachProviderMode.USER_MINIMAX_KEY to "https://api.minimax.io/v1/models",
+        CoachProviderMode.USER_OPENCODE_KEY to "https://opencode.ai/inference/v1/models",
+        CoachProviderMode.USER_OPENCODE_GO_KEY to "https://opencode.ai/inference/go/v1/models",
     )
 
     private val JSON = Json { ignoreUnknownKeys = true }
