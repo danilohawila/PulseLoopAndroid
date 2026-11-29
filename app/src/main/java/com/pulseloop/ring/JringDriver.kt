@@ -45,6 +45,7 @@ object JringCoordinator : WearableCoordinator {
         WearableCapability.MANUAL_SPO2,
         WearableCapability.REALTIME_HEART_RATE,
         WearableCapability.FIND_DEVICE,
+        WearableCapability.MEASUREMENT_INTERVAL,
         // NOTE: No TEMPERATURE — the Jring (SR08-class PPG ring) has no skin-temperature
         // sensor. In the official app temperature is gated by the 0x20 capability bit
         // FUNCTION_TEMPERATURE (zArr[10]), which these rings do not set; it exists in the
@@ -127,6 +128,22 @@ class JringSyncEngine(
      *  Nothing branches on these yet — captured so a future offline-history sync chain can gate
      *  its extra per-day queries once the bit ordering is confirmed against real hardware. */
     private var bandCapabilities: JringBandCapabilities? = null
+    private var measurementSettings: MeasurementSettings? = null
+
+    override fun setMeasurementSettings(settings: MeasurementSettings?) {
+        measurementSettings = settings
+    }
+
+    override fun applyMeasurementSettings(settings: MeasurementSettings) {
+        measurementSettings = settings
+        sendAutomaticHeartRate()
+    }
+
+    private fun sendAutomaticHeartRate() {
+        val enabled = measurementSettings?.hrEnabled ?: true
+        val cadence = (measurementSettings?.hrIntervalMinutes ?: 30).coerceIn(5, 60)
+        writer?.enqueue(encoder.makeAutomaticHeartRateCommand(enabled = enabled, cadenceMinutes = cadence))
+    }
 
     override fun runStartup() {
         writer?.enqueue(encoder.makeStatusCommand())
@@ -136,7 +153,7 @@ class JringSyncEngine(
         // 0x19 arms the ring's continuous background sensor logging. The vendor app sends this on
         // every connect; without it the ring records almost nothing, which is why users previously
         // had to initialise with the vendor app first.
-        writer?.enqueue(encoder.makeAutomaticHeartRateCommand(enabled = true, cadenceMinutes = 30))
+        sendAutomaticHeartRate()
         writer?.enqueue(encoder.makeBandFunctionCommand())
         // History is paged rather than enqueued: [JringHistorySync] sends one day's 0x10, holds
         // the rest until that day's stream goes quiet, and asks for each day's 0x16 HR itself.
@@ -216,7 +233,7 @@ class JringSyncEngine(
 
     override fun stopHeartRate() {
         writer?.enqueue(encoder.makeHeartRateStopCommand())
-        writer?.enqueue(encoder.makeAutomaticHeartRateCommand(enabled = true, cadenceMinutes = 30))
+        sendAutomaticHeartRate()
     }
 
     /** Spot HR using live HR streaming (0x14), same as workout HR. */

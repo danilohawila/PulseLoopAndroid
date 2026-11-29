@@ -1583,7 +1583,9 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
     // [com.pulseloop.ring.YCBTDriver], so its ring can carry the same settings (issue #103,
     // Albabit's `colmi-smarthealth` unit was capped at 5–60 until 2026-10-23).
     val isYcbtProtocol = device?.deviceType in setOf(RingDeviceType.YCBT, RingDeviceType.COLMI_SMART_HEALTH)
+    val isJringProtocol = device?.deviceType == RingDeviceType.JRING
     val minimumInterval = if (isYcbtProtocol) 30 else 5
+    val defaultHrInterval = if (isJringProtocol) 30 else minimumInterval
     // 120 min is the only interval beyond the vendor app's own menu (which stops at 60) that is
     // tested on hardware: the ring ACKed `01 0c 01 78` and read at 10:00 and 12:00 (issue #103,
     // 2026-10-22). Nothing longer until someone tries it, and YCBT-protocol rings only — it is
@@ -1603,7 +1605,9 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
     // only), so a toggle here would be a no-op the ring never sees — the capability bit alone
     // is not enough to offer it.
     val supportsStressSetting = WearableCapability.STRESS in capabilities &&
-        !isYcbtProtocol
+        !isYcbtProtocol && !isJringProtocol
+    val supportsSpo2Setting = WearableCapability.SPO2 in capabilities &&
+        !isJringProtocol
 
     var cfgHrEnabled by remember { mutableStateOf(true) }
     var cfgHrInterval by remember { mutableStateOf(5) }
@@ -1626,8 +1630,8 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
         cfgLoaded = false
         val config = db.deviceMeasurementConfigDao().byDevice(id)
         cfgHrEnabled = config?.hrEnabled ?: true
-        cfgHrInterval = (config?.hrIntervalMinutes ?: minimumInterval).coerceIn(minimumInterval, maximumHrInterval)
-        cfgSpo2 = (config?.spo2Enabled ?: true) && WearableCapability.SPO2 in capabilities
+        cfgHrInterval = (config?.hrIntervalMinutes ?: defaultHrInterval).coerceIn(minimumInterval, maximumHrInterval)
+        cfgSpo2 = (config?.spo2Enabled ?: true) && supportsSpo2Setting
         cfgSpo2Interval = (config?.spo2IntervalMinutes ?: 0).let {
             if (it <= 0) 0 else it.coerceIn(minimumInterval, 60)
         }
@@ -1682,8 +1686,10 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                             steps = intervalSteps,
                         )
                     }
-                    HorizontalDivider(Modifier.padding(vertical = 8.dp))
-                    if (WearableCapability.SPO2 in capabilities) {
+                    if (supportsSpo2Setting || supportsStressSetting || WearableCapability.HRV in capabilities || WearableCapability.TEMPERATURE in capabilities) {
+                        HorizontalDivider(Modifier.padding(vertical = 8.dp))
+                    }
+                    if (supportsSpo2Setting) {
                         VitalToggle(stringResource(R.string.measurement_spo2), cfgSpo2) { cfgSpo2 = it }
                         // The monitor command takes the same shape for every vital
                         // (`01 <key> {enable, interval}`), so blood oxygen always had an interval —
@@ -1774,7 +1780,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                                         deviceId = device.id,
                                         hrIntervalMinutes = cfgHrInterval.coerceIn(minimumInterval, maximumHrInterval),
                                         hrEnabled = cfgHrEnabled,
-                                        spo2Enabled = cfgSpo2 && WearableCapability.SPO2 in capabilities,
+                                        spo2Enabled = cfgSpo2 && supportsSpo2Setting,
                                         spo2IntervalMinutes = if (!supportsSpo2Interval || cfgSpo2Interval <= 0) 0
                                             else cfgSpo2Interval.coerceIn(minimumInterval, 60),
                                         stressEnabled = cfgStress && supportsStressSetting,

@@ -195,9 +195,33 @@ class ColmiMeasurementSettingsTest {
     }
 
     @Test
-    fun `colmi declares the measurement interval capability, jring does not`() {
+    fun `colmi and jring declare the measurement interval capability`() {
         assertTrue(ColmiCoordinator.capabilities.contains(WearableCapability.MEASUREMENT_INTERVAL))
-        assertTrue(!JringCoordinator.capabilities.contains(WearableCapability.MEASUREMENT_INTERVAL))
+        assertTrue(JringCoordinator.capabilities.contains(WearableCapability.MEASUREMENT_INTERVAL))
+    }
+
+    @Test
+    fun `jring sync engine applies configured automatic heart rate schedule`() {
+        val writer = RecordingWriter()
+        val engine = JringSyncEngine(writer)
+        engine.setMeasurementSettings(MeasurementSettings(
+            hrEnabled = true, hrIntervalMinutes = 15,
+            spo2Enabled = false, stressEnabled = false, hrvEnabled = false, temperatureEnabled = false,
+        ))
+        engine.runStartup()
+        val autoHr = writer.commands.first { it[0] == 0x19.toByte() }
+        assertEquals(0x01.toByte(), autoHr[5])
+        assertEquals(15.toByte(), autoHr[6])
+
+        writer.commands.clear()
+        engine.applyMeasurementSettings(MeasurementSettings(
+            hrEnabled = false, hrIntervalMinutes = 45,
+            spo2Enabled = false, stressEnabled = false, hrvEnabled = false, temperatureEnabled = false,
+        ))
+        val applied = writer.commands.single()
+        assertEquals(0x19.toByte(), applied[0])
+        assertEquals(0x00.toByte(), applied[5])
+        assertEquals(45.toByte(), applied[6])
     }
 
     // MARK: Capability-gated bonding (QRing supportBlePair)
