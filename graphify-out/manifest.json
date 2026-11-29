@@ -786,10 +786,10 @@
     "semantic_hash": "4a1f84de594c4373b00b3f00a133c7ce"
   },
   "app/src/main/java/com/pulseloop/ring/JringDriver.kt": {
-    "mtime": 1795911618.8922038,
-    "seen": 1795915308.8516078,
-    "ast_hash": "495df42d1ce2db4071deb412ac53a57d",
-    "semantic_hash": "495df42d1ce2db4071deb412ac53a57d"
+    "mtime": 1795920996.6306279,
+    "seen": 1795921055.617653,
+    "ast_hash": "2c79c6713a9a4891204c617bccb17c11",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/ring/JringHistorySync.kt": {
     "mtime": 1795901324.0406644,
@@ -918,10 +918,10 @@
     "semantic_hash": "93b290f5e5a800257b6166df99b041d3"
   },
   "app/src/main/java/com/pulseloop/ring/RingDecoder.kt": {
-    "mtime": 1795901324.0426645,
-    "seen": 1795915308.8516283,
-    "ast_hash": "254188786dfd9e7c4b7af7b6765d18a9",
-    "semantic_hash": "254188786dfd9e7c4b7af7b6765d18a9"
+    "mtime": 1795920914.6543758,
+    "seen": 1795921055.617679,
+    "ast_hash": "280706b4a705d43e991c93fc8eb58e60",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/ring/RingDisplay.kt": {
     "mtime": 1795901324.0426645,
@@ -1578,10 +1578,10 @@
     "semantic_hash": "328789bd60e25f7dcefd526ca3bbb17d"
   },
   "app/src/main/java/com/pulseloop/ui/screens/SettingsSubScreens.kt": {
-    "mtime": 1795914264.9941227,
-    "seen": 1795915308.8517325,
-    "ast_hash": "f0eaef25606afaeb8aae9848619f91a2",
-    "semantic_hash": "f0eaef25606afaeb8aae9848619f91a2"
+    "mtime": 1795920927.974417,
+    "seen": 1795921055.6178088,
+    "ast_hash": "37c0b7c682566a46d3d9aa1b7d065255",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/ui/screens/SleepScreen.kt": {
     "mtime": 1795901324.0516646,
@@ -2268,10 +2268,10 @@
     "semantic_hash": "0b0f47761a4e6c3bf8fe93b428839b32"
   },
   "app/src/test/java/com/pulseloop/ring/RingDecoderTest.kt": {
-    "mtime": 1795901324.0666647,
-    "seen": 1795915308.8518481,
-    "ast_hash": "890df96b4a6660d48c5ee91257889b69",
-    "semantic_hash": "890df96b4a6660d48c5ee91257889b69"
+    "mtime": 1795920936.0574417,
+    "seen": 1795921055.6179492,
+    "ast_hash": "75076db37ebe3cf728c6baf9f7f17dc3",
+    "semantic_hash": ""
   },
   "app/src/test/java/com/pulseloop/ring/RingEventBridgeTest.kt": {
     "mtime": 1795901324.0666647,
@@ -2626,5 +2626,305 @@
     "seen": 1795915308.851904,
     "ast_hash": "dbbd92b90e4eb9522d347e42626abbaf",
     "semantic_hash": "dbbd92b90e4eb9522d347e42626abbaf"
+  },
+  "AGENTS.md": {
+    "mtime": 1795901324.0306644,
+    "seen": 1795921055.6180239,
+    "ast_hash": "c167f419ab07c98d36eed2684f659337",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795901324.0306644,
+    "seen": 1795921055.6180255,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795920943.0984633,
+    "seen": 1795921055.6180267,
+    "ast_hash": "ab1a194649c3063d3058898946710db7",
+    "semantic_hash": ""
+  },
+  "README.ru.md": {
+    "mtime": 1795920947.167476,
+    "seen": 1795921055.6180277,
+    "ast_hash": "d3b384ef53a7294578f703b589664631",
+    "semantic_hash": ""
+  },
+  "docs/colmi-sleep-sync-diagnosis.md": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795921055.6180289,
+    "ast_hash": "74182afd9f424e6494413fae24852c24",
+    "semantic_hash": ""
+  },
+  "docs/crp-r11-hardening-plan.md": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795921055.61803,
+    "ast_hash": "c1202fd79fb6c576db15517548333497",
+    "semantic_hash": ""
+  },
+  "docs/faceless-band-hardware-survey.md": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795921055.618031,
+    "ast_hash": "57204140f0087458f5c44a32a5ec1b0f",
+    "semantic_hash": ""
+  },
+  "docs/health-connect-integration.md": {
+    "mtime": 1795901324.070665,
+    "seen": 1795921055.6180322,
+    "ast_hash": "9ca97e7dc1cf660f7739c96093d7a055",
+    "semantic_hash": ""
+  },
+  "docs/ios-sync.md": {
+    "mtime": 1795901324.0726647,
+    "seen": 1795921055.6180332,
+    "ast_hash": "e71d50526f991718e5e59575776b9d61",
+    "semantic_hash": ""
+  },
+  "docs/local-llm-coach.md": {
+    "mtime": 1795901324.0726647,
+    "seen": 1795921055.6180341,
+    "ast_hash": "3e06f661578befacd08ea1bff50ffd98",
+    "semantic_hash": ""
+  },
+  "docs/mqtt.md": {
+    "mtime": 1795901324.0726647,
+    "seen": 1795921055.6180353,
+    "ast_hash": "d9fbd8747fda7d0450f5e5db04dfac1c",
+    "semantic_hash": ""
+  },
+  "docs/pr21-ios-parity-handoff.md": {
+    "mtime": 1795901324.0726647,
+    "seen": 1795921055.6180363,
+    "ast_hash": "6ebba3c08f7f2f2b6739cc1595922eab",
+    "semantic_hash": ""
+  },
+  "docs/pr28-review-findings.md": {
+    "mtime": 1795901324.073665,
+    "seen": 1795921055.6180372,
+    "ast_hash": "a4cf5a40dba6a0701fe852e5c745e377",
+    "semantic_hash": ""
+  },
+  "docs/qring-ble-adoption.md": {
+    "mtime": 1795901324.073665,
+    "seen": 1795921055.6180382,
+    "ast_hash": "22a44ba1710d2e87fb9fe421f2a55376",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/pulseloop_logo.png": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795921055.6180394,
+    "ast_hash": "325b76dde93d2f8266fd9befb976932a",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r02.png": {
+    "mtime": 1795901324.0546646,
+    "seen": 1795921055.6180403,
+    "ast_hash": "8e467d6c2d4b2d0af98e0079cf256e01",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r03.png": {
+    "mtime": 1795901324.0546646,
+    "seen": 1795921055.6180413,
+    "ast_hash": "10e1cc7fe426b0325d0d130e7165740e",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r06.png": {
+    "mtime": 1795901324.0556645,
+    "seen": 1795921055.6180425,
+    "ast_hash": "346c92cdf23c4aa0119b4ad57b14e246",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r07.png": {
+    "mtime": 1795901324.0556645,
+    "seen": 1795921055.6180434,
+    "ast_hash": "401d43d0b808a0218f22e225a8c7bfeb",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r08.png": {
+    "mtime": 1795901324.0566647,
+    "seen": 1795921055.6180444,
+    "ast_hash": "ae4d9e0822104b7dfa303cddf7a09b13",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r09.png": {
+    "mtime": 1795901324.0566647,
+    "seen": 1795921055.6180453,
+    "ast_hash": "f017911b47b4b7b5dac9013f33418c65",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r10.png": {
+    "mtime": 1795901324.0566647,
+    "seen": 1795921055.6180465,
+    "ast_hash": "5c1f3f46aa5df08609b26b5a6b802810",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_r12.png": {
+    "mtime": 1795901324.0576646,
+    "seen": 1795921055.6180475,
+    "ast_hash": "dad4013e406cee5646c17a40851801e1",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_colmi_ring_2_pro.png": {
+    "mtime": 1795901324.0576646,
+    "seen": 1795921055.6180484,
+    "ast_hash": "0379f6ac8f36d08eb9fb2ab5e5ba695a",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_h59.png": {
+    "mtime": 1795901324.0576646,
+    "seen": 1795921055.6180496,
+    "ast_hash": "129e5b6267268fca281e491310455755",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_jring.png": {
+    "mtime": 1795901324.0586648,
+    "seen": 1795921055.6180506,
+    "ast_hash": "99300b46a5769808250fe75fe5c365e7",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_yawell_r05.png": {
+    "mtime": 1795901324.0586648,
+    "seen": 1795921055.6180515,
+    "ast_hash": "e7fb55f6f0806f754369498ecdf28db2",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_yawell_r10.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180527,
+    "ast_hash": "f1cd43b30cc5db4da87bf4fea4fbcc14",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/drawable-nodpi/ring_yawell_r11.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180537,
+    "ast_hash": "ae4a783457312c8d74cc8049ae62f0ca",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180549,
+    "ast_hash": "16bba7a990735bf0357e95011204a220",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180558,
+    "ast_hash": "f22d6849c0de527dc5f708d596e81098",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher_round.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.618057,
+    "ast_hash": "c4623a317e4a79f9d265538cc743027e",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.618058,
+    "ast_hash": "3830f3114e762bfeb66c7fe037cab4f9",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.618059,
+    "ast_hash": "fd2fe2e8be68bd6c2ed1728eb23c32e0",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher_round.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.61806,
+    "ast_hash": "dcd2c3d61ddb87a877d235db54f78505",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.618061,
+    "ast_hash": "5947fa9c02bf6f78984f3a34d82793dc",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.618062,
+    "ast_hash": "eb4f057c2dbeeb2316cebbbc38d5c8b2",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180632,
+    "ast_hash": "3f4a9cd756d4a6101b31196ff672d254",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
+    "mtime": 1795901324.0596647,
+    "seen": 1795921055.6180642,
+    "ast_hash": "9409f43c25c0e0b3ed175cafb8bb096b",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png": {
+    "mtime": 1795901324.0606647,
+    "seen": 1795921055.618065,
+    "ast_hash": "5125fec72b130901b55a211d4e318663",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": {
+    "mtime": 1795901324.0606647,
+    "seen": 1795921055.618066,
+    "ast_hash": "d00e56243f3a8daa8f051dc9c0c6b139",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
+    "mtime": 1795901324.0606647,
+    "seen": 1795921055.6180673,
+    "ast_hash": "968c56f24e96a525a230adb3be543d3d",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png": {
+    "mtime": 1795901324.0606647,
+    "seen": 1795921055.6180682,
+    "ast_hash": "867f9307ad052cbf36ed2d363f7ddf63",
+    "semantic_hash": ""
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": {
+    "mtime": 1795901324.0606647,
+    "seen": 1795921055.6180692,
+    "ast_hash": "24576404916cf361597cd9f7558fa9b4",
+    "semantic_hash": ""
+  },
+  "docs/images/thumbnail.png": {
+    "mtime": 1795901324.0716648,
+    "seen": 1795921055.6180704,
+    "ast_hash": "415f9da323e70bc0d11b783f8f1a1ce1",
+    "semantic_hash": ""
+  },
+  "screenshots/pairing-scan.png": {
+    "mtime": 1795901324.0756648,
+    "seen": 1795921055.6180713,
+    "ast_hash": "6182063d74d1510caa68a4265e93c651",
+    "semantic_hash": ""
+  },
+  "screenshots/sleep-score.png": {
+    "mtime": 1795901324.0776649,
+    "seen": 1795921055.6180723,
+    "ast_hash": "1567126a29f8f90b7de025cc7f230eed",
+    "semantic_hash": ""
+  },
+  "screenshots/today-dashboard.png": {
+    "mtime": 1795901324.079665,
+    "seen": 1795921055.6180732,
+    "ast_hash": "011610bb5ca36bb688628e0edcd0916c",
+    "semantic_hash": ""
+  },
+  "screenshots/vitals-dashboard.png": {
+    "mtime": 1795901324.081665,
+    "seen": 1795921055.6180744,
+    "ast_hash": "a44ee1b08acc508ffa406fb942a4d235",
+    "semantic_hash": ""
+  },
+  "screenshots/vitals-detail.png": {
+    "mtime": 1795901324.082665,
+    "seen": 1795921055.6180754,
+    "ast_hash": "eb03c70d3fcefafcf24e53dcdaeeadd8",
+    "semantic_hash": ""
   }
 }
