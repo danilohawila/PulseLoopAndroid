@@ -186,6 +186,8 @@ direct PPG sensor reading. Blood sugar (byte[7]) is a profile-derived estimate.
 
 **Blood sugar conversion** — ring reports mmol/L × 10; Android converts to mg/dL for display.
 
+> **Note — some firmware leaves stress/blood sugar empty.** On the 56ff/Jring "Air" ring with firmware `003A0018V130`, the combined-measurement reply (`0x24`) carries real HR, BP, SpO₂ and fatigue but reports **byte 6 (stress) and byte 7 (blood sugar) as `0x00`** (e.g. `24 4c 6d 46 60 08 00 00 …`). A zero means "no reading" — `RingDecoder.decodeCombinedSensor()` only emits a value when the byte is `> 0` — so the Stress and Blood Sugar cards correctly show "No data" / "No estimate". This is a capability limitation of that firmware, not a decode bug. A derived-stress fallback cannot fill the gap either: it needs HRV history, which this ring does not record. The cards are intentionally kept visible because other jring firmware may populate those bytes; do not remove them or hard-code a value.
+
 **Heart rate history (0x16)** — multi-packet protocol with sub-type routing:
 - `0xF0` header block: total packet count
 - `0xAA` index block: current position tracking
