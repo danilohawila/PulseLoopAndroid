@@ -117,13 +117,6 @@ class GrafanaCloudPrefsStoreTest {
     }
 
     // ---------------------------------------------------------------------
-    // Fake secure prefs for the token (same shape, but token is read through
-    // getToken()/setToken() rather than the JSON blob).
-    // ---------------------------------------------------------------------
-
-    private class FakeSecurePreferences : FakeSharedPreferences()
-
-    // ---------------------------------------------------------------------
     // Tests
     // ---------------------------------------------------------------------
 
@@ -196,7 +189,7 @@ class GrafanaCloudPrefsStoreTest {
 
     @Test
     fun tokenRoundTripsThroughSecureStorageAndClearingRemovesIt() {
-        val secure = FakeSecurePreferences()
+        val secure = FakeSharedPreferences()
         val store = GrafanaCloudPrefsStore(FakeSharedPreferences(), secure)
 
         assertFalse(store.hasToken())
@@ -215,7 +208,7 @@ class GrafanaCloudPrefsStoreTest {
     @Test
     fun tokenNeverLandsInPlainPreferences() {
         val plain = FakeSharedPreferences()
-        val store = GrafanaCloudPrefsStore(plain, FakeSecurePreferences())
+        val store = GrafanaCloudPrefsStore(plain, FakeSharedPreferences())
 
         store.update { it.copy(enabled = true) }
         store.setToken("secret-token")
