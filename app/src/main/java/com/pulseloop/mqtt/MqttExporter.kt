@@ -258,6 +258,7 @@ object MqttExporter {
         } else {
             null
         }
+        val fatigueScore = latest(MeasurementKind.FATIGUE)?.roundToInt()
         val temperatureCelsius = latest(MeasurementKind.TEMPERATURE)?.let { roundTo1Decimal(it) }
         val bpSystolicMmhg = latest(MeasurementKind.BLOOD_PRESSURE_SYSTOLIC)?.roundToInt()
         val bpDiastolicMmhg = latest(MeasurementKind.BLOOD_PRESSURE_DIASTOLIC)?.roundToInt()
@@ -357,6 +358,7 @@ object MqttExporter {
             spo2Percent = spo2Percent,
             hrvMs = hrvMs,
             stressScore = stressScore,
+            fatigueScore = fatigueScore,
             temperatureCelsius = temperatureCelsius,
             bpSystolicMmhg = bpSystolicMmhg,
             bpDiastolicMmhg = bpDiastolicMmhg,

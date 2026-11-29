@@ -66,6 +66,7 @@ Exported sensors are automatically selected based on the paired ring's reported 
 | `spo2` | `sensor` | `spo2` | `%` | — / `measurement` | `SPO2`, `SPO2_HISTORY`, or `MANUAL_SPO2` |
 | `hrv` | `sensor` | `hrv` | `ms` | — / `measurement` | `HRV` or `MANUAL_HRV` |
 | `stress` | `sensor` | `stress` | — | — / `measurement` | `STRESS` or `MANUAL_STRESS` **and** real hardware `STRESS` rows present (derived stress is never exported) |
+| `fatigue` | `sensor` | `fatigue` | — | — / `measurement` | `FATIGUE` capability (jring combined measurement byte[5]) |
 | `temperature` | `sensor` | `temperature` | `°C` | `temperature` / `measurement` | `TEMPERATURE` or `MANUAL_TEMPERATURE` |
 | `blood_pressure_systolic` | `sensor` | `blood_pressure_systolic` | `mmHg` | — / `measurement` | `BLOOD_PRESSURE` or `MANUAL_BLOOD_PRESSURE` |
 | `blood_pressure_diastolic` | `sensor` | `blood_pressure_diastolic` | `mmHg` | — / `measurement` | `BLOOD_PRESSURE` or `MANUAL_BLOOD_PRESSURE` |

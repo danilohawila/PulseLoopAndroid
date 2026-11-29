@@ -133,6 +133,43 @@ class MqttDiscoveryTest {
     }
 
     // ------------------------------------------------------------------
+    // 2a. Fatigue sensor (capability-gated, like HRV: no derived variant exists)
+    // ------------------------------------------------------------------
+
+    @Test
+    fun `fatigue capability includes fatigue sensor`() {
+        val device = testRing(caps = colmiCaps + WearableCapability.FATIGUE)
+        val sensorKeys = keys(device)
+        assertTrue("fatigue" in sensorKeys)
+    }
+
+    @Test
+    fun `ring without fatigue capability omits fatigue sensor`() {
+        val sensorKeys = keys(testRing(caps = colmiCaps))
+        assertFalse("fatigue" in sensorKeys)
+    }
+
+    @Test
+    fun `state json includes fatigue value when sensor is active`() {
+        val device = testRing(caps = colmiCaps + WearableCapability.FATIGUE)
+        val snapshot = MqttDataSnapshot(fatigueScore = 8)
+        val sensors = MqttDiscovery.sensorsFor(device, snapshot)
+
+        val state = Json.parseToJsonElement(MqttDiscovery.buildStateJson(snapshot, sensors)).jsonObject
+        assertEquals(8, state["fatigue"]!!.jsonPrimitive.int)
+    }
+
+    @Test
+    fun `state json omits fatigue when the ring has no fatigue capability`() {
+        val device = testRing(caps = colmiCaps)
+        val snapshot = MqttDataSnapshot(fatigueScore = 8)
+        val sensors = MqttDiscovery.sensorsFor(device, snapshot)
+
+        val state = Json.parseToJsonElement(MqttDiscovery.buildStateJson(snapshot, sensors)).jsonObject
+        assertFalse("fatigue" in state)
+    }
+
+    // ------------------------------------------------------------------
     // 3. Respiratory rate guard
     // ------------------------------------------------------------------
 

@@ -50,6 +50,7 @@ data class MqttDataSnapshot(
     val spo2Percent: Int? = null,
     val hrvMs: Double? = null,
     val stressScore: Int? = null,
+    val fatigueScore: Int? = null,
     val temperatureCelsius: Double? = null,
     val steps: Int? = null,
     val caloriesKcal: Double? = null,
@@ -238,6 +239,16 @@ object MqttDiscovery {
                 jsonField = "stress",
                 stateClass = "measurement",
                 icon = "mdi:emoticon-neutral-outline",
+            )
+        }
+
+        if (WearableCapability.FATIGUE in caps) {
+            sensors += SensorDescriptor(
+                key = "fatigue",
+                name = "Fatigue",
+                jsonField = "fatigue",
+                stateClass = "measurement",
+                icon = "mdi:battery-outline",
             )
         }
 
@@ -549,6 +560,9 @@ object MqttDiscovery {
             }
             if ("stress" in activeFields) {
                 snapshot.stressScore?.let { put("stress", it) }
+            }
+            if ("fatigue" in activeFields) {
+                snapshot.fatigueScore?.let { put("fatigue", it) }
             }
             if ("temperature" in activeFields) {
                 snapshot.temperatureCelsius?.let { put("temperature", it) }
