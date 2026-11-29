@@ -239,6 +239,7 @@ class RingDecoder(private val clock: JringClock? = null) {
             val fatigue = bytes[5].toInt() and 0xFF
             val stress = if (bytes.size > 6) bytes[6].toInt() and 0xFF else 0
             val bloodSugarRaw = if (bytes.size > 7) bytes[7].toInt() and 0xFF else 0
+            val hrv = if (bytes.size > 8) bytes[8].toInt() and 0xFF else 0
 
             if (hr > 0) add(RingDecodedEvent.HeartRateSample(bpm = hr, _timestamp = now))
             if (systolic > 0 || diastolic > 0) add(RingDecodedEvent.HistoryMeasurement(
@@ -264,6 +265,14 @@ class RingDecoder(private val clock: JringClock? = null) {
             if (bloodSugarRaw > 0) add(RingDecodedEvent.HistoryMeasurement(
                 kind_field = MeasurementKind.BLOOD_SUGAR,
                 value = (bloodSugarRaw / 10.0) * 18.016,
+                _timestamp = now,
+            ))
+            // HRV: byte[8] (the vendor's onReceiveSensorData i8), in ms. Same "> 0" rule as every
+            // other field — the SR08-class firmware zeroes the byte when it has no reading, and a
+            // 0 is not a plausible HRV anyway ([RingEventBridge.hrvRange] starts at 1).
+            if (hrv > 0) add(RingDecodedEvent.HistoryMeasurement(
+                kind_field = MeasurementKind.HRV,
+                value = hrv.toDouble(),
                 _timestamp = now,
             ))
         }

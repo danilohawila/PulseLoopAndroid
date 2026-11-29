@@ -84,13 +84,15 @@ class RingDecoderTest {
         payload[4] = 40.toByte()   // fatigue at byte[5]
         payload[5] = 30.toByte()   // stress at byte[6]
         payload[6] = 51.toByte()   // blood sugar ×10 at byte[7] → 5.1 mmol/L → 91.88 mg/dL
+        payload[7] = 45.toByte()   // HRV at byte[8]
         val data = composeRingPacket(0x24, payload)
         val events = RingDecoder().decode(data)
-        assertTrue(events.size >= 6) // HR + systolic + diastolic + SpO2 + fatigue + stress + sugar
+        assertTrue(events.size >= 7) // HR + systolic + diastolic + SpO2 + fatigue + stress + sugar + HRV
         assertTrue(events.any { it is RingDecodedEvent.HeartRateSample && (it as RingDecodedEvent.HeartRateSample).bpm == 72 })
         assertTrue(events.any { it is RingDecodedEvent.Spo2Result && (it as RingDecodedEvent.Spo2Result).value == 97 })
         assertTrue(events.any { it is RingDecodedEvent.StressSample && (it as RingDecodedEvent.StressSample).value == 30 })
         assertTrue(events.any { it is RingDecodedEvent.HistoryMeasurement && (it as RingDecodedEvent.HistoryMeasurement).kind_field == MeasurementKind.FATIGUE && it.value == 40.0 })
+        assertTrue(events.any { it is RingDecodedEvent.HistoryMeasurement && (it as RingDecodedEvent.HistoryMeasurement).kind_field == MeasurementKind.HRV && it.value == 45.0 })
         val sugar = events.filterIsInstance<RingDecodedEvent.HistoryMeasurement>().firstOrNull { it.kind_field == MeasurementKind.BLOOD_SUGAR }
         assertNotNull(sugar)
         assertEquals(91.88, sugar!!.value, 0.01)
@@ -104,6 +106,8 @@ class RingDecoderTest {
         payload[2] = 0.toByte()    // diastolic = 0 → skip
         payload[3] = 98.toByte()   // SpO2 = 98
         payload[4] = 0.toByte()    // stress = 0 → skip
+        // payload[7] (HRV, frame byte[8]) stays 0 → skip — the SR08-class firmware's real frames
+        // zero bytes 6-8 exactly like this
         val data = composeRingPacket(0x24, payload)
         val events = RingDecoder().decode(data)
         assertEquals(1, events.size)

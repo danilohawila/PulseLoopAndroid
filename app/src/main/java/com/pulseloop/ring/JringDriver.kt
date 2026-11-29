@@ -41,6 +41,10 @@ object JringCoordinator : WearableCoordinator {
         WearableCapability.BLOOD_SUGAR,      // combined measurement byte[7] (mmol/L ×10)
         WearableCapability.STRESS,           // combined measurement byte[6]
         WearableCapability.FATIGUE,          // combined measurement byte[5]
+        WearableCapability.HRV,              // combined measurement byte[8] — the one field the
+                                             // decoder used to drop (docs/pr28-review-findings.md
+                                             // #20). Firmware may zero it, like bytes 6–7; the card
+                                             // shows "No data" until a nonzero frame arrives.
         WearableCapability.MANUAL_HEART_RATE,
         WearableCapability.MANUAL_SPO2,
         WearableCapability.REALTIME_HEART_RATE,
@@ -209,7 +213,22 @@ class JringSyncEngine(
                 0 -> if (event.state == 0) writer?.enqueue(encoder.makeBindAppStartCommand()) // INIT → APP_START
                 2 -> writer?.enqueue(encoder.makeBindSuccessCommand())                         // ACK → SUCCESS
             }
-            is RingDecodedEvent.BandFunction -> bandCapabilities = event.capabilities
+            is RingDecodedEvent.BandFunction -> {
+                // Once per connection (the 0x20 query rides every runStartup pass): name the
+                // bits we can read, in clear, for the wearable log. The raw frame itself
+                // already rides raw_packets; per the Diagnostic contract this line carries
+                // interpreted flags only, no raw payload.
+                if (bandCapabilities == null) {
+                    PulseEventBus.publishBlocking(PulseEvent.Diagnostic(
+                        "band function: temperature=${event.capabilities.hasTemperature}, " +
+                            "separateSpo2Mode=${event.capabilities.separateBloodOxygenMode}, " +
+                            "spo2OfflineHistory=${event.capabilities.hasOxygenOfflineHistory}, " +
+                            "pressureHistory=${event.capabilities.hasPressureHistory}",
+                        RingDeviceType.JRING,
+                    ))
+                }
+                bandCapabilities = event.capabilities
+            }
             else -> {}
         }
     }

@@ -1608,6 +1608,12 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
         !isYcbtProtocol && !isJringProtocol
     val supportsSpo2Setting = WearableCapability.SPO2 in capabilities &&
         !isJringProtocol
+    // Same exclusion as stress above: jring's wire format has no HRV monitor command —
+    // [JringSyncEngine.applyMeasurementSettings] only arms the automatic HR (0x19). HRV arrives
+    // opportunistically in the 0x24 combined frame, so a toggle here would be a no-op the ring
+    // never sees. The capability bit (needed for the card) is not enough to offer the setting.
+    val supportsHrvSetting = WearableCapability.HRV in capabilities &&
+        !isJringProtocol
 
     var cfgHrEnabled by remember { mutableStateOf(true) }
     var cfgHrInterval by remember { mutableStateOf(5) }
@@ -1636,7 +1642,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
             if (it <= 0) 0 else it.coerceIn(minimumInterval, 60)
         }
         cfgStress = (config?.stressEnabled ?: true) && supportsStressSetting
-        cfgHrv = (config?.hrvEnabled ?: true) && WearableCapability.HRV in capabilities
+        cfgHrv = (config?.hrvEnabled ?: true) && supportsHrvSetting
         cfgTemp = (config?.temperatureEnabled ?: true) && WearableCapability.TEMPERATURE in capabilities
         cfgAppSpo2 = scheduledSpo2Prefs.enabled
         cfgAppSpo2Interval = scheduledSpo2Prefs.intervalMinutes
@@ -1686,7 +1692,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                             steps = intervalSteps,
                         )
                     }
-                    if (supportsSpo2Setting || supportsScheduledSpo2 || supportsStressSetting || WearableCapability.HRV in capabilities || WearableCapability.TEMPERATURE in capabilities) {
+                    if (supportsSpo2Setting || supportsScheduledSpo2 || supportsStressSetting || supportsHrvSetting || WearableCapability.TEMPERATURE in capabilities) {
                         HorizontalDivider(Modifier.padding(vertical = 8.dp))
                     }
                     if (supportsSpo2Setting) {
@@ -1786,7 +1792,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                     if (supportsStressSetting) {
                         VitalToggle(stringResource(R.string.metric_stress), cfgStress) { cfgStress = it }
                     }
-                    if (WearableCapability.HRV in capabilities) {
+                    if (supportsHrvSetting) {
                         VitalToggle(stringResource(R.string.abbr_hrv), cfgHrv) { cfgHrv = it }
                     }
                     if (WearableCapability.TEMPERATURE in capabilities) {
@@ -1807,7 +1813,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                                         spo2IntervalMinutes = if (!supportsSpo2Interval || cfgSpo2Interval <= 0) 0
                                             else cfgSpo2Interval.coerceIn(minimumInterval, 60),
                                         stressEnabled = cfgStress && supportsStressSetting,
-                                        hrvEnabled = cfgHrv && WearableCapability.HRV in capabilities,
+                                        hrvEnabled = cfgHrv && supportsHrvSetting,
                                         temperatureEnabled = cfgTemp && WearableCapability.TEMPERATURE in capabilities,
                                         updatedAt = System.currentTimeMillis(),
                                     )
