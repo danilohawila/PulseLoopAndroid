@@ -90,6 +90,8 @@ calibration offsets.
 - **User profile** (Settings → User Profile) — age, height, weight, and sex stored locally on-device and sent to 56ff/Jring rings for blood sugar (profile-derived estimate) and calorie algorithms. Blood pressure is a direct sensor reading. Colmi rings do not use this.
 - **Blood pressure calibration** (Settings → Calibration) — enter reference systolic/diastolic values from a cuff to apply an offset. 56ff/Jring only.
 - **Blood sugar calibration** (Settings → Calibration) — enter a reference glucose reading from lab work or a glucometer to calibrate the ring's profile-derived blood sugar estimates. 56ff/Jring only.
+- **Measurement Frequency** (Settings → Measurement Frequency) — configurable all-day heart-rate interval per ring family: **56ff/Jring** supports 5–60 min (default 30), YCBT/SmartHealth 30–120 min, Colmi 5–60 min. On the jring, an extra opt-in schedules the app itself to trigger the ring's combined measurement (SpO₂, blood pressure, stress, fatigue & blood sugar) every 15–180 min in the background, since that ring only records heart rate on its own.
+- **AI Coach providers** (Settings → AI Coach) — in addition to OpenAI, Google Gemini, OpenRouter, MiniMax and self-hosted/local servers, the coach can run through **OpenCode Console** (pay-as-you-go, `opencode.ai/inference`) and **OpenCode Go** (monthly subscription, `opencode.ai/inference/go`) with a live model catalog and per-model reasoning levels.
 - **Privacy & Data** (Settings → Privacy & Data) — demo-data controls (reseed/clear) and the anonymized diagnostics export for bug reports.
 - **MQTT** (Settings → MQTT) — publishes real ring vitals, daily activity, sleep stages, and live workout streaming (~5 s throttle) to any MQTT broker with configurable topics, auto-discovery payloads, and background sync intervals. See [docs/mqtt.md](docs/mqtt.md) for topic formats, capability-based sensor selection, and example payloads.
 
@@ -197,6 +199,10 @@ direct PPG sensor reading. Blood sugar (byte[7]) is a profile-derived estimate.
 ### Ring Configuration
 
 **App identity (0x48)** — persistent app ID sent on connect so the ring routes data to this app.
+
+**Automatic heart rate schedule (0x19)** — arms the ring's continuous background HR logging (00:00–23:59). The interval is configurable per ring in **Settings → Measurement Frequency**: 5–60 min on 56ff/Jring (default 30), and it is re-applied on every connect and after each live measurement.
+
+**Scheduled combined measurement** — 56ff/Jring rings only record heart rate in the background on their own. When enabled in **Settings → Measurement Frequency**, the app connects on its own schedule (15–180 min) and triggers the ring's combined measurement (`0x23` → `0x24`), storing SpO₂, blood pressure, stress, fatigue and blood sugar alongside HR.
 
 **User profile (0x02)** — age, gender, height, and weight pushed to the ring in metric
 units to feed the ring's on-device blood sugar (profile-derived estimate) and calorie
