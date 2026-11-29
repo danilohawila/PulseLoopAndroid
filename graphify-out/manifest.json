@@ -588,10 +588,10 @@
     "semantic_hash": "fbfebcbeb873ab5bbef7cf23b0764861"
   },
   "app/src/main/java/com/pulseloop/mqtt/MqttDiscovery.kt": {
-    "mtime": 1795901324.0386646,
-    "seen": 1795915308.8515766,
-    "ast_hash": "3df0c42c9fd0f58e16e27552483e9eaf",
-    "semantic_hash": "3df0c42c9fd0f58e16e27552483e9eaf"
+    "mtime": 1795958166.7713401,
+    "seen": 1795958415.577987,
+    "ast_hash": "dd4900edcc74013cf290851de21860da",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/mqtt/MqttExportWorker.kt": {
     "mtime": 1795901324.0386646,
@@ -600,10 +600,10 @@
     "semantic_hash": "ac3965266bc4a54551c5a01c60b97540"
   },
   "app/src/main/java/com/pulseloop/mqtt/MqttExporter.kt": {
-    "mtime": 1795901324.0386646,
-    "seen": 1795915308.8515785,
-    "ast_hash": "b91620833b7e67239148b9064c1d6547",
-    "semantic_hash": "b91620833b7e67239148b9064c1d6547"
+    "mtime": 1795958170.9903512,
+    "seen": 1795958415.5779893,
+    "ast_hash": "69638abf11a3d2cc3ec0891b0ea0ab97",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/mqtt/MqttLivePublisher.kt": {
     "mtime": 1795901324.0386646,
@@ -1074,10 +1074,10 @@
     "semantic_hash": "8750b6951ccf1bad0dddf2b1f1b893f6"
   },
   "app/src/main/java/com/pulseloop/service/EventPersistenceSubscriber.kt": {
-    "mtime": 1795901324.0446646,
-    "seen": 1795915308.8516538,
-    "ast_hash": "44b74837e36583af7dfb104144be07f5",
-    "semantic_hash": "44b74837e36583af7dfb104144be07f5"
+    "mtime": 1795958214.7514675,
+    "seen": 1795958415.5780795,
+    "ast_hash": "8615f27292c771d0d09103fc18fa8308",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/service/GpsRouteRecorder.kt": {
     "mtime": 1795901324.0446646,
@@ -1140,10 +1140,10 @@
     "semantic_hash": "5e6b7a875c749c891f5fb47a20752a27"
   },
   "app/src/main/java/com/pulseloop/service/RingSyncWorker.kt": {
-    "mtime": 1795901324.0456645,
-    "seen": 1795915308.851664,
-    "ast_hash": "4cd286a6a18d7a98f34fb1e01a2a5c9d",
-    "semantic_hash": "4cd286a6a18d7a98f34fb1e01a2a5c9d"
+    "mtime": 1795958214.7514675,
+    "seen": 1795958415.578092,
+    "ast_hash": "a804989db8efaad9c38871b662e9cf26",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/service/RouteDistanceEngine.kt": {
     "mtime": 1795901324.0456645,
@@ -1158,10 +1158,10 @@
     "semantic_hash": "113c80be6c595ad038d36663e59b3d06"
   },
   "app/src/main/java/com/pulseloop/service/ScheduledSpo2Worker.kt": {
-    "mtime": 1795914220.1760163,
-    "seen": 1795915308.851667,
-    "ast_hash": "3d70786e59f43ab582a062b9a1210fe7",
-    "semantic_hash": "3d70786e59f43ab582a062b9a1210fe7"
+    "mtime": 1795958214.7514675,
+    "seen": 1795958415.5780954,
+    "ast_hash": "495e26a23d5584fab17520966047fc48",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/service/SleepGapBridge.kt": {
     "mtime": 1795901324.0456645,
@@ -1314,10 +1314,10 @@
     "semantic_hash": "35a234d7a2128eab89c70845781025d4"
   },
   "app/src/main/java/com/pulseloop/ui/PulseLoopApp.kt": {
-    "mtime": 1795901324.0476646,
-    "seen": 1795915308.8516912,
-    "ast_hash": "adda3dc3edafe07948c18374557d20dd",
-    "semantic_hash": "adda3dc3edafe07948c18374557d20dd"
+    "mtime": 1795958259.8546004,
+    "seen": 1795958415.5781248,
+    "ast_hash": "297629948021c810cd7296c1af6a4992",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/ui/components/ActivityMeta.kt": {
     "mtime": 1795901324.0476646,
@@ -1572,10 +1572,10 @@
     "semantic_hash": "baff75d8fed78cf73554bd76c6ace167"
   },
   "app/src/main/java/com/pulseloop/ui/screens/SettingsScreen.kt": {
-    "mtime": 1795910862.6033566,
-    "seen": 1795915308.8517315,
-    "ast_hash": "328789bd60e25f7dcefd526ca3bbb17d",
-    "semantic_hash": "328789bd60e25f7dcefd526ca3bbb17d"
+    "mtime": 1795958259.8546004,
+    "seen": 1795958415.578175,
+    "ast_hash": "e7acd474386d86e8488dff9fe8f93d31",
+    "semantic_hash": ""
   },
   "app/src/main/java/com/pulseloop/ui/screens/SettingsSubScreens.kt": {
     "mtime": 1795920927.974417,
@@ -2028,10 +2028,10 @@
     "semantic_hash": "631ba334c6488163ee104e053c1e32d7"
   },
   "app/src/test/java/com/pulseloop/mqtt/MqttDiscoveryTest.kt": {
-    "mtime": 1795901324.0636647,
-    "seen": 1795915308.8518035,
-    "ast_hash": "27959a3973d29b0ba3eba54d6c7d3d58",
-    "semantic_hash": "27959a3973d29b0ba3eba54d6c7d3d58"
+    "mtime": 1795958303.521787,
+    "seen": 1795958415.5782657,
+    "ast_hash": "e38120ef46827b22250c81f40a40a076",
+    "semantic_hash": ""
   },
   "app/src/test/java/com/pulseloop/mqtt/MqttPrefsStoreTest.kt": {
     "mtime": 1795901324.0636647,
@@ -2640,9 +2640,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795920943.0984633,
-    "seen": 1795921055.6180267,
-    "ast_hash": "ab1a194649c3063d3058898946710db7",
+    "mtime": 1795958324.6858754,
+    "seen": 1795958415.5783846,
+    "ast_hash": "74892da8413ea4082e2e746efc138072",
     "semantic_hash": ""
   },
   "README.ru.md": {
@@ -2688,9 +2688,9 @@
     "semantic_hash": ""
   },
   "docs/mqtt.md": {
-    "mtime": 1795901324.0726647,
-    "seen": 1795921055.6180353,
-    "ast_hash": "d9fbd8747fda7d0450f5e5db04dfac1c",
+    "mtime": 1795958319.3428533,
+    "seen": 1795958415.5783958,
+    "ast_hash": "a9eb2b28cfc2fe5dbb29d0d0222179a3",
     "semantic_hash": ""
   },
   "docs/pr21-ios-parity-handoff.md": {
@@ -2925,6 +2925,60 @@
     "mtime": 1795901324.082665,
     "seen": 1795921055.6180754,
     "ast_hash": "eb03c70d3fcefafcf24e53dcdaeeadd8",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/com/pulseloop/grafana/GrafanaCloudExportWorker.kt": {
+    "mtime": 1795958209.7774541,
+    "seen": 1795958415.5779576,
+    "ast_hash": "d5512e81fe5cfd05fdbf65bd908a8f30",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/com/pulseloop/grafana/GrafanaCloudExporter.kt": {
+    "mtime": 1795958370.1860619,
+    "seen": 1795958415.5779598,
+    "ast_hash": "afa62a8c6bf194154195fd157279847f",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/com/pulseloop/grafana/GrafanaCloudPrefsStore.kt": {
+    "mtime": 1795958180.4673765,
+    "seen": 1795958415.577961,
+    "ast_hash": "2c089a6dbbe65d679fa34f184d9c83d5",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/com/pulseloop/grafana/GrafanaLineProtocol.kt": {
+    "mtime": 1795958434.2033162,
+    "seen": 1795958442.2156897,
+    "ast_hash": "81ac4433c1ddb1c02506823cf8ae14ee",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/GrafanaCloudSettingsScreen.kt": {
+    "mtime": 1795958254.7215781,
+    "seen": 1795958415.5781634,
+    "ast_hash": "0645a37072f17edb119ef794c38bdd08",
+    "semantic_hash": ""
+  },
+  "app/src/test/java/com/pulseloop/grafana/GrafanaCloudExporterTest.kt": {
+    "mtime": 1795958294.2587478,
+    "seen": 1795958415.5782504,
+    "ast_hash": "74cfe230b3cbe7c1ba6d0590fe0f5a73",
+    "semantic_hash": ""
+  },
+  "app/src/test/java/com/pulseloop/grafana/GrafanaCloudPrefsStoreTest.kt": {
+    "mtime": 1795958288.3647227,
+    "seen": 1795958415.5782518,
+    "ast_hash": "10b538c3b2efcd7744fc9bbaf6ff20b4",
+    "semantic_hash": ""
+  },
+  "app/src/test/java/com/pulseloop/grafana/GrafanaLineProtocolTest.kt": {
+    "mtime": 1795958387.8411329,
+    "seen": 1795958415.5782528,
+    "ast_hash": "ff2939fe77a0df60a3e4ba1bf15eabe9",
+    "semantic_hash": ""
+  },
+  "docs/grafana-cloud.md": {
+    "mtime": 1795958316.4828413,
+    "seen": 1795958415.578391,
+    "ast_hash": "bdd1b92f737c881f4762f27685b63bf1",
     "semantic_hash": ""
   }
 }
