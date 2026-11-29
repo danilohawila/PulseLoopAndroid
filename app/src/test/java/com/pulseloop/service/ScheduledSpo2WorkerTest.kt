@@ -77,4 +77,14 @@ class ScheduledSpo2WorkerTest {
         assertEquals(false, ScheduledSpo2Worker.shouldEnqueueNext(isStopped = true))
         assertEquals(true, ScheduledSpo2Worker.shouldEnqueueNext(isStopped = false))
     }
+
+    @Test
+    fun `jring uses hr interval or defaults to 30 min`() {
+        assertEquals(15, ScheduledSpo2Worker.computeRingIntervalMinutes(
+            isYcbt = false, hrIntervalMinutes = 15, spo2IntervalMinutes = 0, spo2Enabled = false, isJring = true,
+        ))
+        assertEquals(30, ScheduledSpo2Worker.computeRingIntervalMinutes(
+            isYcbt = false, hrIntervalMinutes = 0, spo2IntervalMinutes = 0, spo2Enabled = false, isJring = true,
+        ))
+    }
 }

@@ -32,7 +32,7 @@ class ScheduledSpo2Prefs internal constructor(private val prefs: android.content
      */
     var intervalMinutes: Int
         get() = prefs.getInt(KEY_INTERVAL_MINUTES, DEFAULT_INTERVAL_MINUTES)
-        set(value) { prefs.edit().putInt(KEY_INTERVAL_MINUTES, sanitizeIntervalMinutes(value)).apply() }
+        set(value) { prefs.edit().putInt(KEY_INTERVAL_MINUTES, value.coerceIn(MIN_JRING_INTERVAL_MINUTES, MAX_INTERVAL_MINUTES)).apply() }
 
     /**
      * Whether to hide estimated hourly SpO₂ (computed by the ring from heart rate) and only
@@ -48,28 +48,35 @@ class ScheduledSpo2Prefs internal constructor(private val prefs: android.content
         private const val KEY_INTERVAL_MINUTES = "interval_minutes"
         private const val KEY_HIDE_ESTIMATED = "hide_estimated"
 
-        /** Options are 60/120/180; 60 is what the app ran at before a choice existed. */
+        /** Options are 15..180 in 5-min steps for JRING, or 60/120/180 for YCBT; 60 is the default. */
         const val DEFAULT_INTERVAL_MINUTES = 60
         const val MIN_INTERVAL_MINUTES = 60
         const val MAX_INTERVAL_MINUTES = 180
+        const val MIN_JRING_INTERVAL_MINUTES = 15
+        const val MAX_JRING_INTERVAL_MINUTES = 180
 
-        fun sanitizeIntervalMinutes(minutes: Int): Int {
+        fun sanitizeIntervalMinutes(minutes: Int, isJring: Boolean = false): Int {
+            if (isJring) {
+                val snapped = ((minutes + 2) / 5) * 5
+                return snapped.coerceIn(MIN_JRING_INTERVAL_MINUTES, MAX_JRING_INTERVAL_MINUTES)
+            }
             val snapped = ((minutes + 30) / 60) * 60
             return snapped.coerceIn(MIN_INTERVAL_MINUTES, MAX_INTERVAL_MINUTES)
         }
 
         /**
-         * Rings this is offered for: a manual SpO₂ that ends with the ring's own `04 0e` verdict,
-         * so the run has a known end and the connection can be released right after it. The YCBT
-         * protocol families signal that today (issue #59) — `COLMI_SMART_HEALTH` included, which
-         * rides the same [com.pulseloop.ring.YCBTDriver] but is its own `RingDeviceType`, so the
-         * original `== YCBT` check hid both #103 controls from those rings (issue #103,
-         * Albabit's `colmi-smarthealth` unit, 2026-10-23).
+         * Rings this is offered for:
+         * - YCBT / COLMI_SMART_HEALTH: manual SpO₂ that ends with the ring's `04 0e` verdict (issue #103).
+         * - JRING: combined spot measurement (`0x23` → `0x24`) so the app can collect SpO₂, blood
+         *   pressure, stress, fatigue and blood sugar on a custom background schedule.
          */
         fun isSupported(device: DeviceEntity?): Boolean =
-            device != null && device.deviceType in setOf(
-                RingDeviceType.YCBT,
-                RingDeviceType.COLMI_SMART_HEALTH,
-            ) && WearableCapability.MANUAL_SPO2 in device.capabilities
+            device != null && (
+                (device.deviceType in setOf(
+                    RingDeviceType.YCBT,
+                    RingDeviceType.COLMI_SMART_HEALTH,
+                ) && WearableCapability.MANUAL_SPO2 in device.capabilities) ||
+                device.deviceType == RingDeviceType.JRING
+            )
     }
 }

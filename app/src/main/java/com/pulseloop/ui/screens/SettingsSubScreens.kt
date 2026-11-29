@@ -1686,7 +1686,7 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                             steps = intervalSteps,
                         )
                     }
-                    if (supportsSpo2Setting || supportsStressSetting || WearableCapability.HRV in capabilities || WearableCapability.TEMPERATURE in capabilities) {
+                    if (supportsSpo2Setting || supportsScheduledSpo2 || supportsStressSetting || WearableCapability.HRV in capabilities || WearableCapability.TEMPERATURE in capabilities) {
                         HorizontalDivider(Modifier.padding(vertical = 8.dp))
                     }
                     if (supportsSpo2Setting) {
@@ -1717,19 +1717,42 @@ fun MeasurementSettingsScreen(coordinator: RingSyncCoordinator?, onBack: () -> U
                                 steps = spo2IntervalSteps,
                             )
                         }
-                        // Issue #103: this ring's own SpO₂ is computed from heart rate, so the app
-                        // can run the ring's real spot measurement on the schedule instead.
-                        if (supportsScheduledSpo2) {
-                            VitalToggle(stringResource(R.string.measurement_app_spo2), cfgAppSpo2) {
-                                cfgAppSpo2 = it
-                                cfgSavedMsg = null
-                            }
-                            if (cfgAppSpo2) {
+                    }
+                    // Issue #103 (YCBT spot SpO₂) + jring scheduled combined vitals (0x23 → 0x24).
+                    if (supportsScheduledSpo2) {
+                        VitalToggle(
+                            stringResource(if (isJringProtocol) R.string.measurement_app_jring_vitals else R.string.measurement_app_spo2),
+                            cfgAppSpo2,
+                        ) {
+                            cfgAppSpo2 = it
+                            cfgSavedMsg = null
+                        }
+                        if (cfgAppSpo2) {
+                            Text(
+                                stringResource(if (isJringProtocol) R.string.measurement_app_jring_vitals_desc else R.string.measurement_app_spo2_desc),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            if (isJringProtocol) {
                                 Text(
-                                    stringResource(R.string.measurement_app_spo2_desc),
-                                    style = MaterialTheme.typography.bodySmall,
+                                    stringResource(R.string.measurement_every_min, cfgAppSpo2Interval),
+                                    style = MaterialTheme.typography.labelMedium,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
+                                val jringMin = ScheduledSpo2Prefs.MIN_JRING_INTERVAL_MINUTES
+                                val jringMax = ScheduledSpo2Prefs.MAX_JRING_INTERVAL_MINUTES
+                                val jringSteps = ((jringMax - jringMin) / 5 - 1).coerceAtLeast(0)
+                                Slider(
+                                    enabled = cfgLoaded,
+                                    value = cfgAppSpo2Interval.coerceIn(jringMin, jringMax).toFloat(),
+                                    onValueChange = {
+                                        cfgAppSpo2Interval = ScheduledSpo2Prefs.sanitizeIntervalMinutes(it.toInt(), isJring = true)
+                                        cfgSavedMsg = null
+                                    },
+                                    valueRange = jringMin.toFloat()..jringMax.toFloat(),
+                                    steps = jringSteps,
+                                )
+                            } else {
                                 // Independent of the ring's SpO₂ interval: the app starts these runs
                                 // itself, so the ring's limits don't apply (issue #103). Each run is
                                 // ~50 s of red LED, which is what 2–3 h spacing is for.

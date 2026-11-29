@@ -227,6 +227,8 @@
     <string name="measurement_spo2_same_as_hr">Как у пульса, но не чаще раза в 60 мин</string>
     <string name="measurement_app_spo2">Измерять SpO₂ из приложения</string>
     <string name="measurement_app_spo2_desc">Круглосуточный SpO₂ этого кольца рассчитывается по пульсу. Если включено, PulseLoop по расписанию ниже запускает настоящий разовый замер между собственными замерами кольца — примерно на минуту, что расходует больше заряда. Android может откладывать или пропускать запуски, пока телефон в режиме сна.</string>
+    <string name="measurement_app_jring_vitals">Измерять все показатели из приложения</string>
+    <string name="measurement_app_jring_vitals_desc">jring самостоятельно записывает в фоне только пульс. Если включено, PulseLoop автоматически запускает комбинированный замер (SpO₂, давление, стресс, усталость и сахар в крови) по расписанию ниже.</string>
     <string name="measurement_every_hour">Каждый час</string>
     <plurals name="measurement_every_hours">
         <item quantity="one">Каждый %1$d час</item>

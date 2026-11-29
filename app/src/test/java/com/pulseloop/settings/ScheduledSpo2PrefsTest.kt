@@ -111,4 +111,17 @@ class ScheduledSpo2PrefsTest {
         )
         assertFalse(ScheduledSpo2Prefs.isSupported(device))
     }
+
+    @Test
+    fun `JRING is supported and sanitizes intervals in 5-min steps from 15 to 180`() {
+        val device = DeviceEntity(
+            deviceTypeRaw = RingDeviceType.JRING.name,
+            capabilitiesRaw = WearableCapability.SPO2.key,
+        )
+        assertTrue(ScheduledSpo2Prefs.isSupported(device))
+        assertEquals(15, ScheduledSpo2Prefs.sanitizeIntervalMinutes(5, isJring = true))
+        assertEquals(30, ScheduledSpo2Prefs.sanitizeIntervalMinutes(30, isJring = true))
+        assertEquals(45, ScheduledSpo2Prefs.sanitizeIntervalMinutes(44, isJring = true))
+        assertEquals(180, ScheduledSpo2Prefs.sanitizeIntervalMinutes(240, isJring = true))
+    }
 }

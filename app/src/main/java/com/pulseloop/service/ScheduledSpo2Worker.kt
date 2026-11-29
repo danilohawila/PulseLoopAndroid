@@ -122,19 +122,26 @@ class ScheduledSpo2Worker(
             hrIntervalMinutes: Int,
             spo2IntervalMinutes: Int,
             spo2Enabled: Boolean,
+            isJring: Boolean = false,
         ): Int? {
-            val minutes = if (isYcbt) {
-                hrIntervalMinutes.takeIf { it > 0 } ?: 60
-            } else {
-                if (!spo2Enabled) return null
-                spo2IntervalMinutes.takeIf { it > 0 } ?: hrIntervalMinutes
+            val minutes = when {
+                isJring -> hrIntervalMinutes.takeIf { it > 0 } ?: 30
+                isYcbt -> hrIntervalMinutes.takeIf { it > 0 } ?: 60
+                else -> {
+                    if (!spo2Enabled) return null
+                    spo2IntervalMinutes.takeIf { it > 0 } ?: hrIntervalMinutes
+                }
             }
             return minutes.coerceIn(5, 120)
         }
 
         private suspend fun intervalMinutes(db: PulseLoopDatabase): Int? {
-            val settings = loadPersistedMeasurementSettings(db) ?: return null
             val device = db.deviceDao().currentReal()
+            val isJring = device?.deviceType == com.pulseloop.ring.RingDeviceType.JRING
+            val settings = loadPersistedMeasurementSettings(db)
+            if (settings == null) {
+                return if (isJring) 30 else null
+            }
             val isYcbt = device?.deviceType in setOf(
                 com.pulseloop.ring.RingDeviceType.YCBT,
                 com.pulseloop.ring.RingDeviceType.COLMI_SMART_HEALTH,
@@ -144,6 +151,7 @@ class ScheduledSpo2Worker(
                 hrIntervalMinutes = settings.hrIntervalMinutes,
                 spo2IntervalMinutes = settings.spo2IntervalMinutes,
                 spo2Enabled = settings.spo2Enabled,
+                isJring = isJring,
             )
         }
     }
@@ -157,14 +165,16 @@ class ScheduledSpo2Worker(
         val db = PulseLoopDatabase.getInstance(applicationContext)
         var skippedForRingReading = false
         try {
+            val device = db.deviceDao().currentReal()
+            if (!ScheduledSpo2Prefs.isSupported(device)) return Result.success()
+            val isJring = device?.deviceType == com.pulseloop.ring.RingDeviceType.JRING
             val ringInterval = intervalMinutes(db) ?: return Result.success()
-            if (!ScheduledSpo2Prefs.isSupported(db.deviceDao().currentReal())) return Result.success()
-            if (!ScheduledSpo2Slots.isClear(ZonedDateTime.now(), ringInterval)) {
+            if (!isJring && !ScheduledSpo2Slots.isClear(ZonedDateTime.now(), ringInterval)) {
                 Log.i(TAG, "Skipped: too close to the ring's own reading")
                 skippedForRingReading = true
                 return Result.success()
             }
-            skippedForRingReading = !measureInternal(db, ringInterval)
+            skippedForRingReading = !measureInternal(db, ringInterval, isJring)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -195,13 +205,15 @@ class ScheduledSpo2Worker(
      * had drifted too close to the ring's own reading — the caller then schedules a retry via
      * [ScheduledSpo2Slots.nextClear].
      */
-    private suspend fun measureInternal(db: PulseLoopDatabase, ringInterval: Int): Boolean {
+    private suspend fun measureInternal(db: PulseLoopDatabase, ringInterval: Int, isJring: Boolean = false): Boolean {
         // The app's own link, if it has one: a second client can't connect while it holds GATT.
         AppServices.peek()?.coordinator?.let { coordinator ->
             val ran = withContext(Dispatchers.Main) {
                 if (!coordinator.isConnected) return@withContext false
                 // A workout polls SpO₂ itself, and a measurement in flight holds the sensor.
-                if (!coordinator.workoutHRActive) coordinator.measureSpO2Only()
+                if (!coordinator.workoutHRActive) {
+                    if (isJring) coordinator.measureCombined() else coordinator.measureSpO2Only()
+                }
                 true
             }
             if (ran) return true
@@ -252,12 +264,17 @@ class ScheduledSpo2Worker(
             // into the ring's own reading while draining history does not fight the ring for the
             // sensor. The finally block tears GATT down cleanly and the caller retries after the
             // ring's reading (issue #103).
-            if (!ScheduledSpo2Slots.isClearToMeasure(ZonedDateTime.now(), ringInterval)) {
+            if (!isJring && !ScheduledSpo2Slots.isClearToMeasure(ZonedDateTime.now(), ringInterval)) {
                 Log.i(TAG, "Skipped after sync: too close to the ring's own reading")
                 return false
             }
-            val value = withContext(Dispatchers.Main) { coordinator.measureSpO2Only() }
-            Log.i(TAG, "Scheduled SpO2: ${value ?: "no reading"}")
+            if (isJring) {
+                withContext(Dispatchers.Main) { coordinator.measureCombined() }
+                Log.i(TAG, "Scheduled jring combined vitals measurement completed")
+            } else {
+                val value = withContext(Dispatchers.Main) { coordinator.measureSpO2Only() }
+                Log.i(TAG, "Scheduled SpO2: ${value ?: "no reading"}")
+            }
             // The stop frame is only enqueued; let it reach the ring before the link closes.
             client.awaitOpsFlushed()
             com.pulseloop.mqtt.MqttExportWorker.enqueue(applicationContext)
