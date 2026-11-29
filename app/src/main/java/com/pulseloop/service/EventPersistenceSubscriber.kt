@@ -476,6 +476,7 @@ class EventPersistenceSubscriber(
                     // worker, so this is cheap to fire on every done.
                     HealthConnectExportWorker.enqueue(context)
                     com.pulseloop.mqtt.MqttExportWorker.enqueue(context)
+                    com.pulseloop.grafana.GrafanaCloudExportWorker.enqueue(context)
                 }
             }
             is PulseEvent.HeartRateComplete -> {}

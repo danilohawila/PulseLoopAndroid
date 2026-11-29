@@ -278,6 +278,7 @@ class ScheduledSpo2Worker(
             // The stop frame is only enqueued; let it reach the ring before the link closes.
             client.awaitOpsFlushed()
             com.pulseloop.mqtt.MqttExportWorker.enqueue(applicationContext)
+            com.pulseloop.grafana.GrafanaCloudExportWorker.enqueue(applicationContext)
             return true
         } finally {
             withContext(NonCancellable) {

@@ -1312,4 +1312,29 @@
     <string name="mqtt_remove_confirm_action">Clear</string>
     <string name="mqtt_cancel">Cancel</string>
     <string name="mqtt_removed_feedback">Cleared retained MQTT topics</string>
+
+    <string name="grafana_row_title">Grafana Cloud</string>
+    <string name="grafana_title">Grafana Cloud</string>
+    <string name="grafana_subtitle">Push ring vitals, sleep, and activity to Grafana Cloud as Prometheus metrics (Influx line protocol over HTTPS).</string>
+    <string name="grafana_enable_title">Enable Grafana Cloud push</string>
+    <string name="grafana_status_enabled">Active</string>
+    <string name="grafana_status_disabled">Disabled</string>
+    <string name="grafana_status_incomplete">Endpoint URL required</string>
+    <string name="grafana_endpoint_section">Endpoint &amp; Credentials</string>
+    <string name="grafana_url_label">Endpoint URL</string>
+    <string name="grafana_url_placeholder">https://prometheus-prod-…grafana.net/api/v1/push/influx/write</string>
+    <string name="grafana_url_hint">Cloud Portal → Prometheus → Details: change the remote-write path /api/prom/push to /api/v1/push/influx/write</string>
+    <string name="grafana_username_label">Username (metrics instance ID)</string>
+    <string name="grafana_token_label">Access Token</string>
+    <string name="grafana_metric_preview">Metric example: %1$s</string>
+    <string name="grafana_save_button">Save Settings</string>
+    <string name="grafana_saved_feedback">Grafana Cloud settings saved</string>
+    <string name="grafana_actions_section">Actions &amp; Status</string>
+    <string name="grafana_send_now">Send Now</string>
+    <string name="grafana_send_progress">Pushing…</string>
+    <string name="grafana_send_success">Pushed %1$d field(s) to Grafana Cloud</string>
+    <string name="grafana_send_skipped">Nothing to push yet — pair a ring and take a measurement</string>
+    <string name="grafana_last_publish">Last push %1$s — %2$s</string>
+    <string name="grafana_last_error">Last error: %1$s</string>
+    <string name="grafana_cleartext_warning">Unencrypted http:// endpoint: traffic and token travel in plaintext. Use an https:// Grafana Cloud endpoint.</string>
 </resources>

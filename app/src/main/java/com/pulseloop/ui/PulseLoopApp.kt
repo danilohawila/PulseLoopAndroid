@@ -647,6 +647,9 @@ fun PulseLoopApp() {
                 paddedComposable("settings/mqtt") {
                     com.pulseloop.ui.screens.MqttSettingsScreen(onBack = { navController.popBackStack() })
                 }
+                paddedComposable("settings/grafana") {
+                    com.pulseloop.ui.screens.GrafanaCloudSettingsScreen(onBack = { navController.popBackStack() })
+                }
                 paddedComposable("settings/nutrition") {
                     NutritionSettingsScreen(
                         onBack = { navController.popBackStack() },

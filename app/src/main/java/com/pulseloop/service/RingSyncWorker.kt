@@ -147,6 +147,7 @@ class RingSyncWorker(
                 // worker via the SyncProgress("done") event, so both sync owners cover it.
                 HealthConnectExportWorker.enqueue(applicationContext)
                 com.pulseloop.mqtt.MqttExportWorker.enqueue(applicationContext)
+                com.pulseloop.grafana.GrafanaCloudExportWorker.enqueue(applicationContext)
 
                 Result.success()
             }

@@ -1356,4 +1356,30 @@
     <string name="mqtt_remove_confirm_action">Очистить</string>
     <string name="mqtt_cancel">Отмена</string>
     <string name="mqtt_removed_feedback">Сохранённые топики MQTT очищены</string>
+
+    <!-- Grafana Cloud -->
+    <string name="grafana_row_title">Grafana Cloud</string>
+    <string name="grafana_title">Grafana Cloud</string>
+    <string name="grafana_subtitle">Отправка показателей кольца, сна и активности в Grafana Cloud как метрик Prometheus (Influx line protocol по HTTPS).</string>
+    <string name="grafana_enable_title">Включить отправку в Grafana Cloud</string>
+    <string name="grafana_status_enabled">Активно</string>
+    <string name="grafana_status_disabled">Выключено</string>
+    <string name="grafana_status_incomplete">Укажите URL эндпоинта</string>
+    <string name="grafana_endpoint_section">Эндпоинт и учётные данные</string>
+    <string name="grafana_url_label">URL эндпоинта</string>
+    <string name="grafana_url_placeholder">https://prometheus-prod-…grafana.net/api/v1/push/influx/write</string>
+    <string name="grafana_url_hint">Cloud Portal → Prometheus → Details: замените путь remote-write /api/prom/push на /api/v1/push/influx/write</string>
+    <string name="grafana_username_label">Имя пользователя (ID метрик-инстанса)</string>
+    <string name="grafana_token_label">Токен доступа</string>
+    <string name="grafana_metric_preview">Пример метрики: %1$s</string>
+    <string name="grafana_save_button">Сохранить настройки</string>
+    <string name="grafana_saved_feedback">Настройки Grafana Cloud сохранены</string>
+    <string name="grafana_actions_section">Действия и статус</string>
+    <string name="grafana_send_now">Отправить сейчас</string>
+    <string name="grafana_send_progress">Отправка…</string>
+    <string name="grafana_send_success">Отправлено полей: %1$d</string>
+    <string name="grafana_send_skipped">Пока нечего отправлять — подключите кольцо и сделайте измерение</string>
+    <string name="grafana_last_publish">Последняя отправка %1$s — %2$s</string>
+    <string name="grafana_last_error">Последняя ошибка: %1$s</string>
+    <string name="grafana_cleartext_warning">Незашифрованный эндпоинт http://: трафик и токен передаются открытым текстом. Используйте https://-эндпоинт Grafana Cloud.</string>
 </resources>

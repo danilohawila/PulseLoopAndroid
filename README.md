@@ -94,6 +94,7 @@ calibration offsets.
 - **AI Coach providers** (Settings → AI Coach) — in addition to OpenAI, Google Gemini, OpenRouter, MiniMax and self-hosted/local servers, the coach can run through **OpenCode Console** (pay-as-you-go, `opencode.ai/inference`) and **OpenCode Go** (monthly subscription, `opencode.ai/inference/go`) with a live model catalog and per-model reasoning levels.
 - **Privacy & Data** (Settings → Privacy & Data) — demo-data controls (reseed/clear) and the anonymized diagnostics export for bug reports.
 - **MQTT** (Settings → MQTT) — publishes real ring vitals, daily activity, sleep stages, and live workout streaming (~5 s throttle) to any MQTT broker with configurable topics, auto-discovery payloads, and background sync intervals. See [docs/mqtt.md](docs/mqtt.md) for topic formats, capability-based sensor selection, and example payloads.
+- **Grafana Cloud** (Settings → Grafana Cloud) — pushes the same real ring snapshot to Grafana Cloud as Prometheus metrics (`pulseloop_<metric>{device="…"}`) via the Influx line-protocol write endpoint over HTTPS, on every completed sync and scheduled measurement. No broker or extra infrastructure needed. See [docs/grafana-cloud.md](docs/grafana-cloud.md) for endpoint setup, metric naming, and troubleshooting.
 
 ### Simplified Ring Management
 - **Forget ring** — removes the ring from the app in one tap. The unbind command is sent to the ring to release it for pairing with other apps.
