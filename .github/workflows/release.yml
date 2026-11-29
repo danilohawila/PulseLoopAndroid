@@ -5,6 +5,7 @@ name: Release
 #   - versionCode (the integer after `+`) is what the in-app updater compares.
 #   - versionName (before `+`) is display-only; change it freely.
 on:
+  workflow_dispatch:
   push:
     tags:
       - 'v*'
