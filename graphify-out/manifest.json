@@ -1,0 +1,2630 @@
+{
+  ".github/workflows/ci.yml": {
+    "mtime": 1795901324.0306644,
+    "seen": 1795915308.8514745,
+    "ast_hash": "3634ff75e3a9197c04b98f5abc5cd510",
+    "semantic_hash": "3634ff75e3a9197c04b98f5abc5cd510"
+  },
+  ".github/workflows/release.yml": {
+    "mtime": 1795910862.6173565,
+    "seen": 1795915308.8514802,
+    "ast_hash": "e2fb92280fe4a3b88d9428cb291dcbb9",
+    "semantic_hash": "e2fb92280fe4a3b88d9428cb291dcbb9"
+  },
+  "app/build.gradle.kts": {
+    "mtime": 1795910862.6173565,
+    "seen": 1795915308.851483,
+    "ast_hash": "075ec9233f9d06676a020cd230b72b17",
+    "semantic_hash": "075ec9233f9d06676a020cd230b72b17"
+  },
+  "app/src/main/java/com/pulseloop/AppServices.kt": {
+    "mtime": 1795901324.0316644,
+    "seen": 1795915308.8514848,
+    "ast_hash": "197b352a8321e2e0e306f506d0173d5e",
+    "semantic_hash": "197b352a8321e2e0e306f506d0173d5e"
+  },
+  "app/src/main/java/com/pulseloop/MainActivity.kt": {
+    "mtime": 1795901324.0316644,
+    "seen": 1795915308.851486,
+    "ast_hash": "823044255a0a59823a05d26074fc3cef",
+    "semantic_hash": "823044255a0a59823a05d26074fc3cef"
+  },
+  "app/src/main/java/com/pulseloop/PhoneStepManager.kt": {
+    "mtime": 1795901324.0316644,
+    "seen": 1795915308.8514867,
+    "ast_hash": "1ce68adb6142292a12790bb6aef57906",
+    "semantic_hash": "1ce68adb6142292a12790bb6aef57906"
+  },
+  "app/src/main/java/com/pulseloop/PulseLoopApplication.kt": {
+    "mtime": 1795901324.0316644,
+    "seen": 1795915308.851488,
+    "ast_hash": "0bd532f315f081ea9456ed0733cc270a",
+    "semantic_hash": "0bd532f315f081ea9456ed0733cc270a"
+  },
+  "app/src/main/java/com/pulseloop/coach/attachments/CoachAttachmentStore.kt": {
+    "mtime": 1795901324.0316644,
+    "seen": 1795915308.851489,
+    "ast_hash": "1eee822ad7736587920bc533af04d12d",
+    "semantic_hash": "1eee822ad7736587920bc533af04d12d"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachClientResolver.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8514898,
+    "ast_hash": "fb671cfadb45bf15f2858aa1c45578ae",
+    "semantic_hash": "fb671cfadb45bf15f2858aa1c45578ae"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachModelCatalog.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8514907,
+    "ast_hash": "ac6582626b024a253e0b4bd741c3ea16",
+    "semantic_hash": "ac6582626b024a253e0b4bd741c3ea16"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachModelPresets.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.851492,
+    "ast_hash": "f0bf0f5968f3b1c7f1c217ef047c56cf",
+    "semantic_hash": "f0bf0f5968f3b1c7f1c217ef047c56cf"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachProviderSettings.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.851493,
+    "ast_hash": "58cd02415d42c0096f012637fa7998b1",
+    "semantic_hash": "58cd02415d42c0096f012637fa7998b1"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachProviderSettingsStore.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8514938,
+    "ast_hash": "73ecbe1b63e6734769724f965682b989",
+    "semantic_hash": "73ecbe1b63e6734769724f965682b989"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachSleepSyncGate.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8514946,
+    "ast_hash": "013093b6ba6ca6af7997ef70a30dade5",
+    "semantic_hash": "013093b6ba6ca6af7997ef70a30dade5"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/CoachVarietyHints.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8514957,
+    "ast_hash": "6b2dc817f04d3cc408b8acf33dea34a9",
+    "semantic_hash": "6b2dc817f04d3cc408b8acf33dea34a9"
+  },
+  "app/src/main/java/com/pulseloop/coach/config/ReasoningEfforts.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8514967,
+    "ast_hash": "0b9ca72c13ea906104dc224e4021d3c2",
+    "semantic_hash": "0b9ca72c13ea906104dc224e4021d3c2"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/CoachContextBuilder.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8514974,
+    "ast_hash": "3c7edeab134d209f4fde787cb570eabc",
+    "semantic_hash": "3c7edeab134d209f4fde787cb570eabc"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/CoachLanguage.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8514986,
+    "ast_hash": "c5b4dbc8aa570dcf669ef8c9f013a92d",
+    "semantic_hash": "c5b4dbc8aa570dcf669ef8c9f013a92d"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/CoachPromptBuilder.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8514996,
+    "ast_hash": "2c6f9b0dcc5c935c3c3668413dd43da4",
+    "semantic_hash": "2c6f9b0dcc5c935c3c3668413dd43da4"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/EnvironmentContext.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515005,
+    "ast_hash": "e4826abc89921588fd4a1c183aca4776",
+    "semantic_hash": "e4826abc89921588fd4a1c183aca4776"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/WeatherContextService.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515012,
+    "ast_hash": "fb11a051e61e356b8c0e8fdf4bb3e957",
+    "semantic_hash": "fb11a051e61e356b8c0e8fdf4bb3e957"
+  },
+  "app/src/main/java/com/pulseloop/coach/context/WeatherContextStore.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515024,
+    "ast_hash": "8be6442244ae9c33bf92b1d9cae0dd37",
+    "semantic_hash": "8be6442244ae9c33bf92b1d9cae0dd37"
+  },
+  "app/src/main/java/com/pulseloop/coach/gemini/GeminiClient.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515036,
+    "ast_hash": "d5064579f34fc557676107fea2eb4e64",
+    "semantic_hash": "d5064579f34fc557676107fea2eb4e64"
+  },
+  "app/src/main/java/com/pulseloop/coach/local/LocalCapabilityProbe.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515043,
+    "ast_hash": "b1024031969738b331c940a9a18dd9b5",
+    "semantic_hash": "b1024031969738b331c940a9a18dd9b5"
+  },
+  "app/src/main/java/com/pulseloop/coach/local/LocalEndpoint.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515055,
+    "ast_hash": "747146b43cc56b8b6cad6dcadd56d607",
+    "semantic_hash": "747146b43cc56b8b6cad6dcadd56d607"
+  },
+  "app/src/main/java/com/pulseloop/coach/local/LocalModelCatalog.kt": {
+    "mtime": 1795901324.0326643,
+    "seen": 1795915308.8515065,
+    "ast_hash": "d7c4bac6c045d2809ecc45df4569ff69",
+    "semantic_hash": "d7c4bac6c045d2809ecc45df4569ff69"
+  },
+  "app/src/main/java/com/pulseloop/coach/local/LocalOpenAICompatClient.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515072,
+    "ast_hash": "f1f3818b2046dfa7b4fddd97825cfe08",
+    "semantic_hash": "f1f3818b2046dfa7b4fddd97825cfe08"
+  },
+  "app/src/main/java/com/pulseloop/coach/minimax/MiniMaxClient.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515081,
+    "ast_hash": "a5303ca5b741e3c7463715076e2ec222",
+    "semantic_hash": "a5303ca5b741e3c7463715076e2ec222"
+  },
+  "app/src/main/java/com/pulseloop/coach/openai/OpenAIResponsesClient.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.851509,
+    "ast_hash": "4ce5f28a3b1ab934c1c94a8d9bfbff3e",
+    "semantic_hash": "4ce5f28a3b1ab934c1c94a8d9bfbff3e"
+  },
+  "app/src/main/java/com/pulseloop/coach/opencode/OpenCodeClient.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.85151,
+    "ast_hash": "1a15cfd95f6c13611cabb4fed1a2e8c2",
+    "semantic_hash": "1a15cfd95f6c13611cabb4fed1a2e8c2"
+  },
+  "app/src/main/java/com/pulseloop/coach/openrouter/OpenRouterClient.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515108,
+    "ast_hash": "bd9257778f82eb7fbe4974118653b1cf",
+    "semantic_hash": "bd9257778f82eb7fbe4974118653b1cf"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/CoachFallbacks.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515117,
+    "ast_hash": "4e9cbc253e5ed7c586aaece917278685",
+    "semantic_hash": "4e9cbc253e5ed7c586aaece917278685"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/CoachOrchestrator.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.851513,
+    "ast_hash": "ce7c886a7ecf68a1f5bf2dba1c24c446",
+    "semantic_hash": "ce7c886a7ecf68a1f5bf2dba1c24c446"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/CoachTraceEvent.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515136,
+    "ast_hash": "8ac69f2b22ed939e7f08660b75dacfbe",
+    "semantic_hash": "8ac69f2b22ed939e7f08660b75dacfbe"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/CoachTurnError.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515146,
+    "ast_hash": "c68f2c3842f91cc6799190e93668f251",
+    "semantic_hash": "c68f2c3842f91cc6799190e93668f251"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/PendingAction.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515155,
+    "ast_hash": "27f5fbec994b90bae7269348a369568d",
+    "semantic_hash": "27f5fbec994b90bae7269348a369568d"
+  },
+  "app/src/main/java/com/pulseloop/coach/orchestration/PendingActionExecutor.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515165,
+    "ast_hash": "515edd4bc4e3ca2367adc5b13d23a193",
+    "semantic_hash": "515edd4bc4e3ca2367adc5b13d23a193"
+  },
+  "app/src/main/java/com/pulseloop/coach/schema/CoachActionCardView.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515177,
+    "ast_hash": "501dc74f508c74a921bf18a27ddbc301",
+    "semantic_hash": "501dc74f508c74a921bf18a27ddbc301"
+  },
+  "app/src/main/java/com/pulseloop/coach/schema/CoachChartView.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515186,
+    "ast_hash": "f1352480ab1cf334a6097f2659876858",
+    "semantic_hash": "f1352480ab1cf334a6097f2659876858"
+  },
+  "app/src/main/java/com/pulseloop/coach/schema/CoachResponse.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515198,
+    "ast_hash": "a9092d7259a261f15c77cfe0d2a57113",
+    "semantic_hash": "a9092d7259a261f15c77cfe0d2a57113"
+  },
+  "app/src/main/java/com/pulseloop/coach/schema/CoachResponseView.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515208,
+    "ast_hash": "873f45f5840e0bc13949e94a0fd45faa",
+    "semantic_hash": "873f45f5840e0bc13949e94a0fd45faa"
+  },
+  "app/src/main/java/com/pulseloop/coach/schema/CoachToolTraceView.kt": {
+    "mtime": 1795901324.0336645,
+    "seen": 1795915308.8515215,
+    "ast_hash": "6a82c968a80f27aa6a17f1ef9d609c42",
+    "semantic_hash": "6a82c968a80f27aa6a17f1ef9d609c42"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryContent.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515224,
+    "ast_hash": "557d52c6064a8e8d0aebc82c2adc6d24",
+    "semantic_hash": "557d52c6064a8e8d0aebc82c2adc6d24"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryContextBuilder.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.851524,
+    "ast_hash": "51723bfabaabbf2e29fcc8f304872431",
+    "semantic_hash": "51723bfabaabbf2e29fcc8f304872431"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryCoordinator.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515248,
+    "ast_hash": "9b60774f430b1a3d6a915a50a24f0b3e",
+    "semantic_hash": "9b60774f430b1a3d6a915a50a24f0b3e"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryGenerator.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515258,
+    "ast_hash": "6c3bfcbac7f893a4bba1e9e086577b43",
+    "semantic_hash": "6c3bfcbac7f893a4bba1e9e086577b43"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryPromptBuilder.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.851527,
+    "ast_hash": "1268fb752b3c648e19819480f7bcbfe9",
+    "semantic_hash": "1268fb752b3c648e19819480f7bcbfe9"
+  },
+  "app/src/main/java/com/pulseloop/coach/summaries/CoachSummaryService.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515277,
+    "ast_hash": "be311faec1ca4befe4b73fc69578f7fd",
+    "semantic_hash": "be311faec1ca4befe4b73fc69578f7fd"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/AnalysisEngine.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515286,
+    "ast_hash": "3cf44aea3c8542fcbf7b3e9b595cd441",
+    "semantic_hash": "3cf44aea3c8542fcbf7b3e9b595cd441"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/CoachDataAccess.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515294,
+    "ast_hash": "d480e88ffcdf65af53cd315441531f65",
+    "semantic_hash": "d480e88ffcdf65af53cd315441531f65"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/CoachTool.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515306,
+    "ast_hash": "1c281763f7b7c30f13c82a730de6394f",
+    "semantic_hash": "1c281763f7b7c30f13c82a730de6394f"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/NutritionTools.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515315,
+    "ast_hash": "bc00964be903c108a66dcd02e11a9bda",
+    "semantic_hash": "bc00964be903c108a66dcd02e11a9bda"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/ToolImplementations.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515325,
+    "ast_hash": "eac5c460e4d792c09b3bde38da4d983d",
+    "semantic_hash": "eac5c460e4d792c09b3bde38da4d983d"
+  },
+  "app/src/main/java/com/pulseloop/coach/tools/ToolRegistry.kt": {
+    "mtime": 1795901324.0346644,
+    "seen": 1795915308.8515337,
+    "ast_hash": "a59139879275b58a1658303075c8bf10",
+    "semantic_hash": "a59139879275b58a1658303075c8bf10"
+  },
+  "app/src/main/java/com/pulseloop/coach/usage/CoachModelPricing.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8515346,
+    "ast_hash": "72451777b0ebdead847d0f21a61bc134",
+    "semantic_hash": "72451777b0ebdead847d0f21a61bc134"
+  },
+  "app/src/main/java/com/pulseloop/coach/usage/CoachTokenUsage.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515356,
+    "ast_hash": "0c7e9129dff2898ea4bd47d456993944",
+    "semantic_hash": "0c7e9129dff2898ea4bd47d456993944"
+  },
+  "app/src/main/java/com/pulseloop/data/ActivityBucketDeletion.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515363,
+    "ast_hash": "756acd5a6a384ed465d973152537140f",
+    "semantic_hash": "756acd5a6a384ed465d973152537140f"
+  },
+  "app/src/main/java/com/pulseloop/data/DataArchive.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515375,
+    "ast_hash": "7975aee3242f2e435a017ffe0ad00e7e",
+    "semantic_hash": "7975aee3242f2e435a017ffe0ad00e7e"
+  },
+  "app/src/main/java/com/pulseloop/data/DataArchiveService.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515382,
+    "ast_hash": "e12709787edfc5c2f41b5c36c4b9d052",
+    "semantic_hash": "e12709787edfc5c2f41b5c36c4b9d052"
+  },
+  "app/src/main/java/com/pulseloop/data/DataRepairs.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515391,
+    "ast_hash": "6bb221323d830c1a4e7de8384cff84c1",
+    "semantic_hash": "6bb221323d830c1a4e7de8384cff84c1"
+  },
+  "app/src/main/java/com/pulseloop/data/DemoDataPolicy.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515399,
+    "ast_hash": "ca85878f25642c61c35d7417fc2580d3",
+    "semantic_hash": "ca85878f25642c61c35d7417fc2580d3"
+  },
+  "app/src/main/java/com/pulseloop/data/DemoDataSeeder.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.851541,
+    "ast_hash": "c04f787b52270583154380da7e747bfe",
+    "semantic_hash": "c04f787b52270583154380da7e747bfe"
+  },
+  "app/src/main/java/com/pulseloop/data/DisplaySteps.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.851542,
+    "ast_hash": "2096fe318ff1f4982d03921cad74d307",
+    "semantic_hash": "2096fe318ff1f4982d03921cad74d307"
+  },
+  "app/src/main/java/com/pulseloop/data/LuckRingActivityRepair.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.851543,
+    "ast_hash": "8ce67511c91cb51ceb91a4e19e88c250",
+    "semantic_hash": "8ce67511c91cb51ceb91a4e19e88c250"
+  },
+  "app/src/main/java/com/pulseloop/data/MeasurementDeletion.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.851544,
+    "ast_hash": "7a833783702bed54b8e673cafb3de88f",
+    "semantic_hash": "7a833783702bed54b8e673cafb3de88f"
+  },
+  "app/src/main/java/com/pulseloop/data/PulseLoopDatabase.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515449,
+    "ast_hash": "6f0275641c04523dda0b60e313ae50ba",
+    "semantic_hash": "6f0275641c04523dda0b60e313ae50ba"
+  },
+  "app/src/main/java/com/pulseloop/data/SleepRecordDeletion.kt": {
+    "mtime": 1795901324.0356646,
+    "seen": 1795915308.8515456,
+    "ast_hash": "200149be5c8e097da2dc7baaa503e0d1",
+    "semantic_hash": "200149be5c8e097da2dc7baaa503e0d1"
+  },
+  "app/src/main/java/com/pulseloop/data/dao/Daos.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515465,
+    "ast_hash": "3a5c7beccf262c6a2bbc27b0d02befdc",
+    "semantic_hash": "3a5c7beccf262c6a2bbc27b0d02befdc"
+  },
+  "app/src/main/java/com/pulseloop/data/dao/DebugDao.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515475,
+    "ast_hash": "13ec24d5296818fa0ef28b38d48c5533",
+    "semantic_hash": "13ec24d5296818fa0ef28b38d48c5533"
+  },
+  "app/src/main/java/com/pulseloop/data/entity/CoreEntities.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515484,
+    "ast_hash": "5c5953852fdc5108813cad630d98abc0",
+    "semantic_hash": "5c5953852fdc5108813cad630d98abc0"
+  },
+  "app/src/main/java/com/pulseloop/data/entity/NutritionEntities.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515491,
+    "ast_hash": "2c69f8ba0042705ef4d669db4d755de4",
+    "semantic_hash": "2c69f8ba0042705ef4d669db4d755de4"
+  },
+  "app/src/main/java/com/pulseloop/data/entity/SleepCoachEntities.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.85155,
+    "ast_hash": "c5871a08dc94f090dd3c371eb0dd4167",
+    "semantic_hash": "c5871a08dc94f090dd3c371eb0dd4167"
+  },
+  "app/src/main/java/com/pulseloop/data/entity/WearableLogEntity.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515513,
+    "ast_hash": "544f0309316ccc04b5cc0425157ee26a",
+    "semantic_hash": "544f0309316ccc04b5cc0425157ee26a"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/CrashLogger.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515522,
+    "ast_hash": "6dcc78a769b0289443dcd38b093a32fe",
+    "semantic_hash": "6dcc78a769b0289443dcd38b093a32fe"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/DiagnosticsExporter.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.851553,
+    "ast_hash": "aec3f6e0acf27f78782d5bda4fba9f50",
+    "semantic_hash": "aec3f6e0acf27f78782d5bda4fba9f50"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/DiagnosticsRedactor.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515542,
+    "ast_hash": "7d43868f5db996046564a7e3ff6aec1c",
+    "semantic_hash": "7d43868f5db996046564a7e3ff6aec1c"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/DiagnosticsRetention.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.851555,
+    "ast_hash": "3c98ad6133d0d815831f83ba96f962ac",
+    "semantic_hash": "3c98ad6133d0d815831f83ba96f962ac"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/DiagnosticsSubscriber.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515558,
+    "ast_hash": "60531e02dfb740f13c8e6a06743ca814",
+    "semantic_hash": "60531e02dfb740f13c8e6a06743ca814"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/DiagnosticsViewModel.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515568,
+    "ast_hash": "e93c9965af0378bb37004674bbbfb65d",
+    "semantic_hash": "e93c9965af0378bb37004674bbbfb65d"
+  },
+  "app/src/main/java/com/pulseloop/diagnostics/LogcatCapture.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515577,
+    "ast_hash": "c9a9e1fde03e47e5cb846cc7b8348307",
+    "semantic_hash": "c9a9e1fde03e47e5cb846cc7b8348307"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectAvailability.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515587,
+    "ast_hash": "07f0773cf69e2abbd4cfd8d4c1435fe3",
+    "semantic_hash": "07f0773cf69e2abbd4cfd8d4c1435fe3"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectExportWorker.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515596,
+    "ast_hash": "75e612ee12a5ce4ef35c1c18ab8901f0",
+    "semantic_hash": "75e612ee12a5ce4ef35c1c18ab8901f0"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectExporter.kt": {
+    "mtime": 1795901324.0366645,
+    "seen": 1795915308.8515606,
+    "ast_hash": "55766bcecc8ad4155046419e2dadee2b",
+    "semantic_hash": "55766bcecc8ad4155046419e2dadee2b"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectPermissionReconcile.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515618,
+    "ast_hash": "e900d9c0bd5bb715b5bc6f787a959c70",
+    "semantic_hash": "e900d9c0bd5bb715b5bc6f787a959c70"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectPermissions.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515625,
+    "ast_hash": "28627951d6b90f5631ab481be9c9e237",
+    "semantic_hash": "28627951d6b90f5631ab481be9c9e237"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectPrefsStore.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515635,
+    "ast_hash": "71ec8c7cb55c6256fb3a14bd281a806c",
+    "semantic_hash": "71ec8c7cb55c6256fb3a14bd281a806c"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectRationaleActivity.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515654,
+    "ast_hash": "cbb858fd0796449422229b6287e3a565",
+    "semantic_hash": "cbb858fd0796449422229b6287e3a565"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectRemoval.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515663,
+    "ast_hash": "26be511c024c1fe7efb5b0c0f64ec8a9",
+    "semantic_hash": "26be511c024c1fe7efb5b0c0f64ec8a9"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectRemovalWorker.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.851567,
+    "ast_hash": "41e742ba8fe947fef64ea835cb7b3a99",
+    "semantic_hash": "41e742ba8fe947fef64ea835cb7b3a99"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectTypeMappings.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515682,
+    "ast_hash": "78a9e0a11999e794ecb826584c051e10",
+    "semantic_hash": "78a9e0a11999e794ecb826584c051e10"
+  },
+  "app/src/main/java/com/pulseloop/health/HealthConnectWorkoutDeletion.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.851569,
+    "ast_hash": "222ab831b3449d3da008965b4f3c9475",
+    "semantic_hash": "222ab831b3449d3da008965b4f3c9475"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/ActivityExporter.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.85157,
+    "ast_hash": "5b7da8c143b9ebacfdc7acfc1e0a96b1",
+    "semantic_hash": "5b7da8c143b9ebacfdc7acfc1e0a96b1"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/NutritionExporter.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515708,
+    "ast_hash": "6ed11f98cd6bc4b5ee43f9eadfe17c90",
+    "semantic_hash": "6ed11f98cd6bc4b5ee43f9eadfe17c90"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/RestingHeartRateExporter.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515718,
+    "ast_hash": "3cf55779c27abb897a8cbc173e02247e",
+    "semantic_hash": "3cf55779c27abb897a8cbc173e02247e"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/SleepExporter.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515728,
+    "ast_hash": "304d910f0e53ee11ec67279014599317",
+    "semantic_hash": "304d910f0e53ee11ec67279014599317"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/VitalsExporter.kt": {
+    "mtime": 1795901324.0376644,
+    "seen": 1795915308.8515737,
+    "ast_hash": "bf9f40e3a587b1844b048a68cdcbafc5",
+    "semantic_hash": "bf9f40e3a587b1844b048a68cdcbafc5"
+  },
+  "app/src/main/java/com/pulseloop/health/exporters/WorkoutExporter.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515744,
+    "ast_hash": "ff870c8c1fa4e2ce16a8109cd7b72ab1",
+    "semantic_hash": "ff870c8c1fa4e2ce16a8109cd7b72ab1"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttClient.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515756,
+    "ast_hash": "fbfebcbeb873ab5bbef7cf23b0764861",
+    "semantic_hash": "fbfebcbeb873ab5bbef7cf23b0764861"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttDiscovery.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515766,
+    "ast_hash": "3df0c42c9fd0f58e16e27552483e9eaf",
+    "semantic_hash": "3df0c42c9fd0f58e16e27552483e9eaf"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttExportWorker.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515773,
+    "ast_hash": "ac3965266bc4a54551c5a01c60b97540",
+    "semantic_hash": "ac3965266bc4a54551c5a01c60b97540"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttExporter.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515785,
+    "ast_hash": "b91620833b7e67239148b9064c1d6547",
+    "semantic_hash": "b91620833b7e67239148b9064c1d6547"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttLivePublisher.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515794,
+    "ast_hash": "5cb0477bc6c6e221e29b8e0834b579f9",
+    "semantic_hash": "5cb0477bc6c6e221e29b8e0834b579f9"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttPrefsStore.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515804,
+    "ast_hash": "6897b3ba9a34790f036e4326f0aab4fd",
+    "semantic_hash": "6897b3ba9a34790f036e4326f0aab4fd"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttProtocol.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.851581,
+    "ast_hash": "223a6474c80343922ba8566cd5cd8e23",
+    "semantic_hash": "223a6474c80343922ba8566cd5cd8e23"
+  },
+  "app/src/main/java/com/pulseloop/mqtt/MqttWebSocket.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515823,
+    "ast_hash": "7d6405d2ca5e1935717a5a85b23e56df",
+    "semantic_hash": "7d6405d2ca5e1935717a5a85b23e56df"
+  },
+  "app/src/main/java/com/pulseloop/notifications/BatteryNotifications.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.851583,
+    "ast_hash": "50e2d5e7199b1dc17f5413e2728a1756",
+    "semantic_hash": "50e2d5e7199b1dc17f5413e2728a1756"
+  },
+  "app/src/main/java/com/pulseloop/notifications/CoachNotificationDataTrigger.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.851584,
+    "ast_hash": "fad489e4c0bd71f08343483b22863a7a",
+    "semantic_hash": "fad489e4c0bd71f08343483b22863a7a"
+  },
+  "app/src/main/java/com/pulseloop/notifications/CoachNotificationSlotRunner.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.851585,
+    "ast_hash": "9ecbc59baf9fed413cd1f0b64e8b5836",
+    "semantic_hash": "9ecbc59baf9fed413cd1f0b64e8b5836"
+  },
+  "app/src/main/java/com/pulseloop/notifications/CoachNotifications.kt": {
+    "mtime": 1795901324.0386646,
+    "seen": 1795915308.8515859,
+    "ast_hash": "c15b988550c8b9f2d0296b5cf7c67c3d",
+    "semantic_hash": "c15b988550c8b9f2d0296b5cf7c67c3d"
+  },
+  "app/src/main/java/com/pulseloop/notifications/NotificationContextBuilder.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515868,
+    "ast_hash": "f99d31423495f70bfb8c474a2e315799",
+    "semantic_hash": "f99d31423495f70bfb8c474a2e315799"
+  },
+  "app/src/main/java/com/pulseloop/notifications/NotificationModels.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515878,
+    "ast_hash": "c6ca83e39a86b01df0f03e12523efb1b",
+    "semantic_hash": "c6ca83e39a86b01df0f03e12523efb1b"
+  },
+  "app/src/main/java/com/pulseloop/notifications/NotificationPromptBuilder.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515887,
+    "ast_hash": "248c78b7c021464129d6c5223bebf336",
+    "semantic_hash": "248c78b7c021464129d6c5223bebf336"
+  },
+  "app/src/main/java/com/pulseloop/nutrition/FoodProductCache.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515897,
+    "ast_hash": "8b5801dc36eeb5ba8b4b4e3f97a68d10",
+    "semantic_hash": "8b5801dc36eeb5ba8b4b4e3f97a68d10"
+  },
+  "app/src/main/java/com/pulseloop/nutrition/OpenFoodFactsClient.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515906,
+    "ast_hash": "9d9c0dc900062bdfffe68f0f661b662d",
+    "semantic_hash": "9d9c0dc900062bdfffe68f0f661b662d"
+  },
+  "app/src/main/java/com/pulseloop/nutrition/OpenFoodFactsTypes.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515916,
+    "ast_hash": "87f23e0c69eaa7495b6bf686f8693c89",
+    "semantic_hash": "87f23e0c69eaa7495b6bf686f8693c89"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPCoordinator.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515928,
+    "ast_hash": "bff3e41a757c58eae3a27b22ffd849b3",
+    "semantic_hash": "bff3e41a757c58eae3a27b22ffd849b3"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPDecoder.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515935,
+    "ast_hash": "6fc37a686f91fe44262ec73cd134ff0d",
+    "semantic_hash": "6fc37a686f91fe44262ec73cd134ff0d"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPDriver.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515944,
+    "ast_hash": "003df4865dba0161d3b94a537da51d93",
+    "semantic_hash": "003df4865dba0161d3b94a537da51d93"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPProtocol.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515954,
+    "ast_hash": "011f0a1cdccee0465018c2fad45bde84",
+    "semantic_hash": "011f0a1cdccee0465018c2fad45bde84"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPReconnect.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515964,
+    "ast_hash": "4e8ec3bf8e1c4361d207118a280135e0",
+    "semantic_hash": "4e8ec3bf8e1c4361d207118a280135e0"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPSpotController.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515973,
+    "ast_hash": "78d0bdff13202f1c3ccf9a857d06cf57",
+    "semantic_hash": "78d0bdff13202f1c3ccf9a857d06cf57"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPSyncEngine.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515983,
+    "ast_hash": "96bfb9b92a67ff9cdf8ce4007719ebc0",
+    "semantic_hash": "96bfb9b92a67ff9cdf8ce4007719ebc0"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPTeardownGate.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8515992,
+    "ast_hash": "a082013207053a18392c9ba63bc51547",
+    "semantic_hash": "a082013207053a18392c9ba63bc51547"
+  },
+  "app/src/main/java/com/pulseloop/ring/CRPTeardownMonitor.kt": {
+    "mtime": 1795901324.0396645,
+    "seen": 1795915308.8516002,
+    "ast_hash": "16ace9b34cf28e24275f9a53322f16bd",
+    "semantic_hash": "16ace9b34cf28e24275f9a53322f16bd"
+  },
+  "app/src/main/java/com/pulseloop/ring/ColmiDecoder.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516011,
+    "ast_hash": "5c88240a7c21d062749eb9f3b478c626",
+    "semantic_hash": "5c88240a7c21d062749eb9f3b478c626"
+  },
+  "app/src/main/java/com/pulseloop/ring/ColmiDriver.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516018,
+    "ast_hash": "cca4e2068edd7779e4418ddef26b1e6b",
+    "semantic_hash": "cca4e2068edd7779e4418ddef26b1e6b"
+  },
+  "app/src/main/java/com/pulseloop/ring/ColmiEncoder.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.851603,
+    "ast_hash": "90e2a363da46dda2051c33a589640019",
+    "semantic_hash": "90e2a363da46dda2051c33a589640019"
+  },
+  "app/src/main/java/com/pulseloop/ring/ColmiProtocol.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.851604,
+    "ast_hash": "0fea449e3309b8619180959d023a9717",
+    "semantic_hash": "0fea449e3309b8619180959d023a9717"
+  },
+  "app/src/main/java/com/pulseloop/ring/ColmiSyncEngine.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.851605,
+    "ast_hash": "39dc63730e244a06c124527f7cba9ee2",
+    "semantic_hash": "39dc63730e244a06c124527f7cba9ee2"
+  },
+  "app/src/main/java/com/pulseloop/ring/DriverReroute.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516057,
+    "ast_hash": "2723e2e1b9f138719c287b6032b84a77",
+    "semantic_hash": "2723e2e1b9f138719c287b6032b84a77"
+  },
+  "app/src/main/java/com/pulseloop/ring/JringClock.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516068,
+    "ast_hash": "4a1f84de594c4373b00b3f00a133c7ce",
+    "semantic_hash": "4a1f84de594c4373b00b3f00a133c7ce"
+  },
+  "app/src/main/java/com/pulseloop/ring/JringDriver.kt": {
+    "mtime": 1795911618.8922038,
+    "seen": 1795915308.8516078,
+    "ast_hash": "495df42d1ce2db4071deb412ac53a57d",
+    "semantic_hash": "495df42d1ce2db4071deb412ac53a57d"
+  },
+  "app/src/main/java/com/pulseloop/ring/JringHistorySync.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516085,
+    "ast_hash": "60098db7f9736d1cd830277a840d9b22",
+    "semantic_hash": "60098db7f9736d1cd830277a840d9b22"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingCoordinator.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516097,
+    "ast_hash": "054ae102340a1755d0c906d414c1b858",
+    "semantic_hash": "054ae102340a1755d0c906d414c1b858"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingDecoder.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516107,
+    "ast_hash": "ce1bd75ba0cb249678860e4be382496d",
+    "semantic_hash": "ce1bd75ba0cb249678860e4be382496d"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingDriver.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516116,
+    "ast_hash": "68e882bcafde1ac165a87bc106bd571c",
+    "semantic_hash": "68e882bcafde1ac165a87bc106bd571c"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingEncoder.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516123,
+    "ast_hash": "38f4b840789bf7ba725ccf870596c377",
+    "semantic_hash": "38f4b840789bf7ba725ccf870596c377"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingHistorySync.kt": {
+    "mtime": 1795901324.0406644,
+    "seen": 1795915308.8516135,
+    "ast_hash": "bd9466974dddfd31692c0b14897f344c",
+    "semantic_hash": "bd9466974dddfd31692c0b14897f344c"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingProtocol.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516145,
+    "ast_hash": "430291a8131969561dd32b2453345d2e",
+    "semantic_hash": "430291a8131969561dd32b2453345d2e"
+  },
+  "app/src/main/java/com/pulseloop/ring/LuckRingSyncEngine.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516152,
+    "ast_hash": "b1f70d8c0b81ebab1415fc5f73c15c32",
+    "semantic_hash": "b1f70d8c0b81ebab1415fc5f73c15c32"
+  },
+  "app/src/main/java/com/pulseloop/ring/PulseEventBus.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516161,
+    "ast_hash": "bbe79ff9793082d075de430bfd7f7e62",
+    "semantic_hash": "bbe79ff9793082d075de430bfd7f7e62"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitCoordinator.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.851617,
+    "ast_hash": "a84257d7ff69b4b970671b553150ea26",
+    "semantic_hash": "a84257d7ff69b4b970671b553150ea26"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitDecoder.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.851618,
+    "ast_hash": "0073c468ab52880a04ee032f46afdff3",
+    "semantic_hash": "0073c468ab52880a04ee032f46afdff3"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitDriver.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516188,
+    "ast_hash": "97483a428056ffd6eee1d024004e434a",
+    "semantic_hash": "97483a428056ffd6eee1d024004e434a"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitEncoder.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.85162,
+    "ast_hash": "f2af52a49cbe2ff4c948c77185ceb719",
+    "semantic_hash": "f2af52a49cbe2ff4c948c77185ceb719"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitJLCodec.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516207,
+    "ast_hash": "8c75bb0b25fb130326491aa4be1eb9eb",
+    "semantic_hash": "8c75bb0b25fb130326491aa4be1eb9eb"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitJLHistory.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516216,
+    "ast_hash": "cff5261cc3770e37aacb1305c1b535e4",
+    "semantic_hash": "cff5261cc3770e37aacb1305c1b535e4"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitLegacyCodec.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516226,
+    "ast_hash": "48166e5a93eea43da11fbe44a3f19cfa",
+    "semantic_hash": "48166e5a93eea43da11fbe44a3f19cfa"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitProtocol.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516235,
+    "ast_hash": "60b6d5b9d4e6b67a114431caa95fee7c",
+    "semantic_hash": "60b6d5b9d4e6b67a114431caa95fee7c"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitSleepJournal.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516245,
+    "ast_hash": "617a33d973ce1598a53424e9757f0886",
+    "semantic_hash": "617a33d973ce1598a53424e9757f0886"
+  },
+  "app/src/main/java/com/pulseloop/ring/RWfitSyncEngine.kt": {
+    "mtime": 1795901324.0416646,
+    "seen": 1795915308.8516254,
+    "ast_hash": "7b9a588d4b9e3b99777f8b6b53f04fa8",
+    "semantic_hash": "7b9a588d4b9e3b99777f8b6b53f04fa8"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingBLEClient.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516264,
+    "ast_hash": "e95ced8d5a384f320cba5c39f5366177",
+    "semantic_hash": "e95ced8d5a384f320cba5c39f5366177"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingDecodedEvent.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516273,
+    "ast_hash": "93b290f5e5a800257b6166df99b041d3",
+    "semantic_hash": "93b290f5e5a800257b6166df99b041d3"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingDecoder.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516283,
+    "ast_hash": "254188786dfd9e7c4b7af7b6765d18a9",
+    "semantic_hash": "254188786dfd9e7c4b7af7b6765d18a9"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingDisplay.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516293,
+    "ast_hash": "c14053948f8bf93f521869f0867b3d0b",
+    "semantic_hash": "c14053948f8bf93f521869f0867b3d0b"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingEncoder.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.85163,
+    "ast_hash": "d8a983169b99994a5f613652868d1bea",
+    "semantic_hash": "d8a983169b99994a5f613652868d1bea"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingEventBridge.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516312,
+    "ast_hash": "74c74b778b4af56e54ac5d3604942f36",
+    "semantic_hash": "74c74b778b4af56e54ac5d3604942f36"
+  },
+  "app/src/main/java/com/pulseloop/ring/RingProtocol.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516319,
+    "ast_hash": "a75665e5eb538487c5987d0c779e67d1",
+    "semantic_hash": "a75665e5eb538487c5987d0c779e67d1"
+  },
+  "app/src/main/java/com/pulseloop/ring/SubscriptionSetupGate.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516328,
+    "ast_hash": "81baa645e716978040fd91b13cb4f777",
+    "semantic_hash": "81baa645e716978040fd91b13cb4f777"
+  },
+  "app/src/main/java/com/pulseloop/ring/WearableCapability.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.851634,
+    "ast_hash": "4c290fdebe6d0810064a83a149c447b1",
+    "semantic_hash": "4c290fdebe6d0810064a83a149c447b1"
+  },
+  "app/src/main/java/com/pulseloop/ring/WearableDriver.kt": {
+    "mtime": 1795901324.0426645,
+    "seen": 1795915308.8516347,
+    "ast_hash": "a8aa840c73f1a3485fce7a6183cbb9d5",
+    "semantic_hash": "a8aa840c73f1a3485fce7a6183cbb9d5"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTCoordinator.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516357,
+    "ast_hash": "743455b2cb2987d09bced011ca1f9b90",
+    "semantic_hash": "743455b2cb2987d09bced011ca1f9b90"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTCoordinators.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516366,
+    "ast_hash": "6c87d90b625c2ac6ac1d5d203f1c8be9",
+    "semantic_hash": "6c87d90b625c2ac6ac1d5d203f1c8be9"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTDecoder.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516378,
+    "ast_hash": "5f2c14e0749a07b2f1aedbe7993c89ab",
+    "semantic_hash": "5f2c14e0749a07b2f1aedbe7993c89ab"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTDriver.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516388,
+    "ast_hash": "d030b181389929ab84a6e1bfee46d67f",
+    "semantic_hash": "d030b181389929ab84a6e1bfee46d67f"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTEncoder.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516397,
+    "ast_hash": "e17c863180a2a6791d273b836e6064d6",
+    "semantic_hash": "e17c863180a2a6791d273b836e6064d6"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTHealthRecords.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.851641,
+    "ast_hash": "bd760cb0391e37a67c4097962c1c00ba",
+    "semantic_hash": "bd760cb0391e37a67c4097962c1c00ba"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTHistoryTransfer.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516417,
+    "ast_hash": "903a57a2643049c4d7beb685c713112f",
+    "semantic_hash": "903a57a2643049c4d7beb685c713112f"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTProtocol.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516426,
+    "ast_hash": "fdc3db124d0428f69aef61ef4cbf2abc",
+    "semantic_hash": "fdc3db124d0428f69aef61ef4cbf2abc"
+  },
+  "app/src/main/java/com/pulseloop/ring/YCBTSyncEngine.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516433,
+    "ast_hash": "439ca60aea925de351ec4be09a66f99f",
+    "semantic_hash": "439ca60aea925de351ec4be09a66f99f"
+  },
+  "app/src/main/java/com/pulseloop/service/ActivityAggregates.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516445,
+    "ast_hash": "ebc561d80cd65ce5f6c11b359da99a92",
+    "semantic_hash": "ebc561d80cd65ce5f6c11b359da99a92"
+  },
+  "app/src/main/java/com/pulseloop/service/ActivityRollup.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516464,
+    "ast_hash": "a8d8e8b31f61173b0a4e75100b69fed8",
+    "semantic_hash": "a8d8e8b31f61173b0a4e75100b69fed8"
+  },
+  "app/src/main/java/com/pulseloop/service/BatteryAlertEngine.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516471,
+    "ast_hash": "1bc9b3266669346098e31e91ad404887",
+    "semantic_hash": "1bc9b3266669346098e31e91ad404887"
+  },
+  "app/src/main/java/com/pulseloop/service/BatteryAlertMonitor.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.8516483,
+    "ast_hash": "08b287b5a074ccae1ebe13852e6e6242",
+    "semantic_hash": "08b287b5a074ccae1ebe13852e6e6242"
+  },
+  "app/src/main/java/com/pulseloop/service/BatteryProjection.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.851649,
+    "ast_hash": "5dbc31697a40c54a3c8030918847fa5a",
+    "semantic_hash": "5dbc31697a40c54a3c8030918847fa5a"
+  },
+  "app/src/main/java/com/pulseloop/service/DailyCalorieEstimator.kt": {
+    "mtime": 1795901324.0436645,
+    "seen": 1795915308.85165,
+    "ast_hash": "69dfa335d20de9cd48c6063a3fa2adca",
+    "semantic_hash": "69dfa335d20de9cd48c6063a3fa2adca"
+  },
+  "app/src/main/java/com/pulseloop/service/DerivedStress.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.851651,
+    "ast_hash": "80cd540ee93dcb4a0e68ee8f7f8501fd",
+    "semantic_hash": "80cd540ee93dcb4a0e68ee8f7f8501fd"
+  },
+  "app/src/main/java/com/pulseloop/service/DerivedSummaries.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.851652,
+    "ast_hash": "cc3ab95e81dce11a97a658864ebdb7be",
+    "semantic_hash": "cc3ab95e81dce11a97a658864ebdb7be"
+  },
+  "app/src/main/java/com/pulseloop/service/EstimatedSpo2.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516529,
+    "ast_hash": "8750b6951ccf1bad0dddf2b1f1b893f6",
+    "semantic_hash": "8750b6951ccf1bad0dddf2b1f1b893f6"
+  },
+  "app/src/main/java/com/pulseloop/service/EventPersistenceSubscriber.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516538,
+    "ast_hash": "44b74837e36583af7dfb104144be07f5",
+    "semantic_hash": "44b74837e36583af7dfb104144be07f5"
+  },
+  "app/src/main/java/com/pulseloop/service/GpsRouteRecorder.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516548,
+    "ast_hash": "4b00ac10ead873f3cbcc629f86077c92",
+    "semantic_hash": "4b00ac10ead873f3cbcc629f86077c92"
+  },
+  "app/src/main/java/com/pulseloop/service/HRSampleWindow.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516555,
+    "ast_hash": "76362996c8f54857f80c7214e2a6b36b",
+    "semantic_hash": "76362996c8f54857f80c7214e2a6b36b"
+  },
+  "app/src/main/java/com/pulseloop/service/HeartRateZones.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516567,
+    "ast_hash": "384c03a8f6b2c190fca6f613db9c242f",
+    "semantic_hash": "384c03a8f6b2c190fca6f613db9c242f"
+  },
+  "app/src/main/java/com/pulseloop/service/LiveGateReopen.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516576,
+    "ast_hash": "7ed3ca7288c73beb57b2e825e3ac92e4",
+    "semantic_hash": "7ed3ca7288c73beb57b2e825e3ac92e4"
+  },
+  "app/src/main/java/com/pulseloop/service/LiveWorkoutManager.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516586,
+    "ast_hash": "d04ff01fe82b01d57f17aa18ea0f5a84",
+    "semantic_hash": "d04ff01fe82b01d57f17aa18ea0f5a84"
+  },
+  "app/src/main/java/com/pulseloop/service/ManualActivityService.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516595,
+    "ast_hash": "8995274314501fa5be666e879e441b6b",
+    "semantic_hash": "8995274314501fa5be666e879e441b6b"
+  },
+  "app/src/main/java/com/pulseloop/service/MetricsService.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516603,
+    "ast_hash": "46b9a3b5c1ce5a3aa860a7c8a29995ee",
+    "semantic_hash": "46b9a3b5c1ce5a3aa860a7c8a29995ee"
+  },
+  "app/src/main/java/com/pulseloop/service/RestingHRBaselineService.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516612,
+    "ast_hash": "578038bb2a73b0eba9d8e38eb7539f46",
+    "semantic_hash": "578038bb2a73b0eba9d8e38eb7539f46"
+  },
+  "app/src/main/java/com/pulseloop/service/RingClockStall.kt": {
+    "mtime": 1795901324.0446646,
+    "seen": 1795915308.8516624,
+    "ast_hash": "10a71fe4b9273cf9573d2da415d4e49d",
+    "semantic_hash": "10a71fe4b9273cf9573d2da415d4e49d"
+  },
+  "app/src/main/java/com/pulseloop/service/RingSyncCoordinator.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516634,
+    "ast_hash": "5e6b7a875c749c891f5fb47a20752a27",
+    "semantic_hash": "5e6b7a875c749c891f5fb47a20752a27"
+  },
+  "app/src/main/java/com/pulseloop/service/RingSyncWorker.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.851664,
+    "ast_hash": "4cd286a6a18d7a98f34fb1e01a2a5c9d",
+    "semantic_hash": "4cd286a6a18d7a98f34fb1e01a2a5c9d"
+  },
+  "app/src/main/java/com/pulseloop/service/RouteDistanceEngine.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516653,
+    "ast_hash": "cffaf4e735fa79fff1758f66889c3ced",
+    "semantic_hash": "cffaf4e735fa79fff1758f66889c3ced"
+  },
+  "app/src/main/java/com/pulseloop/service/ScheduledSpo2Slots.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.851666,
+    "ast_hash": "113c80be6c595ad038d36663e59b3d06",
+    "semantic_hash": "113c80be6c595ad038d36663e59b3d06"
+  },
+  "app/src/main/java/com/pulseloop/service/ScheduledSpo2Worker.kt": {
+    "mtime": 1795914220.1760163,
+    "seen": 1795915308.851667,
+    "ast_hash": "3d70786e59f43ab582a062b9a1210fe7",
+    "semantic_hash": "3d70786e59f43ab582a062b9a1210fe7"
+  },
+  "app/src/main/java/com/pulseloop/service/SleepGapBridge.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516676,
+    "ast_hash": "a1550b0ca14ea292d5d92fe765831a2a",
+    "semantic_hash": "a1550b0ca14ea292d5d92fe765831a2a"
+  },
+  "app/src/main/java/com/pulseloop/service/SleepInsights.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516688,
+    "ast_hash": "4c15065645a6b2b6973c301965f296db",
+    "semantic_hash": "4c15065645a6b2b6973c301965f296db"
+  },
+  "app/src/main/java/com/pulseloop/service/SleepRecordExtension.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516695,
+    "ast_hash": "ddb7e601d8a8cb4e7a3619e928ed4bf4",
+    "semantic_hash": "ddb7e601d8a8cb4e7a3619e928ed4bf4"
+  },
+  "app/src/main/java/com/pulseloop/service/SleepSegmentation.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516705,
+    "ast_hash": "0e6ae71314a3733d86896f23372b24be",
+    "semantic_hash": "0e6ae71314a3733d86896f23372b24be"
+  },
+  "app/src/main/java/com/pulseloop/service/Spo2SampleWindow.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516715,
+    "ast_hash": "db4c5246ec629c09343cf425da0cc2e2",
+    "semantic_hash": "db4c5246ec629c09343cf425da0cc2e2"
+  },
+  "app/src/main/java/com/pulseloop/service/SpotMeasurementGate.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516726,
+    "ast_hash": "1197d84606232d90fe61026598009269",
+    "semantic_hash": "1197d84606232d90fe61026598009269"
+  },
+  "app/src/main/java/com/pulseloop/service/SpotVitalWindow.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516734,
+    "ast_hash": "e9ab22a6d7c256b833d3d9e9b1af595c",
+    "semantic_hash": "e9ab22a6d7c256b833d3d9e9b1af595c"
+  },
+  "app/src/main/java/com/pulseloop/service/VitalsThresholdEngine.kt": {
+    "mtime": 1795901324.0456645,
+    "seen": 1795915308.8516743,
+    "ast_hash": "14816347075a95bf463b90a80786c4b8",
+    "semantic_hash": "14816347075a95bf463b90a80786c4b8"
+  },
+  "app/src/main/java/com/pulseloop/service/VitalsZoneModel.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516755,
+    "ast_hash": "861e693d9298cc1d984dee42e8e63d04",
+    "semantic_hash": "861e693d9298cc1d984dee42e8e63d04"
+  },
+  "app/src/main/java/com/pulseloop/service/WorkoutCommandBus.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516762,
+    "ast_hash": "61b5f0f570a5e2d7fb25b6216b82f39a",
+    "semantic_hash": "61b5f0f570a5e2d7fb25b6216b82f39a"
+  },
+  "app/src/main/java/com/pulseloop/service/WorkoutForegroundService.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516772,
+    "ast_hash": "f6952d4d0dcc3d42060559c509414f5c",
+    "semantic_hash": "f6952d4d0dcc3d42060559c509414f5c"
+  },
+  "app/src/main/java/com/pulseloop/service/WorkoutMetricsEngine.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516781,
+    "ast_hash": "627939550b1ba0a225b5c510b2388783",
+    "semantic_hash": "627939550b1ba0a225b5c510b2388783"
+  },
+  "app/src/main/java/com/pulseloop/service/WorkoutSensorPollingService.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.851679,
+    "ast_hash": "d32e3b6380db95205a69d3d74b687d69",
+    "semantic_hash": "d32e3b6380db95205a69d3d74b687d69"
+  },
+  "app/src/main/java/com/pulseloop/settings/ApiKeyStore.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.85168,
+    "ast_hash": "0080ea55ef4b6d104496d2cf21e4cf6f",
+    "semantic_hash": "0080ea55ef4b6d104496d2cf21e4cf6f"
+  },
+  "app/src/main/java/com/pulseloop/settings/QuietHoursPrefs.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516808,
+    "ast_hash": "1546dcd817ee109b70b0fdbd1af6bfc6",
+    "semantic_hash": "1546dcd817ee109b70b0fdbd1af6bfc6"
+  },
+  "app/src/main/java/com/pulseloop/settings/ScheduledSpo2Prefs.kt": {
+    "mtime": 1795914198.9209661,
+    "seen": 1795915308.8516817,
+    "ast_hash": "03bfe832136cf12699329a0ed9d1426d",
+    "semantic_hash": "03bfe832136cf12699329a0ed9d1426d"
+  },
+  "app/src/main/java/com/pulseloop/settings/StepSourcePrefs.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.851683,
+    "ast_hash": "b1592de5f6359fd1074e9ef3e65ee2a2",
+    "semantic_hash": "b1592de5f6359fd1074e9ef3e65ee2a2"
+  },
+  "app/src/main/java/com/pulseloop/settings/UnitSystem.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516836,
+    "ast_hash": "64b19228c8036a9305c7d50488caeb55",
+    "semantic_hash": "64b19228c8036a9305c7d50488caeb55"
+  },
+  "app/src/main/java/com/pulseloop/settings/ZenModeListener.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516846,
+    "ast_hash": "ffe52ae2ecf62c3a941fb9c246f71bd0",
+    "semantic_hash": "ffe52ae2ecf62c3a941fb9c246f71bd0"
+  },
+  "app/src/main/java/com/pulseloop/settings/ZenModeTracker.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516855,
+    "ast_hash": "e494439aef978a95317977c73f9a9b96",
+    "semantic_hash": "e494439aef978a95317977c73f9a9b96"
+  },
+  "app/src/main/java/com/pulseloop/strava/StravaAuth.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516865,
+    "ast_hash": "5dd48bff393835b8cf294b11b24ddf75",
+    "semantic_hash": "5dd48bff393835b8cf294b11b24ddf75"
+  },
+  "app/src/main/java/com/pulseloop/strava/StravaSportMapping.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516874,
+    "ast_hash": "f9f4f971c8a9f35c973c14dcec896045",
+    "semantic_hash": "f9f4f971c8a9f35c973c14dcec896045"
+  },
+  "app/src/main/java/com/pulseloop/strava/StravaTCXBuilder.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516884,
+    "ast_hash": "0d2f14751acbc3214d786a05262cdfbb",
+    "semantic_hash": "0d2f14751acbc3214d786a05262cdfbb"
+  },
+  "app/src/main/java/com/pulseloop/strava/StravaTokenStore.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.851689,
+    "ast_hash": "1d377bc7222fd0a270164d4e95f5f9ca",
+    "semantic_hash": "1d377bc7222fd0a270164d4e95f5f9ca"
+  },
+  "app/src/main/java/com/pulseloop/strava/StravaUploader.kt": {
+    "mtime": 1795901324.0466645,
+    "seen": 1795915308.8516903,
+    "ast_hash": "35a234d7a2128eab89c70845781025d4",
+    "semantic_hash": "35a234d7a2128eab89c70845781025d4"
+  },
+  "app/src/main/java/com/pulseloop/ui/PulseLoopApp.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516912,
+    "ast_hash": "adda3dc3edafe07948c18374557d20dd",
+    "semantic_hash": "adda3dc3edafe07948c18374557d20dd"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/ActivityMeta.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.851692,
+    "ast_hash": "7a63bb328cf198a81e9b4c1e9601df55",
+    "semantic_hash": "7a63bb328cf198a81e9b4c1e9601df55"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/ActivityRings.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516932,
+    "ast_hash": "623fbae4fb52c5a814980b446d2fe852",
+    "semantic_hash": "623fbae4fb52c5a814980b446d2fe852"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/AppChrome.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516939,
+    "ast_hash": "da83662cb36d03eeb13fed3ef1616865",
+    "semantic_hash": "da83662cb36d03eeb13fed3ef1616865"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/Charts.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516948,
+    "ast_hash": "897701072b2cc0c72d94fb868876960d",
+    "semantic_hash": "897701072b2cc0c72d94fb868876960d"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/DeviceHeroCard.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516958,
+    "ast_hash": "fca2a24df075115c6acdada3440f8d0d",
+    "semantic_hash": "fca2a24df075115c6acdada3440f8d0d"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/DeviceHeroStatus.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.851697,
+    "ast_hash": "3e91a4a1b630755a7428ba50f1dda01c",
+    "semantic_hash": "3e91a4a1b630755a7428ba50f1dda01c"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/MarkdownLite.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.851698,
+    "ast_hash": "b41844d73497a322e76c8f9f2396dbff",
+    "semantic_hash": "b41844d73497a322e76c8f9f2396dbff"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/MetricThresholds.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516986,
+    "ast_hash": "fd77b224efdcfa1e1ba24ece687b7f6e",
+    "semantic_hash": "fd77b224efdcfa1e1ba24ece687b7f6e"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/PairingComponents.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8516998,
+    "ast_hash": "bfaa6dfd818a11ae9de338b39da96fe3",
+    "semantic_hash": "bfaa6dfd818a11ae9de338b39da96fe3"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/RingArtView.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517008,
+    "ast_hash": "ce8421f0d427f920408f155bf81a5dfc",
+    "semantic_hash": "ce8421f0d427f920408f155bf81a5dfc"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/RingClockStallCard.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517015,
+    "ast_hash": "892f11d60954cbaf02bf773ead0f2da0",
+    "semantic_hash": "892f11d60954cbaf02bf773ead0f2da0"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/SettingsComponents.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517025,
+    "ast_hash": "fbff1973a0fac103982a7e9720f9517b",
+    "semantic_hash": "fbff1973a0fac103982a7e9720f9517b"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/TodayTiles.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517034,
+    "ast_hash": "83e228cf800489f09b4e8080cac4f012",
+    "semantic_hash": "83e228cf800489f09b4e8080cac4f012"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/VitalCard.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517044,
+    "ast_hash": "f70fffb3990883dfa59ba4fc5c9f9b84",
+    "semantic_hash": "f70fffb3990883dfa59ba4fc5c9f9b84"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/VitalRingGauge.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517053,
+    "ast_hash": "188df9162c45cba1ab0de196abd12609",
+    "semantic_hash": "188df9162c45cba1ab0de196abd12609"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/WorkoutMapView.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517063,
+    "ast_hash": "8743c6fc65fa2809c3e97b9a1dc141d7",
+    "semantic_hash": "8743c6fc65fa2809c3e97b9a1dc141d7"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/ZoneLineChart.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517072,
+    "ast_hash": "373586f7b06b0b79eb4698d8197da3f8",
+    "semantic_hash": "373586f7b06b0b79eb4698d8197da3f8"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/ZoneLineSplitter.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517082,
+    "ast_hash": "1703867af0eb9d8fb41dc3ea4e83b12b",
+    "semantic_hash": "1703867af0eb9d8fb41dc3ea4e83b12b"
+  },
+  "app/src/main/java/com/pulseloop/ui/components/ZonePalette.kt": {
+    "mtime": 1795901324.0476646,
+    "seen": 1795915308.8517091,
+    "ast_hash": "27771ed99e512359642f60c7c2ee3756",
+    "semantic_hash": "27771ed99e512359642f60c7c2ee3756"
+  },
+  "app/src/main/java/com/pulseloop/ui/dashboard/CardOrder.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517103,
+    "ast_hash": "9b3e3edafc570ca5679596795846f769",
+    "semantic_hash": "9b3e3edafc570ca5679596795846f769"
+  },
+  "app/src/main/java/com/pulseloop/ui/dashboard/DashboardCard.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.851711,
+    "ast_hash": "63297407f3f961f33845ab0f4d213c32",
+    "semantic_hash": "63297407f3f961f33845ab0f4d213c32"
+  },
+  "app/src/main/java/com/pulseloop/ui/dashboard/DashboardEdit.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.851712,
+    "ast_hash": "884ba1296ae0358543b7765f932389fa",
+    "semantic_hash": "884ba1296ae0358543b7765f932389fa"
+  },
+  "app/src/main/java/com/pulseloop/ui/dashboard/MetricPrefs.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517127,
+    "ast_hash": "d9b68d65b91c99d7af8772a45a6a918a",
+    "semantic_hash": "d9b68d65b91c99d7af8772a45a6a918a"
+  },
+  "app/src/main/java/com/pulseloop/ui/dashboard/MetricPrefsStore.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.851714,
+    "ast_hash": "997f082013ac8468913b477c8814c474",
+    "semantic_hash": "997f082013ac8468913b477c8814c474"
+  },
+  "app/src/main/java/com/pulseloop/ui/onboarding/Editors.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517146,
+    "ast_hash": "da49a2ce0347c047abdd7265da807f4a",
+    "semantic_hash": "da49a2ce0347c047abdd7265da807f4a"
+  },
+  "app/src/main/java/com/pulseloop/ui/onboarding/OnboardingSupport.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517156,
+    "ast_hash": "c255e4b464cd575d8dc077db393c45e1",
+    "semantic_hash": "c255e4b464cd575d8dc077db393c45e1"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/ActivityScreen.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517163,
+    "ast_hash": "5c313c668c023c55f02ecb3508ef73fe",
+    "semantic_hash": "5c313c668c023c55f02ecb3508ef73fe"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/BarcodeScannerScreen.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517175,
+    "ast_hash": "6dbed3cc4089f72a5836358962e8e609",
+    "semantic_hash": "6dbed3cc4089f72a5836358962e8e609"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/CoachHistorySheet.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517184,
+    "ast_hash": "4976d190f4502b5e668a11133177bbdd",
+    "semantic_hash": "4976d190f4502b5e668a11133177bbdd"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/CoachModelPicker.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517194,
+    "ast_hash": "f41f818a17ac4cb6afaa20888c358f68",
+    "semantic_hash": "f41f818a17ac4cb6afaa20888c358f68"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/CoachScreen.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.85172,
+    "ast_hash": "7ca5419ee6a3104fc3462e07f8118403",
+    "semantic_hash": "7ca5419ee6a3104fc3462e07f8118403"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/CoachUsageSheet.kt": {
+    "mtime": 1795901324.0486646,
+    "seen": 1795915308.8517213,
+    "ast_hash": "8174b55301316032a3d38b10e386bbee",
+    "semantic_hash": "8174b55301316032a3d38b10e386bbee"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/DebugScreen.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.8517222,
+    "ast_hash": "841b3db962a3fc34d19ff2f9b72936ff",
+    "semantic_hash": "841b3db962a3fc34d19ff2f9b72936ff"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/LogPastActivityScreen.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.8517232,
+    "ast_hash": "b83f05b6b1dff9af9937f8ccdcff9474",
+    "semantic_hash": "b83f05b6b1dff9af9937f8ccdcff9474"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/MealAnalysisSheet.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.8517241,
+    "ast_hash": "10b1e40343f0b42c73910cfd6928ca56",
+    "semantic_hash": "10b1e40343f0b42c73910cfd6928ca56"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/MeasurementModal.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.851725,
+    "ast_hash": "fa1eaec5d737276935612227ef547881",
+    "semantic_hash": "fa1eaec5d737276935612227ef547881"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/MqttSettingsScreen.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.851726,
+    "ast_hash": "7ee28c79c06d5110a58658cbf9e3f972",
+    "semantic_hash": "7ee28c79c06d5110a58658cbf9e3f972"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/NutritionScreen.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.851727,
+    "ast_hash": "16c0e9e24a8c4c23cc8bb5a26d63b194",
+    "semantic_hash": "16c0e9e24a8c4c23cc8bb5a26d63b194"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/OnboardingScreen.kt": {
+    "mtime": 1795901324.0496645,
+    "seen": 1795915308.851728,
+    "ast_hash": "8c32b66f5bf3cc25d5130b521ec86d35",
+    "semantic_hash": "8c32b66f5bf3cc25d5130b521ec86d35"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/PairingScreen.kt": {
+    "mtime": 1795901324.0506647,
+    "seen": 1795915308.851729,
+    "ast_hash": "6a4dd866328ffb579f3baa8794a281c6",
+    "semantic_hash": "6a4dd866328ffb579f3baa8794a281c6"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/RecordScreen.kt": {
+    "mtime": 1795901324.0506647,
+    "seen": 1795915308.8517296,
+    "ast_hash": "2f2bca794d58731bc1d3506330bc6419",
+    "semantic_hash": "2f2bca794d58731bc1d3506330bc6419"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/Screens.kt": {
+    "mtime": 1795901324.0506647,
+    "seen": 1795915308.8517306,
+    "ast_hash": "baff75d8fed78cf73554bd76c6ace167",
+    "semantic_hash": "baff75d8fed78cf73554bd76c6ace167"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/SettingsScreen.kt": {
+    "mtime": 1795910862.6033566,
+    "seen": 1795915308.8517315,
+    "ast_hash": "328789bd60e25f7dcefd526ca3bbb17d",
+    "semantic_hash": "328789bd60e25f7dcefd526ca3bbb17d"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/SettingsSubScreens.kt": {
+    "mtime": 1795914264.9941227,
+    "seen": 1795915308.8517325,
+    "ast_hash": "f0eaef25606afaeb8aae9848619f91a2",
+    "semantic_hash": "f0eaef25606afaeb8aae9848619f91a2"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/SleepScreen.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.8517334,
+    "ast_hash": "964a622b04cb04b0c3557e18140cb9e8",
+    "semantic_hash": "964a622b04cb04b0c3557e18140cb9e8"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/TodayScreen.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.8517342,
+    "ast_hash": "cbd9b1c9a2177142e0b906aa5e50c0be",
+    "semantic_hash": "cbd9b1c9a2177142e0b906aa5e50c0be"
+  },
+  "app/src/main/java/com/pulseloop/ui/screens/WorkoutSummaryScreen.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.8517354,
+    "ast_hash": "287cff747a088bd5c8846b80c600038e",
+    "semantic_hash": "287cff747a088bd5c8846b80c600038e"
+  },
+  "app/src/main/java/com/pulseloop/ui/theme/MetricColors.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.8517363,
+    "ast_hash": "bd58a9a7cf688879e55a3a0cc4c43418",
+    "semantic_hash": "bd58a9a7cf688879e55a3a0cc4c43418"
+  },
+  "app/src/main/java/com/pulseloop/ui/theme/PulseColors.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.851737,
+    "ast_hash": "0a6c0881b5e78c771bfa815d4ce07f57",
+    "semantic_hash": "0a6c0881b5e78c771bfa815d4ce07f57"
+  },
+  "app/src/main/java/com/pulseloop/ui/theme/Theme.kt": {
+    "mtime": 1795901324.0516646,
+    "seen": 1795915308.8517382,
+    "ast_hash": "532ce1308e5d09635f61efc5e4f2883e",
+    "semantic_hash": "532ce1308e5d09635f61efc5e4f2883e"
+  },
+  "app/src/main/java/com/pulseloop/ui/viewmodels/CurrentDayValues.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.851739,
+    "ast_hash": "6126617b40be031aa6fcf1de70de8274",
+    "semantic_hash": "6126617b40be031aa6fcf1de70de8274"
+  },
+  "app/src/main/java/com/pulseloop/ui/viewmodels/ViewModels.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.85174,
+    "ast_hash": "7b332f313d062ee6c31a87c0fa815694",
+    "semantic_hash": "7b332f313d062ee6c31a87c0fa815694"
+  },
+  "app/src/main/java/com/pulseloop/ui/viewmodels/VitalCardState.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517408,
+    "ast_hash": "dc255cb278d82a64c9605c97a7e2fde1",
+    "semantic_hash": "dc255cb278d82a64c9605c97a7e2fde1"
+  },
+  "app/src/main/java/com/pulseloop/ui/viewmodels/VitalPeriods.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.851742,
+    "ast_hash": "496d9f1591c7cae82a313c87d64901b9",
+    "semantic_hash": "496d9f1591c7cae82a313c87d64901b9"
+  },
+  "app/src/main/java/com/pulseloop/update/ApkInstaller.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517427,
+    "ast_hash": "9536642683dc6cafeac081595b54b724",
+    "semantic_hash": "9536642683dc6cafeac081595b54b724"
+  },
+  "app/src/main/java/com/pulseloop/update/UpdateChecker.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517437,
+    "ast_hash": "e687fd888e879b331bb757141c90c284",
+    "semantic_hash": "e687fd888e879b331bb757141c90c284"
+  },
+  "app/src/main/java/com/pulseloop/update/UpdateUi.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517447,
+    "ast_hash": "a98dc184056c01600cd23e5ae75b17c6",
+    "semantic_hash": "a98dc184056c01600cd23e5ae75b17c6"
+  },
+  "app/src/main/java/com/pulseloop/util/Formats.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517456,
+    "ast_hash": "c400cb80451a9ece2d97c62aa9f13344",
+    "semantic_hash": "c400cb80451a9ece2d97c62aa9f13344"
+  },
+  "app/src/main/java/com/pulseloop/util/L10n.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517466,
+    "ast_hash": "ba1f856a88b38de997c8c63d683928ff",
+    "semantic_hash": "ba1f856a88b38de997c8c63d683928ff"
+  },
+  "app/src/main/java/com/pulseloop/util/LocaleFormats.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517475,
+    "ast_hash": "f09f11be312b406e1a47e64086ee94de",
+    "semantic_hash": "f09f11be312b406e1a47e64086ee94de"
+  },
+  "app/src/main/java/com/pulseloop/util/TimeUtil.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517485,
+    "ast_hash": "d915193d9a84c90583f14b2de8eece45",
+    "semantic_hash": "d915193d9a84c90583f14b2de8eece45"
+  },
+  "app/src/main/java/com/pulseloop/wearables/WearableModel.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517494,
+    "ast_hash": "f2ff107f7dbf368209879651ac2c4df2",
+    "semantic_hash": "f2ff107f7dbf368209879651ac2c4df2"
+  },
+  "app/src/main/java/com/pulseloop/widgets/PulseWidgets.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.8517501,
+    "ast_hash": "9e3701a30b4d0898adc3d6fc49e01fc2",
+    "semantic_hash": "9e3701a30b4d0898adc3d6fc49e01fc2"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetConfigActivity.kt": {
+    "mtime": 1795901324.0526645,
+    "seen": 1795915308.851751,
+    "ast_hash": "df211ccd6f8fb207d08a745ecb4dd239",
+    "semantic_hash": "df211ccd6f8fb207d08a745ecb4dd239"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetMetric.kt": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795915308.851752,
+    "ast_hash": "4fb43f2e8af6d1b8c3d1a84be7b0fabe",
+    "semantic_hash": "4fb43f2e8af6d1b8c3d1a84be7b0fabe"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetSnapshot.kt": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795915308.8517532,
+    "ast_hash": "154539b381a5db32a92cc874ac348616",
+    "semantic_hash": "154539b381a5db32a92cc874ac348616"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetSnapshotPublisher.kt": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795915308.851754,
+    "ast_hash": "8f49951ca70e8bbb1e79a92063224da1",
+    "semantic_hash": "8f49951ca70e8bbb1e79a92063224da1"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetSnapshotStore.kt": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795915308.851755,
+    "ast_hash": "0378205adbf06b2f5a5d1e09fbf579c4",
+    "semantic_hash": "0378205adbf06b2f5a5d1e09fbf579c4"
+  },
+  "app/src/main/java/com/pulseloop/widgets/WidgetTileRenderer.kt": {
+    "mtime": 1795901324.0536647,
+    "seen": 1795915308.851756,
+    "ast_hash": "137ccf88e876c3a35b9bc3a90cb30397",
+    "semantic_hash": "137ccf88e876c3a35b9bc3a90cb30397"
+  },
+  "app/src/test/java/com/pulseloop/StartupGateTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.851757,
+    "ast_hash": "5161afd4d1414cfa25cb219a84b82ee4",
+    "semantic_hash": "5161afd4d1414cfa25cb219a84b82ee4"
+  },
+  "app/src/test/java/com/pulseloop/coach/AnalysisEngineTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.851758,
+    "ast_hash": "026977101cef3cdcf9d6bc850315e5ab",
+    "semantic_hash": "026977101cef3cdcf9d6bc850315e5ab"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachActionTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.851759,
+    "ast_hash": "350b52129fd89f97a95ca115ff39d697",
+    "semantic_hash": "350b52129fd89f97a95ca115ff39d697"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachAttachmentRefTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.85176,
+    "ast_hash": "10b65e9cd01f5575c84381b15208b0cf",
+    "semantic_hash": "10b65e9cd01f5575c84381b15208b0cf"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachClientResolverTest.kt": {
+    "mtime": 1795910862.6043565,
+    "seen": 1795915308.8517609,
+    "ast_hash": "a59beefbf39839b483583caad394d100",
+    "semantic_hash": "a59beefbf39839b483583caad394d100"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachModelCatalogTest.kt": {
+    "mtime": 1795910862.6043565,
+    "seen": 1795915308.8517618,
+    "ast_hash": "28a1cd08f3c36b53484466bdf74b6061",
+    "semantic_hash": "28a1cd08f3c36b53484466bdf74b6061"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachModelPresetsTest.kt": {
+    "mtime": 1795910862.6043565,
+    "seen": 1795915308.8517628,
+    "ast_hash": "a1500797f0a6425ebfdca1dc91c23edf",
+    "semantic_hash": "a1500797f0a6425ebfdca1dc91c23edf"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachOrchestratorFailedFollowUpTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517637,
+    "ast_hash": "582371b5a4c1e689ac3efef2402ca176",
+    "semantic_hash": "582371b5a4c1e689ac3efef2402ca176"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachOrchestratorReasoningTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517647,
+    "ast_hash": "816d4207ad2bc657041169621ffb73d2",
+    "semantic_hash": "816d4207ad2bc657041169621ffb73d2"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachResolveStartTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517659,
+    "ast_hash": "b57473ed7b91e49ec3aab178e1bc10fc",
+    "semantic_hash": "b57473ed7b91e49ec3aab178e1bc10fc"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachResponseParserTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517666,
+    "ast_hash": "fce14d1b93967c6be75b8a0413bf2ebe",
+    "semantic_hash": "fce14d1b93967c6be75b8a0413bf2ebe"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachSchemaTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517675,
+    "ast_hash": "7b85c441f558a14d730e955ca282db5a",
+    "semantic_hash": "7b85c441f558a14d730e955ca282db5a"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachSleepSyncGateTest.kt": {
+    "mtime": 1795901324.0616648,
+    "seen": 1795915308.8517685,
+    "ast_hash": "481483ff80bc2b5d045a299eb90076b7",
+    "semantic_hash": "481483ff80bc2b5d045a299eb90076b7"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachTurnErrorTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517697,
+    "ast_hash": "744c3f8232829883f26748340e1617b6",
+    "semantic_hash": "744c3f8232829883f26748340e1617b6"
+  },
+  "app/src/test/java/com/pulseloop/coach/CoachVarietyHintsTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517704,
+    "ast_hash": "c9d0334161e27996ec4ef736883d8636",
+    "semantic_hash": "c9d0334161e27996ec4ef736883d8636"
+  },
+  "app/src/test/java/com/pulseloop/coach/GeminiClientTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517714,
+    "ast_hash": "3ab876599399dec98f5e81674d92ae37",
+    "semantic_hash": "3ab876599399dec98f5e81674d92ae37"
+  },
+  "app/src/test/java/com/pulseloop/coach/LocalCapabilityProbeTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517723,
+    "ast_hash": "171fd6ca2b499772960b6ab9ced4d92e",
+    "semantic_hash": "171fd6ca2b499772960b6ab9ced4d92e"
+  },
+  "app/src/test/java/com/pulseloop/coach/LocalContextBudgetTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517735,
+    "ast_hash": "0ad6def06dbbea2aff52d0ce432cba61",
+    "semantic_hash": "0ad6def06dbbea2aff52d0ce432cba61"
+  },
+  "app/src/test/java/com/pulseloop/coach/LocalEndpointTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517742,
+    "ast_hash": "37b4458ca601dfffe1c691e9151ba5eb",
+    "semantic_hash": "37b4458ca601dfffe1c691e9151ba5eb"
+  },
+  "app/src/test/java/com/pulseloop/coach/LocalModelCatalogTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517752,
+    "ast_hash": "7606758f44d696aacb3405943e58039c",
+    "semantic_hash": "7606758f44d696aacb3405943e58039c"
+  },
+  "app/src/test/java/com/pulseloop/coach/LocalOpenAICompatClientTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.851776,
+    "ast_hash": "866f3e682bd256dacef06c9165eeb87e",
+    "semantic_hash": "866f3e682bd256dacef06c9165eeb87e"
+  },
+  "app/src/test/java/com/pulseloop/coach/MiniMaxClientTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.851777,
+    "ast_hash": "af2e3c79bdf1c80d117b1b9df6ee4d5c",
+    "semantic_hash": "af2e3c79bdf1c80d117b1b9df6ee4d5c"
+  },
+  "app/src/test/java/com/pulseloop/coach/OpenAIRequestBuilderTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.851778,
+    "ast_hash": "8aa55399a34412ba00d91ea157f26592",
+    "semantic_hash": "8aa55399a34412ba00d91ea157f26592"
+  },
+  "app/src/test/java/com/pulseloop/coach/OpenCodeClientTest.kt": {
+    "mtime": 1795910862.6043565,
+    "seen": 1795915308.8517787,
+    "ast_hash": "d658ede4e7987d53ca7c002484b7a3e8",
+    "semantic_hash": "d658ede4e7987d53ca7c002484b7a3e8"
+  },
+  "app/src/test/java/com/pulseloop/coach/OpenRouterClientTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.85178,
+    "ast_hash": "600e77a7a77a9ab293428a5527b39365",
+    "semantic_hash": "600e77a7a77a9ab293428a5527b39365"
+  },
+  "app/src/test/java/com/pulseloop/coach/ResponsesHttpTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.851781,
+    "ast_hash": "996bebfe7d42df61fae7be07cf3b88d8",
+    "semantic_hash": "996bebfe7d42df61fae7be07cf3b88d8"
+  },
+  "app/src/test/java/com/pulseloop/coach/openai/OpenAIResponseParseTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517816,
+    "ast_hash": "d38e837457b521a81afdf49a424a0d28",
+    "semantic_hash": "d38e837457b521a81afdf49a424a0d28"
+  },
+  "app/src/test/java/com/pulseloop/coach/schema/CoachChartColorTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517826,
+    "ast_hash": "dbcb37a3fee7490bca78e40989508c28",
+    "semantic_hash": "dbcb37a3fee7490bca78e40989508c28"
+  },
+  "app/src/test/java/com/pulseloop/coach/summaries/SummaryLanguageSignatureTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517838,
+    "ast_hash": "bec7df6174a8cee093e45f19be598229",
+    "semantic_hash": "bec7df6174a8cee093e45f19be598229"
+  },
+  "app/src/test/java/com/pulseloop/coach/tools/NutritionToolsTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517847,
+    "ast_hash": "77e28cfdafd81bb7885bffd559007d1e",
+    "semantic_hash": "77e28cfdafd81bb7885bffd559007d1e"
+  },
+  "app/src/test/java/com/pulseloop/data/ActivityBucketDeletionTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517857,
+    "ast_hash": "29884538d35d9bed83caa0003cb00157",
+    "semantic_hash": "29884538d35d9bed83caa0003cb00157"
+  },
+  "app/src/test/java/com/pulseloop/data/ActivityDailyDisplayTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517866,
+    "ast_hash": "e89c38614bd3917ca9b143471905fbe1",
+    "semantic_hash": "e89c38614bd3917ca9b143471905fbe1"
+  },
+  "app/src/test/java/com/pulseloop/data/DemoDataPolicyTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517876,
+    "ast_hash": "16840ca1b8140ea660a336a9f2184ce4",
+    "semantic_hash": "16840ca1b8140ea660a336a9f2184ce4"
+  },
+  "app/src/test/java/com/pulseloop/data/LuckRingActivityRepairTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517883,
+    "ast_hash": "a30b4b11dcba1ed541e27a312a0ba19c",
+    "semantic_hash": "a30b4b11dcba1ed541e27a312a0ba19c"
+  },
+  "app/src/test/java/com/pulseloop/data/MeasurementDeletionTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517892,
+    "ast_hash": "da9c468e6dab5f80707d0050f392fae0",
+    "semantic_hash": "da9c468e6dab5f80707d0050f392fae0"
+  },
+  "app/src/test/java/com/pulseloop/data/SleepRecordDeletionTest.kt": {
+    "mtime": 1795901324.0626647,
+    "seen": 1795915308.8517904,
+    "ast_hash": "fe5b69544348bd147e5f9503953a7e2e",
+    "semantic_hash": "fe5b69544348bd147e5f9503953a7e2e"
+  },
+  "app/src/test/java/com/pulseloop/diagnostics/DiagnosticsRedactorTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517914,
+    "ast_hash": "5dbd0e07c21875025c576d17ec4ff538",
+    "semantic_hash": "5dbd0e07c21875025c576d17ec4ff538"
+  },
+  "app/src/test/java/com/pulseloop/diagnostics/DiagnosticsRetentionTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.851792,
+    "ast_hash": "5ec93c5ce5ff70e7779ce7bfd28b626b",
+    "semantic_hash": "5ec93c5ce5ff70e7779ce7bfd28b626b"
+  },
+  "app/src/test/java/com/pulseloop/diagnostics/DiagnosticsTransportMetadataTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.851793,
+    "ast_hash": "7df57c4d74b2e79be47776d8db19ab6e",
+    "semantic_hash": "7df57c4d74b2e79be47776d8db19ab6e"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectActivityMappingTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517942,
+    "ast_hash": "d884f0d5ae499fa829b4a6f35d29b63e",
+    "semantic_hash": "d884f0d5ae499fa829b4a6f35d29b63e"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectExporterTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.851795,
+    "ast_hash": "84ab6fdf5774ea2d03c6b83d13daf4d3",
+    "semantic_hash": "84ab6fdf5774ea2d03c6b83d13daf4d3"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectPermissionReconcileTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.851796,
+    "ast_hash": "9d3b9a35a75eaea4e57fd9c8f1a95ceb",
+    "semantic_hash": "9d3b9a35a75eaea4e57fd9c8f1a95ceb"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectPermissionsTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517966,
+    "ast_hash": "2f1415de618b02953c9987eb03f7482f",
+    "semantic_hash": "2f1415de618b02953c9987eb03f7482f"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectPhase5MappingTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517978,
+    "ast_hash": "598abd29ca2dff427f7866372fe1f5ff",
+    "semantic_hash": "598abd29ca2dff427f7866372fe1f5ff"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectPrefsStoreTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517988,
+    "ast_hash": "bffd2e8bef46d1f35bfc8354abcf0496",
+    "semantic_hash": "bffd2e8bef46d1f35bfc8354abcf0496"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectTypeMappingsTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8517997,
+    "ast_hash": "db9208304a334d4d91298da9d6e0b978",
+    "semantic_hash": "db9208304a334d4d91298da9d6e0b978"
+  },
+  "app/src/test/java/com/pulseloop/health/HealthConnectWorkoutMappingTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.851801,
+    "ast_hash": "01d19db40b35f802206970ceeaad94ab",
+    "semantic_hash": "01d19db40b35f802206970ceeaad94ab"
+  },
+  "app/src/test/java/com/pulseloop/health/VitalsExporterFilteringTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8518019,
+    "ast_hash": "c31856ada47b075e724d1babbd400ae7",
+    "semantic_hash": "c31856ada47b075e724d1babbd400ae7"
+  },
+  "app/src/test/java/com/pulseloop/mqtt/LiveMosquittoBrokerTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8518028,
+    "ast_hash": "631ba334c6488163ee104e053c1e32d7",
+    "semantic_hash": "631ba334c6488163ee104e053c1e32d7"
+  },
+  "app/src/test/java/com/pulseloop/mqtt/MqttDiscoveryTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8518035,
+    "ast_hash": "27959a3973d29b0ba3eba54d6c7d3d58",
+    "semantic_hash": "27959a3973d29b0ba3eba54d6c7d3d58"
+  },
+  "app/src/test/java/com/pulseloop/mqtt/MqttPrefsStoreTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8518047,
+    "ast_hash": "1fc1557ec18bb1a5ed48513180af09be",
+    "semantic_hash": "1fc1557ec18bb1a5ed48513180af09be"
+  },
+  "app/src/test/java/com/pulseloop/mqtt/MqttProtocolTest.kt": {
+    "mtime": 1795901324.0636647,
+    "seen": 1795915308.8518054,
+    "ast_hash": "5d9c16fab222251308aa3ef06327bbfa",
+    "semantic_hash": "5d9c16fab222251308aa3ef06327bbfa"
+  },
+  "app/src/test/java/com/pulseloop/mqtt/MqttWebSocketTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518064,
+    "ast_hash": "f248ca1f608f1b114d678283d98739c5",
+    "semantic_hash": "f248ca1f608f1b114d678283d98739c5"
+  },
+  "app/src/test/java/com/pulseloop/notifications/CoachNotificationDataTriggerTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518093,
+    "ast_hash": "76a9d470bc3283b9a17188c19406aca4",
+    "semantic_hash": "76a9d470bc3283b9a17188c19406aca4"
+  },
+  "app/src/test/java/com/pulseloop/notifications/CoachNotificationSlotRunnerTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518102,
+    "ast_hash": "6e0156e7386b2c436cc6d4a5538e2b1d",
+    "semantic_hash": "6e0156e7386b2c436cc6d4a5538e2b1d"
+  },
+  "app/src/test/java/com/pulseloop/nutrition/NutritionMathTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518114,
+    "ast_hash": "f80b347293f6031774cad253e900e9df",
+    "semantic_hash": "f80b347293f6031774cad253e900e9df"
+  },
+  "app/src/test/java/com/pulseloop/nutrition/OFFProductDecodeTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518121,
+    "ast_hash": "6b8d463059f8930f35b3bb0d471b9ac2",
+    "semantic_hash": "6b8d463059f8930f35b3bb0d471b9ac2"
+  },
+  "app/src/test/java/com/pulseloop/nutrition/OpenFoodFactsClientTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.851813,
+    "ast_hash": "108ce32e57a4dfc82f352321852c92a8",
+    "semantic_hash": "108ce32e57a4dfc82f352321852c92a8"
+  },
+  "app/src/test/java/com/pulseloop/ring/AdvertisementMatcherTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518138,
+    "ast_hash": "608d272d17611ce38d2d33908ae1149e",
+    "semantic_hash": "608d272d17611ce38d2d33908ae1149e"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPDecoderTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.851815,
+    "ast_hash": "63d1cac71c607e500ae22f935335128d",
+    "semantic_hash": "63d1cac71c607e500ae22f935335128d"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPProtocolTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518157,
+    "ast_hash": "67d5b4d9eec6c8e9b41094e32b83d195",
+    "semantic_hash": "67d5b4d9eec6c8e9b41094e32b83d195"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPReconnectTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518167,
+    "ast_hash": "8225ff53a65bc790026a753d816ff3ee",
+    "semantic_hash": "8225ff53a65bc790026a753d816ff3ee"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPSleepDayIndexTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518178,
+    "ast_hash": "0d99cedca9dbc1a7d2c9ed50f3eee426",
+    "semantic_hash": "0d99cedca9dbc1a7d2c9ed50f3eee426"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPSleepRolloverGuardTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518188,
+    "ast_hash": "fbcc8fca78adbffad1e5f143719047b0",
+    "semantic_hash": "fbcc8fca78adbffad1e5f143719047b0"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPSpotControllerTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518195,
+    "ast_hash": "802e2e59d7034c6b24de8979a8676f80",
+    "semantic_hash": "802e2e59d7034c6b24de8979a8676f80"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPSyncEngineTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518205,
+    "ast_hash": "e5dcb284511178cd85e006cded3ba84d",
+    "semantic_hash": "e5dcb284511178cd85e006cded3ba84d"
+  },
+  "app/src/test/java/com/pulseloop/ring/CRPTeardownGateTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518217,
+    "ast_hash": "90b4b1cbcd63442bd23733a009bd1354",
+    "semantic_hash": "90b4b1cbcd63442bd23733a009bd1354"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiDecoderTest.kt": {
+    "mtime": 1795901324.0646648,
+    "seen": 1795915308.8518226,
+    "ast_hash": "b5f45a91282711c3ac807f6ae057edb2",
+    "semantic_hash": "b5f45a91282711c3ac807f6ae057edb2"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiMeasurementSettingsTest.kt": {
+    "mtime": 1795911670.1563985,
+    "seen": 1795915308.8518233,
+    "ast_hash": "d18c8bc6467a66946534588489b6a711",
+    "semantic_hash": "d18c8bc6467a66946534588489b6a711"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiQringParityTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518243,
+    "ast_hash": "a2ae56aa29da0d9386642dff057ab188",
+    "semantic_hash": "a2ae56aa29da0d9386642dff057ab188"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiRealtimeHeartRateFallbackTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518252,
+    "ast_hash": "651a2494d352195b8dcd43277655b548",
+    "semantic_hash": "651a2494d352195b8dcd43277655b548"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiSleepSyncTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518262,
+    "ast_hash": "5ef74ed6b1d63a4422d565c1eab8bca7",
+    "semantic_hash": "5ef74ed6b1d63a4422d565c1eab8bca7"
+  },
+  "app/src/test/java/com/pulseloop/ring/ColmiSportModeTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518271,
+    "ast_hash": "8417f66596995c6b27928aa075279bed",
+    "semantic_hash": "8417f66596995c6b27928aa075279bed"
+  },
+  "app/src/test/java/com/pulseloop/ring/DriverRerouteTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518279,
+    "ast_hash": "34ac04eb69ad70efa09289480bdb6d93",
+    "semantic_hash": "34ac04eb69ad70efa09289480bdb6d93"
+  },
+  "app/src/test/java/com/pulseloop/ring/ExistingFamilyRefreshContractTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.851829,
+    "ast_hash": "efa8233367c12bd03ca2a611030b246e",
+    "semantic_hash": "efa8233367c12bd03ca2a611030b246e"
+  },
+  "app/src/test/java/com/pulseloop/ring/JringClockTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518298,
+    "ast_hash": "1fc0fb743ae8f23ed5e6091038133545",
+    "semantic_hash": "1fc0fb743ae8f23ed5e6091038133545"
+  },
+  "app/src/test/java/com/pulseloop/ring/JringHistorySyncTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518307,
+    "ast_hash": "2280426b2f59810266d8cb39d57c8f9f",
+    "semantic_hash": "2280426b2f59810266d8cb39d57c8f9f"
+  },
+  "app/src/test/java/com/pulseloop/ring/LuckRingDecoderTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518367,
+    "ast_hash": "dfe1427a55d7162bc6419e6d736c8128",
+    "semantic_hash": "dfe1427a55d7162bc6419e6d736c8128"
+  },
+  "app/src/test/java/com/pulseloop/ring/LuckRingDriverTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518379,
+    "ast_hash": "a8c033492279a8f9392a47f9935e8472",
+    "semantic_hash": "a8c033492279a8f9392a47f9935e8472"
+  },
+  "app/src/test/java/com/pulseloop/ring/LuckRingEncoderTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.851839,
+    "ast_hash": "3ee085dd7c3a6ade7a758219e2905165",
+    "semantic_hash": "3ee085dd7c3a6ade7a758219e2905165"
+  },
+  "app/src/test/java/com/pulseloop/ring/LuckRingHistorySyncTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518398,
+    "ast_hash": "d360902f4ab3f63ab811ff42bdb08fcc",
+    "semantic_hash": "d360902f4ab3f63ab811ff42bdb08fcc"
+  },
+  "app/src/test/java/com/pulseloop/ring/LuckRingProtocolTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518407,
+    "ast_hash": "a6bc666feb9dee98fdb76d92f79444f1",
+    "semantic_hash": "a6bc666feb9dee98fdb76d92f79444f1"
+  },
+  "app/src/test/java/com/pulseloop/ring/PairingMatchingTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518417,
+    "ast_hash": "6936474795494cabc88c292b1cae8cec",
+    "semantic_hash": "6936474795494cabc88c292b1cae8cec"
+  },
+  "app/src/test/java/com/pulseloop/ring/PulseEventBusTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518426,
+    "ast_hash": "484e7774ab51cfca85f8a3d8fac88157",
+    "semantic_hash": "484e7774ab51cfca85f8a3d8fac88157"
+  },
+  "app/src/test/java/com/pulseloop/ring/RWfitCodecTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518436,
+    "ast_hash": "21dbb2da6c1ec148b7dde9452c8396bd",
+    "semantic_hash": "21dbb2da6c1ec148b7dde9452c8396bd"
+  },
+  "app/src/test/java/com/pulseloop/ring/RWfitDecoderTest.kt": {
+    "mtime": 1795901324.0656648,
+    "seen": 1795915308.8518445,
+    "ast_hash": "38aa2897a869b64588985ae7c1a548c8",
+    "semantic_hash": "38aa2897a869b64588985ae7c1a548c8"
+  },
+  "app/src/test/java/com/pulseloop/ring/RWfitDriverTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518453,
+    "ast_hash": "44355ad3096937de7d4c7189b4f673c2",
+    "semantic_hash": "44355ad3096937de7d4c7189b4f673c2"
+  },
+  "app/src/test/java/com/pulseloop/ring/RWfitJLHistoryTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518465,
+    "ast_hash": "5bea88c8d824787f58f557233871176f",
+    "semantic_hash": "5bea88c8d824787f58f557233871176f"
+  },
+  "app/src/test/java/com/pulseloop/ring/RWfitSleepJournalTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518472,
+    "ast_hash": "0b0f47761a4e6c3bf8fe93b428839b32",
+    "semantic_hash": "0b0f47761a4e6c3bf8fe93b428839b32"
+  },
+  "app/src/test/java/com/pulseloop/ring/RingDecoderTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518481,
+    "ast_hash": "890df96b4a6660d48c5ee91257889b69",
+    "semantic_hash": "890df96b4a6660d48c5ee91257889b69"
+  },
+  "app/src/test/java/com/pulseloop/ring/RingEventBridgeTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518493,
+    "ast_hash": "5f1e41d9342567a8760426a4654ed2c8",
+    "semantic_hash": "5f1e41d9342567a8760426a4654ed2c8"
+  },
+  "app/src/test/java/com/pulseloop/ring/SubscriptionSetupGateTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518503,
+    "ast_hash": "9bae58287f43f0fe9a6d9b319bf0fa1c",
+    "semantic_hash": "9bae58287f43f0fe9a6d9b319bf0fa1c"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTDecoderTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851851,
+    "ast_hash": "468ca40fee5437a486d9e048dcee41da",
+    "semantic_hash": "468ca40fee5437a486d9e048dcee41da"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTDriverTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851852,
+    "ast_hash": "665a88822555bf99b7f44bc640e18ac2",
+    "semantic_hash": "665a88822555bf99b7f44bc640e18ac2"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTEncoderTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518531,
+    "ast_hash": "21c1ee573521cda3cf2b6a31a49ba2ed",
+    "semantic_hash": "21c1ee573521cda3cf2b6a31a49ba2ed"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTHealthRecordsTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851854,
+    "ast_hash": "13001f8fe05aecb852e5d0854d8f19ca",
+    "semantic_hash": "13001f8fe05aecb852e5d0854d8f19ca"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTHistoryTransferTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851855,
+    "ast_hash": "f8671464babeb0771407ae88b49dc5c0",
+    "semantic_hash": "f8671464babeb0771407ae88b49dc5c0"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTProtocolTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518558,
+    "ast_hash": "902a2fed2c35055f4b7f5b5a7ca3c3e3",
+    "semantic_hash": "902a2fed2c35055f4b7f5b5a7ca3c3e3"
+  },
+  "app/src/test/java/com/pulseloop/ring/YCBTSyncEngineTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851857,
+    "ast_hash": "c1c3e6449a36e8c191830c3b1c973f2c",
+    "semantic_hash": "c1c3e6449a36e8c191830c3b1c973f2c"
+  },
+  "app/src/test/java/com/pulseloop/service/ActivityAggregatesTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.851858,
+    "ast_hash": "3be6806b77ea14f08b931b65acd2c4c1",
+    "semantic_hash": "3be6806b77ea14f08b931b65acd2c4c1"
+  },
+  "app/src/test/java/com/pulseloop/service/AwakeMinutesTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518589,
+    "ast_hash": "2889cb0e938e82dbea25099db8f3b1ab",
+    "semantic_hash": "2889cb0e938e82dbea25099db8f3b1ab"
+  },
+  "app/src/test/java/com/pulseloop/service/BatteryAlertEngineTest.kt": {
+    "mtime": 1795901324.0666647,
+    "seen": 1795915308.8518598,
+    "ast_hash": "16ce0b5bca8a4f62462a57d7908ec66e",
+    "semantic_hash": "16ce0b5bca8a4f62462a57d7908ec66e"
+  },
+  "app/src/test/java/com/pulseloop/service/BatteryProjectionTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518608,
+    "ast_hash": "cebda86296515fbcd4b946e5be0bf8d7",
+    "semantic_hash": "cebda86296515fbcd4b946e5be0bf8d7"
+  },
+  "app/src/test/java/com/pulseloop/service/DerivedStressTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518617,
+    "ast_hash": "385f1984496b9979e7729e22a686cced",
+    "semantic_hash": "385f1984496b9979e7729e22a686cced"
+  },
+  "app/src/test/java/com/pulseloop/service/EstimatedSpo2Test.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518624,
+    "ast_hash": "a2cc4af645911f9fd33bec2b83b1b279",
+    "semantic_hash": "a2cc4af645911f9fd33bec2b83b1b279"
+  },
+  "app/src/test/java/com/pulseloop/service/EventPersistenceIdentityTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518636,
+    "ast_hash": "4a7d53ccf2c998fa1cee6bed73bea478",
+    "semantic_hash": "4a7d53ccf2c998fa1cee6bed73bea478"
+  },
+  "app/src/test/java/com/pulseloop/service/EventPersistencePhoneWriteTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518646,
+    "ast_hash": "5c4d34113a9b290da99ba5838cfc2ecd",
+    "semantic_hash": "5c4d34113a9b290da99ba5838cfc2ecd"
+  },
+  "app/src/test/java/com/pulseloop/service/HRSampleWindowTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518655,
+    "ast_hash": "e2c0d15951287efa0acad4a826677ee6",
+    "semantic_hash": "e2c0d15951287efa0acad4a826677ee6"
+  },
+  "app/src/test/java/com/pulseloop/service/LiveGateReopenTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518665,
+    "ast_hash": "a2c991fd9b19e04776b0a99b6c930b16",
+    "semantic_hash": "a2c991fd9b19e04776b0a99b6c930b16"
+  },
+  "app/src/test/java/com/pulseloop/service/ManualActivityServiceTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518674,
+    "ast_hash": "5bffdd375fac5aa61a73f2dcf35e27ba",
+    "semantic_hash": "5bffdd375fac5aa61a73f2dcf35e27ba"
+  },
+  "app/src/test/java/com/pulseloop/service/PhoneStepSourceTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518684,
+    "ast_hash": "c3dfc150c470f60420611862da89bef1",
+    "semantic_hash": "c3dfc150c470f60420611862da89bef1"
+  },
+  "app/src/test/java/com/pulseloop/service/RingClockStallTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.851869,
+    "ast_hash": "28949088e29268b21303c4f5a652294a",
+    "semantic_hash": "28949088e29268b21303c4f5a652294a"
+  },
+  "app/src/test/java/com/pulseloop/service/RouteDistanceEngineTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518703,
+    "ast_hash": "e4aeb437b85361f493170f53691518b0",
+    "semantic_hash": "e4aeb437b85361f493170f53691518b0"
+  },
+  "app/src/test/java/com/pulseloop/service/ScheduledSpo2SlotsTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.851871,
+    "ast_hash": "4d86310f2c5e37e50a0b22221fcc809a",
+    "semantic_hash": "4d86310f2c5e37e50a0b22221fcc809a"
+  },
+  "app/src/test/java/com/pulseloop/service/ScheduledSpo2WorkerTest.kt": {
+    "mtime": 1795914279.737158,
+    "seen": 1795915308.851872,
+    "ast_hash": "ddcfbef00b2a9856a78cbd5dd05f2d17",
+    "semantic_hash": "ddcfbef00b2a9856a78cbd5dd05f2d17"
+  },
+  "app/src/test/java/com/pulseloop/service/SleepGapsTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518727,
+    "ast_hash": "cd3d950bee46e354b351ae84a4f4b240",
+    "semantic_hash": "cd3d950bee46e354b351ae84a4f4b240"
+  },
+  "app/src/test/java/com/pulseloop/service/SleepInsightsTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518739,
+    "ast_hash": "1aacaa154274614bbef0749b96d400f5",
+    "semantic_hash": "1aacaa154274614bbef0749b96d400f5"
+  },
+  "app/src/test/java/com/pulseloop/service/SleepRecordExtensionTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518746,
+    "ast_hash": "33f889c5bde9e7c5628d8ee663ccdda9",
+    "semantic_hash": "33f889c5bde9e7c5628d8ee663ccdda9"
+  },
+  "app/src/test/java/com/pulseloop/service/SleepRecordRunsTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518755,
+    "ast_hash": "82752205d4e1532465f02ade92a4d9ce",
+    "semantic_hash": "82752205d4e1532465f02ade92a4d9ce"
+  },
+  "app/src/test/java/com/pulseloop/service/SleepSegmentationTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518763,
+    "ast_hash": "b6b6f7dca0cb8cc472c1688821277789",
+    "semantic_hash": "b6b6f7dca0cb8cc472c1688821277789"
+  },
+  "app/src/test/java/com/pulseloop/service/Spo2SampleWindowTest.kt": {
+    "mtime": 1795901324.0676649,
+    "seen": 1795915308.8518775,
+    "ast_hash": "78aeca0f038ce5e8a566de67687dcfd8",
+    "semantic_hash": "78aeca0f038ce5e8a566de67687dcfd8"
+  },
+  "app/src/test/java/com/pulseloop/service/SpotMeasurementGateTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518786,
+    "ast_hash": "53c33dc316cfbcb81ca1b8fbf7abf927",
+    "semantic_hash": "53c33dc316cfbcb81ca1b8fbf7abf927"
+  },
+  "app/src/test/java/com/pulseloop/service/SpotVitalWindowTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518794,
+    "ast_hash": "446d3a2e6e3df6262e54dcaa99767d62",
+    "semantic_hash": "446d3a2e6e3df6262e54dcaa99767d62"
+  },
+  "app/src/test/java/com/pulseloop/service/VitalsThresholdEngineTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518806,
+    "ast_hash": "f0aea48d52b42b2f0bba80bc00f245d2",
+    "semantic_hash": "f0aea48d52b42b2f0bba80bc00f245d2"
+  },
+  "app/src/test/java/com/pulseloop/service/VitalsZoneModelTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518813,
+    "ast_hash": "02909baa5de2dd2e1439f3b3d27b0a9f",
+    "semantic_hash": "02909baa5de2dd2e1439f3b3d27b0a9f"
+  },
+  "app/src/test/java/com/pulseloop/service/WorkoutMetricsEngineTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518822,
+    "ast_hash": "91de141690acb23bc951ca4a2904e67b",
+    "semantic_hash": "91de141690acb23bc951ca4a2904e67b"
+  },
+  "app/src/test/java/com/pulseloop/service/WorkoutServiceTypesTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518832,
+    "ast_hash": "602154638dae7a3dfaefff1f3b730012",
+    "semantic_hash": "602154638dae7a3dfaefff1f3b730012"
+  },
+  "app/src/test/java/com/pulseloop/settings/QuietHoursPrefsTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518844,
+    "ast_hash": "ddcaa6087ba9389ab5951c3b2b519895",
+    "semantic_hash": "ddcaa6087ba9389ab5951c3b2b519895"
+  },
+  "app/src/test/java/com/pulseloop/settings/ScheduledSpo2PrefsTest.kt": {
+    "mtime": 1795914277.7751532,
+    "seen": 1795915308.851885,
+    "ast_hash": "eb4c4305b5cb87daf24cb8806fd21915",
+    "semantic_hash": "eb4c4305b5cb87daf24cb8806fd21915"
+  },
+  "app/src/test/java/com/pulseloop/settings/ZenModeTrackerTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.851886,
+    "ast_hash": "ebb1b243aaf711dbb202eb06b6acbc00",
+    "semantic_hash": "ebb1b243aaf711dbb202eb06b6acbc00"
+  },
+  "app/src/test/java/com/pulseloop/strava/StravaAuthTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518867,
+    "ast_hash": "529c10ae05a58e09699b74d8c6ebfd8d",
+    "semantic_hash": "529c10ae05a58e09699b74d8c6ebfd8d"
+  },
+  "app/src/test/java/com/pulseloop/strava/StravaTCXBuilderTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.851888,
+    "ast_hash": "d8db0970975ddfeb828042f7bda640b3",
+    "semantic_hash": "d8db0970975ddfeb828042f7bda640b3"
+  },
+  "app/src/test/java/com/pulseloop/ui/components/DeviceHeroStatusTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.851889,
+    "ast_hash": "546a2e926343caebee683a1047dbd6ad",
+    "semantic_hash": "546a2e926343caebee683a1047dbd6ad"
+  },
+  "app/src/test/java/com/pulseloop/ui/components/MarkdownLiteTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518898,
+    "ast_hash": "27362d07897ad398e914572772ccf5d9",
+    "semantic_hash": "27362d07897ad398e914572772ccf5d9"
+  },
+  "app/src/test/java/com/pulseloop/ui/components/ZoneLineSplitterTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518908,
+    "ast_hash": "597d91c959622b79bdce4c1321658188",
+    "semantic_hash": "597d91c959622b79bdce4c1321658188"
+  },
+  "app/src/test/java/com/pulseloop/ui/dashboard/CardOrderTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518918,
+    "ast_hash": "91845237ba9777b9e26df9ea97027d82",
+    "semantic_hash": "91845237ba9777b9e26df9ea97027d82"
+  },
+  "app/src/test/java/com/pulseloop/ui/dashboard/MetricPrefsTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518925,
+    "ast_hash": "4efb80ab93dda144ce5db679097b51ed",
+    "semantic_hash": "4efb80ab93dda144ce5db679097b51ed"
+  },
+  "app/src/test/java/com/pulseloop/ui/onboarding/OnboardingSupportTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518934,
+    "ast_hash": "caed1cacc6148da090fff460c136852a",
+    "semantic_hash": "caed1cacc6148da090fff460c136852a"
+  },
+  "app/src/test/java/com/pulseloop/ui/screens/BarcodeSymbologiesTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518946,
+    "ast_hash": "da99882cc0d3a9c68de99540e1db5ef6",
+    "semantic_hash": "da99882cc0d3a9c68de99540e1db5ef6"
+  },
+  "app/src/test/java/com/pulseloop/ui/screens/CoachHistoryTextTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518956,
+    "ast_hash": "49b291098f0d6f77fbfde7ed4aed6305",
+    "semantic_hash": "49b291098f0d6f77fbfde7ed4aed6305"
+  },
+  "app/src/test/java/com/pulseloop/ui/screens/MealAnalysisLogicTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518965,
+    "ast_hash": "79363c5d24a6a023d2bc90876a147823",
+    "semantic_hash": "79363c5d24a6a023d2bc90876a147823"
+  },
+  "app/src/test/java/com/pulseloop/ui/screens/SleepDayDateTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518977,
+    "ast_hash": "317afb01fc7e27535e330289656c48b4",
+    "semantic_hash": "317afb01fc7e27535e330289656c48b4"
+  },
+  "app/src/test/java/com/pulseloop/ui/viewmodels/CurrentDayValuesTest.kt": {
+    "mtime": 1795901324.0686648,
+    "seen": 1795915308.8518984,
+    "ast_hash": "ed5ddf7211805699ad22a8ef088179a3",
+    "semantic_hash": "ed5ddf7211805699ad22a8ef088179a3"
+  },
+  "app/src/test/java/com/pulseloop/ui/viewmodels/VitalPeriodsTest.kt": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795915308.8518994,
+    "ast_hash": "6155d8a34b9e109fd46970ff14828aba",
+    "semantic_hash": "6155d8a34b9e109fd46970ff14828aba"
+  },
+  "app/src/test/java/com/pulseloop/util/TimeUtilTest.kt": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795915308.8519003,
+    "ast_hash": "d0e08d29e2f2f038045f810474dee1bd",
+    "semantic_hash": "d0e08d29e2f2f038045f810474dee1bd"
+  },
+  "app/src/test/java/com/pulseloop/widgets/WidgetSnapshotTest.kt": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795915308.8519013,
+    "ast_hash": "f05dd340b9733f02e0236c0fe2d61ac2",
+    "semantic_hash": "f05dd340b9733f02e0236c0fe2d61ac2"
+  },
+  "build.gradle.kts": {
+    "mtime": 1795901324.0696647,
+    "seen": 1795915308.8519022,
+    "ast_hash": "9022fc2dc319c91840c478d5bdc9f01f",
+    "semantic_hash": "9022fc2dc319c91840c478d5bdc9f01f"
+  },
+  "gradlew": {
+    "mtime": 1795901324.073665,
+    "seen": 1795915308.8519032,
+    "ast_hash": "da8caf41291a44f86a85f27f2148970a",
+    "semantic_hash": "da8caf41291a44f86a85f27f2148970a"
+  },
+  "settings.gradle.kts": {
+    "mtime": 1795901324.082665,
+    "seen": 1795915308.851904,
+    "ast_hash": "dbbd92b90e4eb9522d347e42626abbaf",
+    "semantic_hash": "dbbd92b90e4eb9522d347e42626abbaf"
+  }
+}
