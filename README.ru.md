@@ -9,6 +9,21 @@ PulseLoop Android — порт [PulseLoop для iOS](https://github.com/saksham
 Приложение работает с кольцом напрямую по Bluetooth, без облака производителя и без аккаунта,
 и добавляет поверх ваших данных ИИ-коуча. Полная документация — в [README на английском](README.md).
 
+> 🍴 **Это личный форк:** [danilohawila/PulseLoopAndroid](https://github.com/danilohawila/PulseLoopAndroid).
+> Основной проект — [foureight84/PulseLoopAndroid](https://github.com/foureight84/PulseLoopAndroid);
+> изменения отсюда туда не отправляются. Ставьте подписанный APK из
+> [релизов форка](https://github.com/danilohawila/PulseLoopAndroid/releases) — встроенный обновлятор
+> тоже смотрит туда. **Не смешивайте APK из двух репозиториев: ключи подписи разные.**
+> Полный список отличий — в [What's different in this fork](README.md#whats-different-in-this-fork).
+
+### Что добавлено именно в этом форке
+
+- **ИИ-коуч через OpenCode** — провайдеры Console (по токенам) и Go (подписка) с каталогом моделей.
+- **Расписание для 56ff/Jring** — настраиваемый интервал пульса `0x19` (5–60 мин) и фоновое измерение всех показателей `0x23` → `0x24` каждые 15–180 мин.
+- **ВСР из `0x24`** (байт 8) и журнал возможностей кольца из `0x20` в диагностике.
+- **Усталость в экспорте MQTT** и **отправка данных в Grafana Cloud** (Prometheus-метрики по HTTPS, без брокера) — [docs/grafana-cloud.md](docs/grafana-cloud.md).
+- **Релизы и обновлятор** указывают на форк; CI и Release запускаются вручную (`workflow_dispatch`), поскольку триггеры push/tag в форке не срабатывают.
+
 <p align="center">
   <img src="docs/images/thumbnail.png" alt="PulseLoop">
 </p>
@@ -29,7 +44,7 @@ PulseLoop Android — порт [PulseLoop для iOS](https://github.com/saksham
 
 Остались на английском: экран для разработчиков (Debug), технические заметки автоопределения
 локального LLM-сервера, названия моделей и их описания, а также журналы и экспорт
-диагностики — они нужны для отчётов об ошибках в оригинальном проекте.
+диагностики — они нужны для отчётов об ошибках в этом форке и в оригинальном проекте.
 
 ## Язык приложения
 

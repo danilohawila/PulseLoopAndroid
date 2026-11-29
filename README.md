@@ -2,6 +2,13 @@
 
 🇷🇺 [Русская версия README](README.ru.md)
 
+> 🍴 **Personal fork:** [danilohawila/PulseLoopAndroid](https://github.com/danilohawila/PulseLoopAndroid).
+> The upstream project is [foureight84/PulseLoopAndroid](https://github.com/foureight84/PulseLoopAndroid) —
+> nothing from this fork is submitted there. Install the signed APK from
+> [this fork's Releases](https://github.com/danilohawila/PulseLoopAndroid/releases); the in-app
+> updater checks this fork too. **Do not mix APKs from the two repositories — different signing keys.**
+> See [What's different in this fork](#whats-different-in-this-fork).
+
 > ⚠️ **Disclaimer:** This app is provided as-is and is not a medical application.
 > The rings are not medical devices. This app does not replace professional
 > healthcare. Always consult your doctor for any medical concerns.
@@ -33,11 +40,51 @@
 Android port of [PulseLoop](https://github.com/saksham2001/PulseLoopiOS/tree/main) — a smart ring companion app for the 56ff/Jring and Colmi/Yawell QRing platforms. Questions, ring compatibility reports, or debugging help — join us on [Discord](https://discord.gg/t9y85ebaKD).
 
 > [!NOTE]
-> **Feature requests and UI changes should go through the
-> [iOS app](https://github.com/saksham2001/PulseLoopiOS) first.** The full intention
-> of this app is to be as close to a 100% port of the iOS version as possible. The
+> **Upstream policy (for changes intended to go back to `foureight84`):** Feature requests
+> and UI changes should go through the
+> [iOS app](https://github.com/saksham2001/PulseLoopiOS) first. The full intention
+> of the upstream app is to be as close to a 100% port of the iOS version as possible. The
 > only differences may be under the hood, where internal APIs and platform
-> functionality differ.
+> functionality differ. The features listed as fork-specific below are maintained only here.
+
+## What's different in this fork
+
+These are the changes layered on top of upstream `foureight84/PulseLoopAndroid`; everything
+else in this README describes the shared app.
+
+### Added features
+
+- **AI Coach via OpenCode** (Settings → AI Coach) — **OpenCode Console** (pay-as-you-go,
+  `opencode.ai/inference`) and **OpenCode Go** (monthly subscription,
+  `opencode.ai/inference/go`) join the existing providers, with a live model catalog and
+  per-model reasoning levels.
+- **Scheduling on 56ff/Jring** (Settings → Measurement Frequency) — the ring's automatic HR
+  interval (`0x19`) is configurable at 5–60 min (default 30), and an opt-in background job
+  triggers the full combined measurement (`0x23` → `0x24`) every 15–180 min. Upstream only
+  exposes the fixed default; this ring records HR on its own but not the other vitals.
+- **HRV decode + band-function diagnostics** — byte 8 of the `0x24` combined reply is now
+  decoded (it was documented in this README but dropped by the decoder), and the `0x20`
+  capability reply is logged once per connection so the diagnostic export says which
+  functions the ring reports. See the firmware note in the BLE section below.
+- **Fatigue in MQTT export** — the `0x24` fatigue score is published alongside the other
+  vitals; upstream's sensor table omitted it. See [docs/mqtt.md](docs/mqtt.md).
+- **Grafana Cloud push** (Settings → Grafana Cloud) — publishes the same real-ring snapshot
+  directly to Grafana Cloud as Prometheus metrics (`pulseloop_<metric>{device="…"}`) over
+  HTTPS, on every completed sync and scheduled measurement. No broker or gateway needed.
+  Setup, metric names and troubleshooting: [docs/grafana-cloud.md](docs/grafana-cloud.md).
+
+### Fork infrastructure
+
+- **Releases and updater** — APKs are built and signed with a personal keystore and published
+  in [this fork's Releases](https://github.com/danilohawila/PulseLoopAndroid/releases).
+  `BuildConfig.GITHUB_REPO` points the in-app updater at this fork (versionCode comparison;
+  prereleases are skipped).
+- **CI/Release triggers** — both workflows also accept manual `workflow_dispatch`, which is
+  how they are run here: push/tag triggers do not fire in a fork. Release tags follow
+  `v<version>+<versionCode>`, e.g. `gh workflow run release.yml --ref v2.13.0+98`.
+- **Knowledge graph** — `graphify-out/` holds a deterministic AST graph of the codebase,
+  refreshed and validated before versioning. Tool sidecars (dated backups, label state,
+  build stamps) are intentionally local-only.
 
 ## Pairing Your Ring
 
@@ -139,8 +186,10 @@ entries every 50 writes, so either can briefly run a few dozen over.
 
 **Export Diagnostics** (Settings → Privacy & Data, also available on the Debug
 console) produces a single JSON report you can attach to a
-[GitHub issue](https://github.com/foureight84/PulseLoopAndroid/issues) or share on
-[Discord](https://discord.gg/t9y85ebaKD) when reporting a bug. It contains:
+[fork issue](https://github.com/danilohawila/PulseLoopAndroid/issues) or share on
+[Discord](https://discord.gg/t9y85ebaKD) when reporting a bug. Use the
+[upstream tracker](https://github.com/foureight84/PulseLoopAndroid/issues) only for bugs
+you can reproduce in the unmodified upstream app. It contains:
 
 - App version/build info and phone model/OS version
 - Ring type, capabilities, firmware version, and last-sync time
@@ -258,6 +307,19 @@ This is only applicable to 56ff/Jring rings.
 
 Min SDK: 26 (Android 8.0+). Target SDK: 34.
 
+Release APKs are signed with this fork's own keystore and published at
+[Releases](https://github.com/danilohawila/PulseLoopAndroid/releases). Because push/tag
+triggers do not fire in a fork, a release is built with:
+
+```bash
+git tag -a 'v<version>+<code>' -m '<notes>'
+git push origin 'v<version>+<code>'
+gh workflow run release.yml --ref 'v<version>+<code>'
+```
+
+The in-app updater reads this fork's `/releases/latest` and compares versionCode; `-rc`
+tags are prereleases and are skipped.
+
 ## License
 
 This project is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE),
@@ -268,3 +330,7 @@ you give appropriate credit**. Please attribute:
 
 > PulseLoop Android — <https://github.com/foureight84/PulseLoopAndroid>, ported from
 > PulseLoop by Saksham Bhutani — <https://github.com/saksham2001/PulseLoopiOS>
+
+This fork is maintained at <https://github.com/danilohawila/PulseLoopAndroid>; the upstream
+attribution above is retained as the license requires. Fork-specific additions are listed in
+[What's different in this fork](#whats-different-in-this-fork).

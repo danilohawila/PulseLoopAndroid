@@ -2640,15 +2640,15 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795958324.6858754,
-    "seen": 1795958415.5783846,
-    "ast_hash": "74892da8413ea4082e2e746efc138072",
+    "mtime": 1795977083.0761404,
+    "seen": 1795977134.0569482,
+    "ast_hash": "00b7f416825e46c567fb4e87a31ae824",
     "semantic_hash": ""
   },
   "README.ru.md": {
-    "mtime": 1795920947.167476,
-    "seen": 1795921055.6180277,
-    "ast_hash": "d3b384ef53a7294578f703b589664631",
+    "mtime": 1795977105.1652055,
+    "seen": 1795977134.0569508,
+    "ast_hash": "1e71d0f8e95b3d7095e4d24eb82fe72f",
     "semantic_hash": ""
   },
   "docs/colmi-sleep-sync-diagnosis.md": {

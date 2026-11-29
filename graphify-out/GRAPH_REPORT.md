@@ -1,17 +1,17 @@
 # Graph Report - PulseLoopAndroid  (2026-11-29)
 
 ## Corpus Check
-- 461 files · ~543,569 words
+- 461 files · ~544,241 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 20 file(s) not represented in the graph (top: .xml 13, (none) 2, .properties 2)
 
 ## Summary
-- 8337 nodes · 24972 edges · 307 communities (190 shown, 117 thin omitted)
+- 8341 nodes · 24977 edges · 286 communities (179 shown, 107 thin omitted)
 - Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 1732 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `493b5ed1`
+- Built from commit: `123b3579`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -21,7 +21,6 @@
 - QuietHoursPrefsTest
 - MealAnalysisSheet.kt
 - Second pass (2026-07-20, continuation)
-- r
 - Ring BLE Protocol
 - VitalDetailViewModel
 - Ring BLE Protocol
@@ -30,13 +29,13 @@
 - .profile
 - Ring BLE Protocol
 - PulseLoopDatabase
-- Test
+- CoachAttachmentStore.kt
 - HealthConnectExportWorker.kt
-- Ring BLE Protocol
-- CoachNotificationSlotRunner.kt
+- ApiKeyStore
+- dispatchers
 - RingDecodedEvent
 - OnboardingScreen.kt
-- Settings & UI Screens
+- SettingsSubScreens.kt
 - Health Connect
 - StravaTokenStore
 - WorkoutSummaryScreen.kt
@@ -47,7 +46,7 @@
 - Ring BLE Protocol
 - Settings & UI Screens
 - OpenAI Responses Client
-- CoachContextPacket
+- RWfitJLCodec
 - MQTT Integration
 - Coach / JsonObject + GeminiClient
 - Health Connect
@@ -62,7 +61,7 @@
 - Coach Response Schema
 - AppServices
 - Ring BLE Protocol
-- L10n
+- NutritionScreen.kt
 - ToolResult
 - Ring BLE Protocol
 - SleepRecordExtensionTest
@@ -92,8 +91,8 @@
 - Coach / JsonObject + Test
 - Coach / ActivityUpdates + Serializable
 - Ring BLE Protocol
-- PulseWidgets.kt
-- CRPDecoder
+- FakeWriter
+- WidgetMetric
 - MQTT Integration
 - Ring BLE Protocol
 - Ring BLE Protocol
@@ -120,17 +119,17 @@
 - ScanAvailability
 - MeasurementKind
 - Ring BLE Protocol
-- HealthConnectExporter.kt
+- CoachDataAccess
 - MQTT Integration
-- ColmiDecoder
-- DiagnosticsViewModel.kt
+- DebugScreen.kt
+- PulseEventBusTest.kt
 - Sync Services
 - Ring BLE Protocol
 - Local LLM Adapter
 - Room Entities
 - Health Connect
 - VitalCardState
-- Local LLM Adapter
+- .validate
 - iOS → Android Sync Ledger
 - Ring BLE Protocol
 - JringSyncEngine
@@ -144,20 +143,20 @@
 - HealthConnectPrefsStore
 - Dashboard
 - Dashboard
-- CoachViewModel
+- StravaAuthTest
 - Ring BLE Protocol
 - Health Connect
 - User Preferences
 - Coach / CoachSleepSyncGate + CoachSleepSyncGateTest
 - Coach Context
-- Local LLM Adapter
+- ActivityDailyDisplayTest
 - Coach Tools
 - Room DAOs & Queries
-- CoachSummaryKind
+- .generate
 - Nutrition Tracking
 - Ring BLE Protocol
 - FakeSharedPreferences
-- Ring BLE Protocol
+- YCBTDecoder
 - User Preferences
 - Workflows
 - Coach Providers & Config
@@ -177,22 +176,22 @@
 - Ring BLE Protocol
 - Sync Services
 - PulseLoopApp.kt
-- .fetch
+- 🟠 Medium severity
 - MqttDataSnapshot
-- CoachAttachmentStore.kt
-- ColmiDriver
+- RingSyncWorker
+- .ratchetAgainstRing
 - ActivityBucketEntity
 - Sync Services
 - MetricKind
-- .bigDataSleep
+- PR #21 fixes — iOS parity handoff
 - Ring BLE Protocol
 - CRP (Colmi R11) driver hardening — implementation plan
 - SleepSegmentationTest
 - .build
 - Ring BLE Protocol
-- UI Components
+- CrashLogger.kt
 - HealthConnectPhase5MappingTest
-- json
+- PhoneStepSourceTest.kt
 - Settings & UI Screens
 - Ring BLE Protocol
 - Ring BLE Protocol
@@ -207,24 +206,23 @@
 - Coach / Test
 - Coach / CoachModelPresetsTest + Test
 - WidgetSnapshotPublisher.kt
-- PR #28 review findings — resume notes
+- GpsRouteRecorder
 - MqttClient.kt
 - Ring BLE Protocol
 - Ring BLE Protocol
 - Sync Services
 - RingClockStallTest
 - Sync Services
-- CRPDriver
+- CoachNotificationOutcome
 - Notifications
-- .parse
+- 🟠 Medium severity
 - Notifications
-- Test
-- .handleBigDataComplete
+- Visual & UX Differences from iOS
+- currentDayValues
 - Ring BLE Protocol
 - UI Components
-- ActivityGpsPointEntity
+- JvmFallback
 - Ring BLE Protocol
-- Notifications
 - MqttProtocol
 - HeartRateZones
 - UI Components
@@ -232,26 +230,22 @@
 - Ring BLE Protocol
 - FramePending
 - Coach / CoachVarietyHints + CoachVarietyHintsTest
+- VitalCardState.kt
 - Ring BLE Protocol
-- Test
 - Coach / Test
 - Coach Providers & Config
 - EstimatedSpo2Test
 - Notifications
-- .latestAnchor
 - Ring BLE Protocol
-- ActivityEventEntity
 - Dashboard
 - MQTT Integration
 - OpenAI Responses Client
 - Coach Agent Loop
-- Test
 - Room DAOs & Queries
 - .enqueueWrite
 - Core / HealthConnectRationaleActivity + Bundle
 - JringClock
 - .calories
-- MetricColors
 - Test
 - Coach / CoachResolveStartTest + Test
 - MqttWebSocketTest
@@ -261,7 +255,6 @@
 - Data Layer
 - PulseLoop Android
 - .directive
-- CRPSleepDayIndexTest
 - Settings & UI Screens
 - CRPSpotControllerTest.kt
 - Token Usage & Pricing
@@ -269,35 +262,22 @@
 - Ring BLE Protocol
 - Sync Services
 - OpenCodeGoModel
-- SettingsRowItem
+- SettingsScreen
 - MiniMaxModel
 - MqttPrefsStore.kt
-- resolvedSleepDayMillis
-- SourceQuality
 - Charts.kt
 - Faceless (screenless) health-band ODM survey — white-label sourcing
-- .message
 - RWfit (#130) — rebuilt from the vendor app, 2026-08-09
 - AnalysisPhase
-- MeasurePhase
-- 5a. Self-discovery — why the toggles are probed, not looked up
-- CoachModelPicker
-- BarcodeScannerScreen
+- Local / self-hosted LLM support for the AI Coach
+- MetricPrefsStore
 - .validate
-- .decode
 - YCBTHealthRecords
 - Test
 - QRing BLE Stack vs PulseLoop — Comparative Analysis & Safe-Adoption Guide
-- MeasurementContext
 - RingRestartStep
-- RingConnectionState
-- MealAnalysisDialog
-- .color
+- r
 - RawPacket
-- WorkoutCommandBus.kt
-- SleepQualityLabel
-- Period
-- ResetAction
 
 ## God Nodes (most connected - your core abstractions)
 1. `PulseLoopDatabase` - 201 edges
@@ -312,12 +292,12 @@
 10. `ApiKeyStore` - 65 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `7. PulseLoop custom features — confirmed unaffected` --references--> `RingBLEClient`  [INFERRED]
-  docs/qring-ble-adoption.md → app/src/main/java/com/pulseloop/ring/RingBLEClient.kt
-- `Evidence from the diagnostics` --references--> `GattOp`  [INFERRED]
-  docs/colmi-sleep-sync-diagnosis.md → app/src/main/java/com/pulseloop/ring/RingBLEClient.kt
 - `Phase 5 — Beyond iOS` --references--> `MealEntryEntity`  [INFERRED]
   docs/health-connect-integration.md → app/src/main/java/com/pulseloop/data/entity/NutritionEntities.kt
+- `7. PulseLoop custom features — confirmed unaffected` --references--> `RingBLEClient`  [INFERRED]
+  docs/qring-ble-adoption.md → app/src/main/java/com/pulseloop/ring/RingBLEClient.kt
+- `4. Weather retry cooldown defeated in background/notification path` --references--> `WeatherContextStore`  [INFERRED]
+  docs/pr28-review-findings.md → app/src/main/java/com/pulseloop/coach/context/WeatherContextStore.kt
 - `Configuration (`Settings → Grafana Cloud`)` --references--> `GrafanaCloudExportWorker`  [INFERRED]
   docs/grafana-cloud.md → app/src/main/java/com/pulseloop/grafana/GrafanaCloudExportWorker.kt
 - `Sync state` --references--> `CoachNotificationDataTrigger`  [INFERRED]
@@ -326,27 +306,27 @@
 ## Import Cycles
 - None detected.
 
-## Communities (307 total, 117 thin omitted)
+## Communities (286 total, 107 thin omitted)
 
 ### Community 0 - "Room DAOs & Queries"
 Cohesion: 0.03
-Nodes (23): ActivityBucketDao, ActivityDailyDao, ActivityEventDao, ActivityGpsPointDao, Bucket, CoachConversationDao, CoachMessageDao, CoachToolCallDao (+15 more)
+Nodes (25): ActivityBucketDao, ActivityDailyDao, ActivityEventDao, ActivityGpsPointDao, ActivitySessionDao, Bucket, CoachMemoryDao, CoachMessageDao (+17 more)
 
 ### Community 2 - "QuietHoursPrefsTest"
 Cohesion: 0.07
 Nodes (5): QuietHoursPrefs, ZenModeTracker, ZenWindow, QuietHoursPrefsTest, ZenModeTrackerTest
 
-### Community 4 - "Second pass (2026-07-20, continuation)"
-Cohesion: 0.08
-Nodes (22): MeasurementRejected, HRSampleWindow, Sample, MeasurementModal(), 2026-07-20 PR #28 review + fix pass (branch `iOS_sync_2026-07-16`), 28. SpO2 spot-measure window is 40s; iOS raised it to 60s because 40s was a coin toss, 29. Measurement-refusal abort not ported; decoded event dropped; two comments claim it exists, 2. Workout HR stream self-kill fix (#57f) only half-applied (+14 more)
+### Community 3 - "MealAnalysisSheet.kt"
+Cohesion: 0.05
+Nodes (11): timeLabel(), ZoneLineChart(), awaitFuture(), BarcodeScannerDialog(), BarcodeScannerScreen(), object@L127, BarcodeSymbologies, PulseColors (+3 more)
 
-### Community 6 - "Ring BLE Protocol"
-Cohesion: 0.04
-Nodes (4): RingSyncEngine, YCBTSyncEngine, YCBTSyncEngineTest, FakeWriter
+### Community 4 - "Second pass (2026-07-20, continuation)"
+Cohesion: 0.12
+Nodes (13): DeviceIdentified, HRSampleWindow, Sample, 2026-07-16 triage (since `b3697c0` → `4dae095`, 48 commits / 9 first-parent), 2026-07-20 PR #28 review + fix pass (branch `iOS_sync_2026-07-16`), Android-originated fixes (2026-07-06 review pass) — upstream candidates for iOS, 2. Workout HR stream self-kill fix (#57f) only half-applied, ⚪ Informational (+5 more)
 
 ### Community 7 - "VitalDetailViewModel"
-Cohesion: 0.16
-Nodes (9): physiologyProfile(), VitalDetailViewModel, DetailState, Reading, Trend, DOWN, FLAT, UP (+1 more)
+Cohesion: 0.09
+Nodes (16): DemoDataPolicy, Period, DAY, MONTH, WEEK, physiologyProfile(), VitalDetailViewModel, DetailState (+8 more)
 
 ### Community 9 - "GrafanaCloudPrefsStore"
 Cohesion: 0.10
@@ -354,127 +334,123 @@ Nodes (4): GrafanaCloudPrefs, GrafanaCloudPrefsStore, FakeSharedPreferences, Gra
 
 ### Community 10 - "Ring BLE Protocol"
 Cohesion: 0.04
-Nodes (44): LuckRingCoordinator, Diagnostic, BLEState, DiscoveredRing, SupportFunctions, ringModelLabel(), ringNameWithoutSerial(), RingDeviceType (+36 more)
+Nodes (41): LuckRingCoordinator, Diagnostic, BLEState, DiscoveredRing, RingDeviceType, COLMI_R02, COLMI_SMART_HEALTH, CRP (+33 more)
+
+### Community 11 - ".profile"
+Cohesion: 0.21
+Nodes (8): ActivityGpsPointEntity, ActivityTrackingProfile, RouteDistanceEngine, Accumulator, Splits, RouteDistanceEngineTest, 2026-07-18 session (cont'd) — #57b RouteDistanceEngine (branch `iOS_sync_2026-07-16`), ✅ Verified clean (no action needed)
 
 ### Community 12 - "Ring BLE Protocol"
-Cohesion: 0.08
-Nodes (10): RingBLEClient, TeardownConnect, 23. `ensureFreshData` leaks its `RingBLEClient` — the watchdog re-attaches the ring after the worker exits, 24. `ensureFreshData` has no coordination with the foreground app's own client, 25. Stale `WorkoutCompleteDismissWorker` cancels the NEW workout's ongoing notification, 🔴 High severity, 5. Pairing — root causes and fixes, 5a. No OS bond (the main pairing defect) (+2 more)
+Cohesion: 0.07
+Nodes (9): Long-lived services belong to the process, not the composition (issue #113), RingBLEClient, TeardownConnect, The fix, 23. `ensureFreshData` leaks its `RingBLEClient` — the watchdog re-attaches the ring after the worker exits, 5. Pairing — root causes and fixes, 5a. No OS bond (the main pairing defect), 5b. Stuck on "Connecting…" forever (first pairing) (+1 more)
 
 ### Community 13 - "PulseLoopDatabase"
 Cohesion: 0.05
-Nodes (24): CoachContextBuilder, CoachSummaryContextBuilder, Built, ActivityBucketDeletion, UserGoalDao, DemoDataSeeder, SeedNap, MeasurementDeletion (+16 more)
+Nodes (20): Deleting an activity bucket needs the tombstone *and* the day's deficit (issue #70), CoachContextBuilder, DataQualityAnalyzer, Inputs, ActivityBucketDeletion, DataRepairs, DemoDataSeeder, SeedNap (+12 more)
 
-### Community 14 - "Test"
-Cohesion: 0.15
-Nodes (4): MealAnalysisLogic, Estimate, MealAnalysisLogicTest, 2026-08-23 session — #96 camera features, on a real device
+### Community 14 - "CoachAttachmentStore.kt"
+Cohesion: 0.07
+Nodes (11): CoachAttachmentRef, CoachAttachmentStore, CoachHeader(), CoachScreen(), Composer(), MessageBubble(), MealAnalysisLogic, Estimate (+3 more)
 
 ### Community 15 - "HealthConnectExportWorker.kt"
-Cohesion: 0.12
+Cohesion: 0.11
 Nodes (4): GrafanaCloudExportWorker, HealthConnectExportWorker, HealthConnectRemovalWorker, MqttExportWorker
 
-### Community 17 - "Ring BLE Protocol"
-Cohesion: 0.15
-Nodes (3): MeasurementSettings, ColmiMeasurementSettingsTest, RecordingWriter
-
-### Community 18 - "CoachNotificationSlotRunner.kt"
-Cohesion: 0.07
-Nodes (4): MqttLivePublisher, CoachCheckinSettings, PulseLoopApplication, PulseEventBus
+### Community 17 - "ApiKeyStore"
+Cohesion: 0.16
+Nodes (25): BatteryLevel, ApiKeyStore, PulseLoopApp(), GrafanaCloudSettingsScreen(), AboutSettingsScreen(), BatteryHistorySection(), BatteryRuntimeEstimate(), CalibrationSettingsScreen() (+17 more)
 
 ### Community 19 - "RingDecodedEvent"
 Cohesion: 0.06
-Nodes (33): Colmi R11 (CRP "Da Rings") — diagnose from the capture, and decode wear state before blaming code, DecodeConfidence, KNOWN, PARTIAL, UNKNOWN, RingDecodedEvent, ActivityBucket, ActivityUpdate (+25 more)
+Nodes (39): Colmi R11 (CRP "Da Rings") — diagnose from the capture, and decode wear state before blaming code, CRPDecoder, Transition, DecodeConfidence, KNOWN, PARTIAL, UNKNOWN, RingDecodedEvent (+31 more)
 
 ### Community 20 - "OnboardingScreen.kt"
-Cohesion: 0.07
-Nodes (25): CapabilityChips(), InlineEmptyState(), PrimaryButton(), SecondaryButton(), SignalStrengthDots(), BaselineMilestone, BaselineStep(), GoalsStep() (+17 more)
+Cohesion: 0.06
+Nodes (26): CapabilityChips(), InlineEmptyState(), PrimaryButton(), SecondaryButton(), SignalStrengthDots(), RingArtView(), BaselineMilestone, BaselineStep() (+18 more)
 
-### Community 21 - "Settings & UI Screens"
-Cohesion: 0.07
-Nodes (30): PulseLoopApp(), GrafanaCloudSettingsScreen(), MealLogDialog(), NutritionScreen(), AboutSettingsScreen(), BatteryHistoryRange, DAY, WEEK (+22 more)
+### Community 21 - "SettingsSubScreens.kt"
+Cohesion: 0.04
+Nodes (11): ZenModeListener, RingClockStallCard(), BatteryHistoryRange, DAY, WEEK, openHealthConnectApp(), openHealthConnectPlayStore(), ResetAction (+3 more)
 
 ### Community 22 - "Health Connect"
-Cohesion: 0.14
-Nodes (6): effectiveWatermark(), healthConnectInsertChunked(), insertChunkWithRouteShrink(), shrinkOversizedRoute(), HealthConnectExporterTest, FakeRecord
+Cohesion: 0.13
+Nodes (7): effectiveWatermark(), healthConnectInsertChunked(), insertChunkWithRouteShrink(), shrinkOversizedRoute(), watermarkAdvance(), HealthConnectExporterTest, FakeRecord
 
 ### Community 23 - "StravaTokenStore"
-Cohesion: 0.07
-Nodes (19): StravaAuth, Athlete, TokenResponse, StravaTokens, StravaSportMapping, StravaTokenStore, StravaUploader, ActivitySummary (+11 more)
+Cohesion: 0.11
+Nodes (11): StravaAuth, Athlete, TokenResponse, StravaTokens, StravaTokenStore, StravaUploader, ActivitySummary, Result (+3 more)
 
 ### Community 24 - "WorkoutSummaryScreen.kt"
-Cohesion: 0.05
-Nodes (28): ActivityMeta, ActivityMetricSet, ActivityTypeButton(), ActivityTypeGrid(), DurationStepButton(), durationText(), LogPastActivityScreen(), PastActivityDurationCard() (+20 more)
+Cohesion: 0.06
+Nodes (28): ActivityMeta, ActivityMetricSet, RecordTypePickerDialog(), ActivityTypeButton(), ActivityTypeGrid(), DurationStepButton(), durationText(), LogPastActivityScreen() (+20 more)
 
 ### Community 25 - "Core / Device + NutritionExporter"
-Cohesion: 0.05
-Nodes (6): activityDayEndMs(), activityLeftover(), activityRecordId(), isPlausibleHrvRmssd(), WorkoutNetting, HealthConnectWorkoutDeletion
+Cohesion: 0.03
+Nodes (28): ActivityExporter, PendingActivity, NutritionExporter, PendingNutrition, RestingHeartRateExporter, PendingRestingHr, SleepExporter, PendingSleep (+20 more)
 
 ### Community 26 - "PulseLoop Android"
-Cohesion: 0.10
-Nodes (21): Activity, BLE Protocol Implementation (56ff / Jring), Build, Connection Reliability, Data Architecture, Debug & Diagnostics, Exporting a diagnostics report, Extended Sensor Decoding (+13 more)
+Cohesion: 0.12
+Nodes (17): Added features, BLE Protocol Implementation (56ff / Jring), Build, Connection Reliability, Debug & Diagnostics, Exporting a diagnostics report, Extended Sensor Decoding, Fork infrastructure (+9 more)
 
 ### Community 29 - "Ring BLE Protocol"
-Cohesion: 0.10
-Nodes (4): YCBTEncoder, YCBTSettingKey, YCBTSettingsEncoder, YCBTEncoderTest
+Cohesion: 0.08
+Nodes (6): MeasurementSettings, YCBTEncoder, YCBTSettingKey, YCBTSettingsEncoder, YCBTEncoderTest, 2026-07-14 triage (since `e00c24b` → `b3697c0`, 29 commits / 9 first-parent)
 
 ### Community 30 - "Settings & UI Screens"
-Cohesion: 0.09
-Nodes (36): SleepRangeKey, DAY, MONTH, WEEK, YEAR, SleepBar, SleepFormat, aggregateItems() (+28 more)
+Cohesion: 0.07
+Nodes (34): SleepRangeKey, DAY, MONTH, WEEK, YEAR, aggregateItems(), clockTime(), dayItems() (+26 more)
 
 ### Community 31 - "OpenAI Responses Client"
-Cohesion: 0.08
-Nodes (29): FunctionCallOutput, FunctionToolSpec, MessageContent, MessageOutput, OpenAIResponse, OpenAIResponsesClient, ParsedToolSpecs, ResponseOutputItem (+21 more)
+Cohesion: 0.10
+Nodes (22): FunctionCallOutput, FunctionToolSpec, MessageContent, MessageOutput, OpenAIResponse, ParsedToolSpecs, ResponseOutputItem, ResponsesClient (+14 more)
 
-### Community 32 - "CoachContextPacket"
-Cohesion: 0.20
-Nodes (8): ToolCallExecutor, CoachFeatureFlags, CoachSettings, CoachToolDef, ToolExecutionContext, ToolRegistry, CoachOrchestratorReasoningTest, CapturingClient
+### Community 32 - "RWfitJLCodec"
+Cohesion: 0.15
+Nodes (10): RWfitJLCodec, Pending, RWfitJLInbound, ChecksumFailed, Frame, RWfitProtocol, JieLi, JLDataType (+2 more)
 
 ### Community 33 - "MQTT Integration"
-Cohesion: 0.18
+Cohesion: 0.16
 Nodes (3): MqttProtocolTest, BrokerMessage, MockBroker
 
 ### Community 35 - "Health Connect"
-Cohesion: 0.10
-Nodes (9): HealthConnectAvailability, AVAILABLE, PROVIDER_UPDATE_REQUIRED, UNAVAILABLE, HealthConnectSdk, HealthConnectPermissionReconcile, Outcome, SettingsScreen() (+1 more)
+Cohesion: 0.20
+Nodes (3): HealthConnectPermissionReconcile, Outcome, HealthConnectPermissionReconcileTest
 
 ### Community 36 - "ColmiSyncEngine"
-Cohesion: 0.11
-Nodes (3): ColmiSyncEngine, 2026-07-10 triage (since #44 / `80195a6` → `e00c24b`, 99 commits / 15 first-parent), 4a. Live workout HR — `0x1E` is not a QRing command, and the R09 refuses it
+Cohesion: 0.06
+Nodes (6): ColmiSyncEngine, ColmiMeasurementSettingsTest, RecordingWriter, ColmiSleepSyncTest, RecordingWriter, 4a. Live workout HR — `0x1E` is not a QRing command, and the R09 refuses it
 
 ### Community 37 - "DailyCalorieEstimator"
 Cohesion: 0.33
 Nodes (3): DailyCalorieEstimator, Profile, Window
 
 ### Community 38 - "SleepStage"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (11): A record boundary is stored, never inferred from a gap (issue #68), SleepTimeline, SleepStage, ADDED, AWAKE, DEEP, LIGHT, REM (+3 more)
 
 ### Community 40 - "UI Components"
-Cohesion: 0.07
-Nodes (36): ActivityTile(), ActivityTileValue, background(), border(), buildSleepStageSegments(), ChipTone, DOWN, NEUTRAL (+28 more)
-
-### Community 41 - "Sync Services"
 Cohesion: 0.09
-Nodes (6): RingSyncCoordinator, RestartResult, NOT_CONNECTED, SENT, UNSUPPORTED, SettledRun
+Nodes (32): StepSourcePrefs, ActivityTile(), ActivityTileValue, background(), border(), buildSleepStageSegments(), ChipTone, DOWN (+24 more)
 
 ### Community 42 - "Ring BLE Protocol"
-Cohesion: 0.08
-Nodes (6): ColmiAutoHRReadout, ColmiDeviceSupport, ColmiPacket, ColmiDecoderTest, NullWriter, The fix (implemented)
+Cohesion: 0.07
+Nodes (7): ColmiAutoHRReadout, ColmiDecoder, ColmiDeviceSupport, ColmiPacket, ColmiDecoderTest, NullWriter, The fix (implemented)
 
 ### Community 44 - "Coach Response Schema"
-Cohesion: 0.11
-Nodes (18): CoachCard, CoachChart, CoachChartPoint, CoachConfidence, HIGH, LOW, MEDIUM, CoachResponse (+10 more)
+Cohesion: 0.06
+Nodes (26): CoachResponseParser, BarChartPlot(), chartColor(), CoachChartView(), LineChartPlot(), ScatterPlot(), CoachCard, CoachChart (+18 more)
 
 ### Community 45 - "AppServices"
-Cohesion: 0.23
-Nodes (4): Long-lived services belong to the process, not the composition (issue #113), AppServices, StartupGate, StartupGateTest
+Cohesion: 0.27
+Nodes (3): AppServices, StartupGate, StartupGateTest
 
-### Community 47 - "L10n"
-Cohesion: 0.09
-Nodes (9): DebugCard(), DebugScreen(), EventRow(), PacketRow(), AnalysisRequest, MacroBar(), MealLogSave, PendingBarcodeProduct (+1 more)
+### Community 47 - "NutritionScreen.kt"
+Cohesion: 0.12
+Nodes (11): decodeSubsampled(), decodeSubsampledUri(), EditRow(), MealAnalysisDialog(), mealTypeLabel(), AnalysisRequest, MacroBar(), MealLogDialog() (+3 more)
 
 ### Community 48 - "ToolResult"
-Cohesion: 0.10
-Nodes (9): CoachDataAccess, Stats, roundTo(), ToolResult, ChartTools, MemoryTools, RetrievalTools, WebSearchTool (+1 more)
+Cohesion: 0.16
+Nodes (6): CoachToolDef, ToolResult, ChartTools, MemoryTools, RetrievalTools, WebSearchTool
 
 ### Community 49 - "Ring BLE Protocol"
 Cohesion: 0.14
@@ -482,15 +458,15 @@ Nodes (4): CRPTeardownGate, Ticket, CRPTeardownMonitor, CRPTeardownGateTest
 
 ### Community 50 - "SleepRecordExtensionTest"
 Cohesion: 0.14
-Nodes (20): An extended record's added minutes are asleep but unstaged (issue #106), addedMinutes(), measuredAsleepMinutes(), sleepStageScore(), ClampedEditPick, clampEndPick(), clampStartPick(), editedRecordBlocks() (+12 more)
+Nodes (21): An extended record's added minutes are asleep but unstaged (issue #106), addedMinutes(), measuredAsleepMinutes(), sleepStageScore(), ClampedEditPick, clampEditToNeighbours(), clampEndPick(), clampStartPick() (+13 more)
 
 ### Community 52 - "ApiKeyStore"
-Cohesion: 0.11
-Nodes (4): MainActivity, CoachNotifications, CoachNotificationWorker, ApiKeyStore
+Cohesion: 0.14
+Nodes (4): MainActivity, CoachNotifications, CoachCheckinSettings, CoachSlotProductionEngine
 
 ### Community 53 - "Editors.kt"
-Cohesion: 0.07
-Nodes (19): AppHeader(), CardEyebrow(), ConnectionStatusPill(), greetingForHour(), SectionHeaderCaps(), DecimalValueSheet(), FormCard(), GoalEditor() (+11 more)
+Cohesion: 0.11
+Nodes (13): DecimalValueSheet(), FormCard(), GoalEditor(), GoalSliderCard(), heightLabel(), NumberPickerSheet(), PickerRow(), ProfileEditor() (+5 more)
 
 ### Community 54 - "Ring BLE Protocol"
 Cohesion: 0.22
@@ -501,11 +477,11 @@ Cohesion: 0.09
 Nodes (6): RWfitEncoder, RWfitFraming, JIELI, LEGACY, Outbound, RWfitSyncEngine
 
 ### Community 56 - "Ring BLE Protocol"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (3): RWfitDecoder, SyncManifest, RWfitDecoderTest
 
 ### Community 57 - "Ring BLE Protocol"
-Cohesion: 0.15
+Cohesion: 0.17
 Nodes (5): PendingMeasurementReplies, Reply, YCBTDriver, YCBTDriverTest, FakeWriter
 
 ### Community 58 - "Sync Services"
@@ -514,11 +490,11 @@ Nodes (8): ZoneSeverity, CRITICAL, HIGH, NORMAL, OPTIMAL, UNKNOWN, WATCH, Vitals
 
 ### Community 59 - "Widgets"
 Cohesion: 0.10
-Nodes (16): colorFromHex(), colorToHex(), MetricDownsampler, metricKindFromWidgetKey(), vitalColorTokenFrom(), WidgetBandPayload, WidgetColorSteps, WidgetMetricPayload (+8 more)
+Nodes (16): colorToHex(), MetricDownsampler, metricKindFromWidgetKey(), vitalColorTokenFrom(), WidgetActivityPayload, WidgetBandPayload, WidgetColorSteps, WidgetMetricPayload (+8 more)
 
 ### Community 60 - "ActivitySessionEntity"
-Cohesion: 0.05
-Nodes (24): Deleting an activity bucket needs the tombstone *and* the day's deficit (issue #70), DataQualityAnalyzer, Inputs, PendingActionExecutor, ActionTools, ActivitySessionDao, ActivitySessionEntity, ActivityRollup (+16 more)
+Cohesion: 0.07
+Nodes (27): PendingActionExecutor, ActionTools, ActivitySessionEntity, CoachNotificationWorker, SupportFunctions, ActivityRollup, LiveWorkoutManager, WorkoutState (+19 more)
 
 ### Community 61 - "Sync Services"
 Cohesion: 0.05
@@ -529,7 +505,7 @@ Cohesion: 0.16
 Nodes (29): ActivityBucketDTO, ActivityDailyDTO, ActivityEventDTO, ActivityGpsPointDTO, ActivitySampleDTO, ActivitySensorPollDTO, ActivitySessionDTO, BatterySampleDTO (+21 more)
 
 ### Community 64 - "MQTT Integration"
-Cohesion: 0.19
+Cohesion: 0.21
 Nodes (5): MqttClient, MqttEndpointConfig, MqttMessage, MqttSessionPool, LiveMosquittoBrokerTest
 
 ### Community 65 - "Ring BLE Protocol"
@@ -537,8 +513,8 @@ Cohesion: 0.05
 Nodes (39): RingCommandID, ACTIVITY_SUMMARY, ALARM, ALERT_NOTIFICATION, ANTI_LOST, APP_IDENTIFIER, AUTO_HR_MODE, BLOOD_DATA_NOTIFY (+31 more)
 
 ### Community 66 - "Settings & UI Screens"
-Cohesion: 0.07
-Nodes (34): DeviceIdentified, timeAxisTicks(), CardHeader(), EstimatedChip(), ValueRow(), VitalCard(), timeLabel(), ZoneLineChart() (+26 more)
+Cohesion: 0.06
+Nodes (37): timeAxisTicks(), CardHeader(), EstimatedChip(), ValueRow(), VitalCard(), drawRoundTip(), GaugeGeometry, VitalRingGauge() (+29 more)
 
 ### Community 67 - "Coach / Test + CoachTurnError"
 Cohesion: 0.11
@@ -549,12 +525,12 @@ Cohesion: 0.17
 Nodes (3): MiniMaxClient, MiniMaxClientTest, 2. The `role: developer` trap
 
 ### Community 70 - "SleepStageBlockEntity"
-Cohesion: 0.11
-Nodes (9): SleepStageBlockEntity, roundToInt(), SleepCoach, SleepInsights, DaySleep, SleepScore, SleepScoreResult, SleepState (+1 more)
+Cohesion: 0.08
+Nodes (18): SleepStageBlockEntity, roundToInt(), SleepBar, SleepCoach, SleepFormat, SleepInsights, DaySleep, SleepNoDataState (+10 more)
 
 ### Community 71 - "Widgets"
-Cohesion: 0.18
-Nodes (6): WidgetActivityPayload, WidgetTileRenderer, Weight, BOLD, MEDIUM, SEMIBOLD
+Cohesion: 0.21
+Nodes (6): colorFromHex(), WidgetTileRenderer, Weight, BOLD, MEDIUM, SEMIBOLD
 
 ### Community 74 - "Coach / JsonObject + Test"
 Cohesion: 0.16
@@ -568,53 +544,53 @@ Nodes (9): ActivityUpdates, PendingAction, PendingActionKind, DELETE_ACTIVITY_SE
 Cohesion: 0.17
 Nodes (3): LuckRingEncoder, LuckRingFrame, LuckRingEncoderTest
 
-### Community 77 - "PulseWidgets.kt"
-Cohesion: 0.06
-Nodes (14): DeviceHeroCard(), fallbackRingImage(), RingArtView(), PulseLoopTheme(), PulseActivityWidget, PulseActivityWidgetReceiver, PulseDualMetricWidget, PulseDualMetricWidgetReceiver (+6 more)
-
-### Community 78 - "CRPDecoder"
-Cohesion: 0.15
-Nodes (7): A CRP sleep day turns over at 20:00, not midnight, CRPDecoder, Transition, CRPSleepRolloverGuardTest, 0. Read this first — what this task is and isn't, Files you will touch, Ground rules
+### Community 78 - "WidgetMetric"
+Cohesion: 0.11
+Nodes (17): WidgetMetric, ACTIVITY, BLOOD_PRESSURE, FATIGUE, GLUCOSE, HEART_RATE, HRV, SLEEP (+9 more)
 
 ### Community 79 - "MQTT Integration"
-Cohesion: 0.21
-Nodes (4): DeviceIdentity, MqttDiscovery, MqttPrefs, MqttDiscoveryTest
+Cohesion: 0.19
+Nodes (5): DeviceIdentity, MqttDiscovery, MqttPrefs, MqttSettingsScreen(), MqttDiscoveryTest
 
 ### Community 80 - "Ring BLE Protocol"
-Cohesion: 0.14
-Nodes (5): CRPSyncEngine, TimingFrameRequest, UserProfileValues, CRPSyncEngineTest, FakeWriter
+Cohesion: 0.18
+Nodes (4): CRPSyncEngine, TimingFrameRequest, CRPSyncEngineTest, FakeWriter
 
 ### Community 81 - "Ring BLE Protocol"
-Cohesion: 0.11
-Nodes (28): PulseEvent, ActivityBucket, ActivitySyncReset, ActivityUpdate, BatteryLevel, BloodPressureSample, BloodSugarSample, DeviceForgotten (+20 more)
+Cohesion: 0.08
+Nodes (30): CoachSummaryCoordinator, PulseEvent, ActivityBucket, ActivitySyncReset, ActivityUpdate, BloodPressureSample, BloodSugarSample, DeviceForgotten (+22 more)
 
 ### Community 82 - "MetricThresholds"
-Cohesion: 0.21
-Nodes (10): drawTrendSeries(), LegendDot(), MetricWithSparkline(), SimpleLineChart(), TrendChart(), zoneGradientStops(), bpZone(), MetricThresholds (+2 more)
+Cohesion: 0.10
+Nodes (14): drawTrendSeries(), LegendDot(), MetricWithSparkline(), SimpleLineChart(), TrendChart(), zoneGradientStops(), bpZone(), MetricThresholds (+6 more)
 
 ### Community 83 - "Sync Services"
-Cohesion: 0.16
-Nodes (8): A gap is a waking only if it is real time, and the Bedtime window outranks the hour rule (issues #111, #105), awakeMinutes(), betweenRecordAwakeMinutes(), hypnogramBlocks(), SleepNoDataState, SleepRecordRun, AwakeMinutesTest, SleepGapsTest
+Cohesion: 0.17
+Nodes (6): A gap is a waking only if it is real time, and the Bedtime window outranks the hour rule (issues #111, #105), awakeMinutes(), betweenRecordAwakeMinutes(), hypnogramBlocks(), AwakeMinutesTest, SleepGapsTest
 
 ### Community 84 - ".get"
 Cohesion: 0.24
 Nodes (5): VitalsThresholdEngine, BaselineStats, MetricContext, MetricInterpretation, MetricZone
 
 ### Community 85 - "ActivityScreen.kt"
-Cohesion: 0.08
-Nodes (23): StepSourcePrefs, ActivityDayNavHeader(), ActivityNavChevron(), ActivityRecordsCard(), ActivityScreen(), ActivityWorkoutRow(), DailyActivitySummaryCard(), dayHeaderLabel() (+15 more)
+Cohesion: 0.07
+Nodes (28): UnitConverter, UnitSystem, IMPERIAL, METRIC, ActivityRing, ActivityRings(), ActivityDayNavHeader(), ActivityNavChevron() (+20 more)
 
 ### Community 86 - "MQTT Integration"
 Cohesion: 0.14
 Nodes (3): MqttPrefsStore, MqttPrefsStoreTest, FakeSharedPreferences
 
 ### Community 87 - "Ring BLE Protocol"
-Cohesion: 0.10
-Nodes (14): ColmiCoordinator, CRPCoordinator, JringCoordinator, RWfitCoordinator, RequiredSubscription, RingCommandWriter, SubscriptionMode, INDICATION (+6 more)
+Cohesion: 0.11
+Nodes (15): ColmiCoordinator, CRPCoordinator, JringCoordinator, RWfitCoordinator, RequiredSubscription, RingCommandWriter, SubscriptionMode, INDICATION (+7 more)
 
 ### Community 88 - "Ring BLE Protocol"
-Cohesion: 0.09
-Nodes (17): RWfitJLCodec, Pending, RWfitJLInbound, ChecksumFailed, Frame, RWfitLegacyCodec, RWfitLegacyInbound, AckNeeded (+9 more)
+Cohesion: 0.14
+Nodes (7): RWfitLegacyCodec, RWfitLegacyInbound, AckNeeded, ChecksumFailed, DeviceAck, Frame, RWfitCodecTest
+
+### Community 89 - "Ring BLE Protocol"
+Cohesion: 0.13
+Nodes (8): YCBTHistoryTransfer, State, IDLE, RECEIVING, REQUEST_SENT, YCBTHistoryType, YCBTHistoryTransferTest, FakeWriter
 
 ### Community 90 - "Workflows"
 Cohesion: 0.06
@@ -622,75 +598,75 @@ Nodes (33): KEY_ALIAS, KEY_PASSWORD, KEYSTORE_BASE64, RELEASE_KEY_ALIAS, RELEASE
 
 ### Community 91 - "Coach / CoachClientResolver + Resolution"
 Cohesion: 0.10
-Nodes (15): CoachClientResolver, Resolution, CoachProviderSettings, LocalStructuredOutput, JSON_OBJECT, JSON_SCHEMA, OFF, CoachProviderSettingsStore (+7 more)
+Nodes (14): CoachClientResolver, Resolution, CoachProviderSettings, LocalStructuredOutput, JSON_OBJECT, JSON_SCHEMA, OFF, CoachProviderSettingsStore (+6 more)
 
 ### Community 93 - "Coach / AnalysisEngine + ComparisonResult"
 Cohesion: 0.13
 Nodes (8): AnalysisEngine, ComparisonResult, CorrelationResult, DistributionResult, Outlier, TrendResult, AnalysisTools, AnalysisEngineTest
 
 ### Community 94 - "CoachViewModel"
-Cohesion: 0.15
-Nodes (10): CoachToolTraceDisclosure(), collapsedLabel(), displayLabel(), ToolTraceRow(), CoachHeader(), CoachScreen(), MessageBubble(), CoachViewModel (+2 more)
+Cohesion: 0.08
+Nodes (22): CoachToolTraceDisclosure(), collapsedLabel(), displayLabel(), ToolTraceRow(), CoachConversationDao, ActivitySampleEntity, ActivitySensorPollEntity, CoachConversationEntity (+14 more)
 
 ### Community 95 - "Sync Services"
 Cohesion: 0.11
 Nodes (10): BatteryNotifications, BatteryAlertEngine, Result, BatteryAlertKind, Critical, Low, BatteryAlertState, BatteryAlertMonitor (+2 more)
 
+### Community 96 - "Ring BLE Protocol"
+Cohesion: 0.09
+Nodes (11): ColmiEncoder, Are all Colmi rings handled the same on Android? — Yes, fully uniform, Colmi sleep sync — why sleep goes missing, and how QRing/iOS differ, Evidence from the diagnostics, How iOS (root repo) does it — same design as Android, same weaknesses, How the official JRing app does it — different ring, but a transferable lesson, How the official QRing app does it — per-ring, decoupled, two channels, How the sleep request is built (all three are byte-identical) (+3 more)
+
 ### Community 98 - "Sync Services"
 Cohesion: 0.10
 Nodes (8): BiologicalSex, FEMALE, MALE, UNSPECIFIED, GlucoseUnit, MGDL, MMOL, VitalsZoneModelTest
 
-### Community 100 - "Sync Services"
-Cohesion: 0.12
-Nodes (3): WorkoutForegroundService, WorkoutServiceTypesTest, ✅ Second-pass verified CLEAN
-
 ### Community 101 - "Dashboard"
-Cohesion: 0.14
-Nodes (5): MetricScope, TODAY, VITALS, MetricPrefs, MetricPrefsStore
+Cohesion: 0.21
+Nodes (4): MetricScope, TODAY, VITALS, MetricPrefs
 
 ### Community 102 - "ScanAvailability"
 Cohesion: 0.50
 Nodes (4): ScanAvailability, Checking, Granted, Unavailable
 
 ### Community 103 - "MeasurementKind"
-Cohesion: 0.13
-Nodes (17): Spot measurements: the ring's own verdict beats our window (issue #59), LiveSampleGate, MeasurementKind, BLOOD_PRESSURE_DIASTOLIC, BLOOD_PRESSURE_SYSTOLIC, BLOOD_SUGAR, FATIGUE, HEART_RATE (+9 more)
+Cohesion: 0.11
+Nodes (18): Spot measurements: the ring's own verdict beats our window (issue #59), LiveSampleGate, MeasurementKind, BLOOD_PRESSURE_DIASTOLIC, BLOOD_PRESSURE_SYSTOLIC, BLOOD_SUGAR, FATIGUE, HEART_RATE (+10 more)
 
 ### Community 104 - "Ring BLE Protocol"
-Cohesion: 0.10
-Nodes (13): YCBTChipScheme, YCBTCommand, YCBTDevControl, YCBTFrameError, CRC, DATA, LENGTH, UNSUPPORTED_COMMAND (+5 more)
+Cohesion: 0.09
+Nodes (16): YCBTChipScheme, YCBTCommand, YCBTDevControl, YCBTFrame, YCBTFrameError, CRC, DATA, LENGTH (+8 more)
 
-### Community 105 - "HealthConnectExporter.kt"
-Cohesion: 0.12
-Nodes (10): NutritionExporter, PendingNutrition, RestingHeartRateExporter, PendingRestingHr, WorkoutExporter, PendingWorkouts, ChunkProgress, HealthConnectExporter (+2 more)
+### Community 105 - "CoachDataAccess"
+Cohesion: 0.25
+Nodes (3): CoachDataAccess, Stats, roundTo()
 
 ### Community 106 - "MQTT Integration"
 Cohesion: 0.25
-Nodes (3): MqttWebSocket, WebSocketInputStream, WebSocketOutputStream
+Nodes (4): MqttException, MqttWebSocket, WebSocketInputStream, WebSocketOutputStream
 
-### Community 108 - "DiagnosticsViewModel.kt"
-Cohesion: 0.12
-Nodes (3): Diagnostics masking keeps the routing header (issue #58), DiagnosticsViewModel, Factory
+### Community 107 - "DebugScreen.kt"
+Cohesion: 0.20
+Nodes (4): DebugCard(), DebugScreen(), EventRow(), PacketRow()
 
 ### Community 109 - "Sync Services"
-Cohesion: 0.26
+Cohesion: 0.29
 Nodes (3): SpotMeasurementGate, Token, SpotMeasurementGateTest
 
 ### Community 112 - "Room Entities"
-Cohesion: 0.07
-Nodes (15): WearableLogCategory, BATTERY, CONNECTION, ERROR, SYNC, WearableLogEntity, WearableLogLevel, ERROR (+7 more)
+Cohesion: 0.05
+Nodes (19): Diagnostics masking keeps the routing header (issue #58), WearableLogCategory, BATTERY, CONNECTION, ERROR, SYNC, WearableLogEntity, WearableLogLevel (+11 more)
 
 ### Community 114 - "VitalCardState"
-Cohesion: 0.18
-Nodes (13): UserPhysiologyProfile, VitalSample, VitalsState, ReferenceBand, TrendDirection, FALLING, INSUFFICIENT_DATA, RISING (+5 more)
+Cohesion: 0.26
+Nodes (7): UserPhysiologyProfile, VitalSample, VitalsState, ReferenceBand, VitalCardState, VitalsCardFactory, Inputs
 
-### Community 115 - "Local LLM Adapter"
-Cohesion: 0.16
-Nodes (16): Engine, LLAMA_CPP, LM_STUDIO, OLLAMA, SGLANG, UNKNOWN, VLLM, identify() (+8 more)
+### Community 115 - ".validate"
+Cohesion: 0.08
+Nodes (24): Engine, LLAMA_CPP, LM_STUDIO, OLLAMA, SGLANG, UNKNOWN, VLLM, identify() (+16 more)
 
 ### Community 116 - "iOS → Android Sync Ledger"
 Cohesion: 0.06
-Nodes (31): RingSyncWorker, 1. What iOS writes to HealthKit (the baseline to match), 2. Does not shipping on Google Play matter?, 3. Target design, 4. Phases, 5. Verification, 6. Reference files, 7. Open items (+23 more)
+Nodes (27): 1. What iOS writes to HealthKit (the baseline to match), 2. Does not shipping on Google Play matter?, 4. Phases, 5. Verification, 6. Reference files, 7. Open items, Context, Health Connect integration — design and implementation plan (+19 more)
 
 ### Community 118 - "JringSyncEngine"
 Cohesion: 0.05
@@ -698,51 +674,51 @@ Nodes (13): This ring answers one history request at a time (issue #73, second h
 
 ### Community 119 - "EventPersistenceSubscriber"
 Cohesion: 0.06
-Nodes (26): `0x10`'s byte 1 is a day offset, not a day count (issue #73), A complete sleep record retires only its own run (issue #63), Agent instructions — PulseLoop Android, Colmi/Yawell OS-bonding is a hand-curated allowlist — not "match QRing exactly", Commits carry no agent attribution, Connecting must never delete stored history, Deleting a reading needs a tombstone, not just a DELETE (issue #60), Live workout HR on Colmi is a sport session, not an HR stream (issue #64) (+18 more)
+Nodes (28): `0x10`'s byte 1 is a day offset, not a day count (issue #73), A complete sleep record retires only its own run (issue #63), Agent instructions — PulseLoop Android, Colmi/Yawell OS-bonding is a hand-curated allowlist — not "match QRing exactly", Commits carry no agent attribution, Connecting must never delete stored history, Deleting a reading needs a tombstone, not just a DELETE (issue #60), Live workout HR on Colmi is a sport session, not an HR stream (issue #64) (+20 more)
 
 ### Community 120 - "CoachSummaryEntity"
-Cohesion: 0.13
-Nodes (5): CoachSummaryCoordinator, CoachSummaryService, CoachSummaryDao, CoachSummaryEntity, TodayState
+Cohesion: 0.10
+Nodes (13): CoachSummaryKind, SLEEP_DAY, SLEEP_RANGE_DAY, SLEEP_RANGE_MONTH, SLEEP_RANGE_WEEK, SLEEP_RANGE_YEAR, TODAY, CoachSummaryContextBuilder (+5 more)
+
+### Community 121 - "TimeUtil"
+Cohesion: 0.11
+Nodes (7): A CRP sleep day turns over at 20:00, not midnight, resolvedSleepDayMillis(), TimeUtil, CRPSleepDayIndexTest, CRPSleepRolloverGuardTest, SleepDayDateTest, TimeUtilTest
 
 ### Community 122 - "Health Connect"
 Cohesion: 0.12
 Nodes (15): HealthConnectPermissions, DataTypeRow, BLOOD_GLUCOSE, BLOOD_PRESSURE, BODY_TEMPERATURE, HEART_RATE, HEART_RATE_VARIABILITY, NUTRITION (+7 more)
 
 ### Community 123 - "OpenFoodFactsTypes.kt"
-Cohesion: 0.17
-Nodes (8): OFFBrands, OFFBrandsSerializer, OFFNumber, OFFNumberSerializer, OFFNutriments, OFFProductDTO, OFFProductResponse, OFFSearchResponse
+Cohesion: 0.08
+Nodes (11): NutritionMath, OFFBrands, OFFBrandsSerializer, OFFNumber, OFFNumberSerializer, OFFNutriments, OFFProductDTO, OFFProductResponse (+3 more)
 
 ### Community 126 - "HealthConnectPrefsStore"
-Cohesion: 0.07
-Nodes (17): HealthConnectPrefs, BackfillChoice, EXPORT_ALL, EXPORT_NEW_ONLY, NOT_ASKED, HealthConnectPrefsStore, HealthConnectWatermarks, Key (+9 more)
+Cohesion: 0.10
+Nodes (14): HealthConnectPrefs, BackfillChoice, EXPORT_ALL, EXPORT_NEW_ONLY, NOT_ASKED, HealthConnectPrefsStore, HealthConnectWatermarks, Key (+6 more)
 
 ### Community 128 - "Dashboard"
 Cohesion: 0.14
 Nodes (13): DashboardCard, ACTIVITY, BLOOD_PRESSURE, FATIGUE, GLUCOSE, HEART_RATE, HRV, SLEEP (+5 more)
 
-### Community 129 - "CoachViewModel"
-Cohesion: 0.09
-Nodes (20): CoachMemoryDao, CoachNotificationRecordDao, ActivitySampleEntity, ActivitySensorPollEntity, CoachConversationEntity, CoachMemoryEntity, CoachMessageEntity, CoachNotificationRecordEntity (+12 more)
+### Community 129 - "StravaAuthTest"
+Cohesion: 0.19
+Nodes (3): StravaSportMapping, StravaAuthTest, Test coverage
 
 ### Community 134 - "Coach Context"
 Cohesion: 0.13
 Nodes (5): EnvironmentContext, WeatherContextService, WeatherContextStore, Cached, Place
 
 ### Community 137 - "Room DAOs & Queries"
-Cohesion: 0.15
-Nodes (9): FoodProductDao, CachedFoodProductEntity, FoodProductCache, Correctness bugs, Session notes — 2026-08-09 cross-platform review, Still open, Strava — validated against developers.strava.com/docs/authentication, Test coverage (+1 more)
+Cohesion: 0.13
+Nodes (10): FoodProductDao, CachedFoodProductEntity, MealEntryEntity, FoodProductCache, asCachedProduct(), Correctness bugs, Session notes — 2026-08-09 cross-platform review, Still open (+2 more)
 
-### Community 138 - "CoachSummaryKind"
+### Community 138 - ".generate"
 Cohesion: 0.10
-Nodes (11): CoachSummaryContent, CoachSummaryKind, SLEEP_DAY, SLEEP_RANGE_DAY, SLEEP_RANGE_MONTH, SLEEP_RANGE_WEEK, SLEEP_RANGE_YEAR, TODAY (+3 more)
+Nodes (6): OpenAIRequestBuilder, OpenAIResponsesClient, CoachSummaryContent, CoachSummaryGenerator, CoachSummaryPromptBuilder, OpenAIRequestBuilderTest
 
 ### Community 140 - "Nutrition Tracking"
 Cohesion: 0.10
-Nodes (12): asCachedProduct(), asFoodProduct(), FoodDatabaseClient, OpenFoodFactsClient, OpenFoodFactsError, Decoding, HttpStatus, InvalidUrl (+4 more)
-
-### Community 143 - "Ring BLE Protocol"
-Cohesion: 0.17
-Nodes (7): YCBTHistoryTransfer, State, IDLE, RECEIVING, REQUEST_SENT, YCBTHealthCommand, YCBTHistoryType
+Nodes (11): asFoodProduct(), FoodDatabaseClient, OpenFoodFactsClient, OpenFoodFactsError, Decoding, HttpStatus, InvalidUrl, Network (+3 more)
 
 ### Community 144 - "User Preferences"
 Cohesion: 0.28
@@ -761,80 +737,72 @@ Cohesion: 0.08
 Nodes (26): GeminiModel, FLASH_LATEST, FLASH_LITE_LATEST, PRO_LATEST, OpenAIModel, ASTRA, LUNA, SOL (+18 more)
 
 ### Community 148 - "Notifications"
-Cohesion: 0.13
-Nodes (12): CoachNotificationOutcome, Sent, SkippedDisabled, SkippedDuplicate, SkippedNoData, SkippedNoSleepData, SkippedNoSlot, SkippedStaleData (+4 more)
+Cohesion: 0.16
+Nodes (6): CoachNotificationRecordDao, CoachNotificationSlotRunner, CoachStaleDataPolicy, SEND_WITH_LAST_KNOWN, SKIP, InMemoryRecordDao
 
 ### Community 149 - "Ring BLE Protocol"
-Cohesion: 0.14
-Nodes (5): Manufacturer data: Android splits the field, iOS doesn't — put the company ID back, AdvertisementMatcher, ColmiSmartHealthCoordinator, TK5Coordinator, AdvertisementMatcherTest
-
-### Community 150 - "Ring BLE Protocol"
-Cohesion: 0.16
-Nodes (5): YCBTFrame, YCBTFrameAssembler, YCBTSupportFunction, Bit, YCBTProtocolTest
+Cohesion: 0.22
+Nodes (3): Manufacturer data: Android splits the field, iOS doesn't — put the company ID back, AdvertisementMatcher, AdvertisementMatcherTest
 
 ### Community 151 - "Update"
-Cohesion: 0.09
-Nodes (13): CrashLogger, ApkInstaller, GithubAsset, GithubRelease, UpdateChecker, UpdateCheckResult, Failed, Skipped (+5 more)
+Cohesion: 0.13
+Nodes (12): ApkInstaller, GithubAsset, GithubRelease, UpdateChecker, UpdateCheckResult, Failed, Skipped, UpdateAvailable (+4 more)
 
 ### Community 154 - "MQTT Integration"
-Cohesion: 0.25
-Nodes (6): Failure, MqttExporter, Result, Skipped, Success, MqttSettingsScreen()
+Cohesion: 0.16
+Nodes (6): Failure, MqttExporter, Result, Skipped, Success, MqttLivePublisher
 
 ### Community 155 - "Ring BLE Protocol"
 Cohesion: 0.23
 Nodes (3): LuckRingFrameAssembler, LuckRingPacketizer, LuckRingProtocolTest
 
 ### Community 156 - ".runOpenAI"
-Cohesion: 0.09
-Nodes (19): CoachImagePayload, CoachContextPacket, DeviceContext, GoalContext, ProfileContext, TrendsContext, CoachPromptBuilder, OpenAIRequestBuilder (+11 more)
+Cohesion: 0.08
+Nodes (24): CoachImagePayload, CoachContextPacket, DeviceContext, GoalContext, ProfileContext, TrendsContext, CoachPromptBuilder, CoachFallbacks (+16 more)
 
 ### Community 158 - "Ring BLE Protocol"
 Cohesion: 0.13
 Nodes (13): SpotVitalNoReading, SpotVitalSample, SpotVital, HRV, STRESS, TEMPERATURE, MeasureState, DONE (+5 more)
 
-### Community 163 - ".fetch"
-Cohesion: 0.42
-Nodes (5): LocalModelCatalog, ModelInfo, Result, Failure, Success
+### Community 163 - "🟠 Medium severity"
+Cohesion: 0.17
+Nodes (12): MeasurementRejected, 28. SpO2 spot-measure window is 40s; iOS raised it to 60s because 40s was a coin toss, 29. Measurement-refusal abort not ported; decoded event dropped; two comments claim it exists, 30. `measureSpot()` discards leg outcomes — measurement failure is silent, 31. The #66 countdown-redesign shipped as a wall-clock progress bar that promises an SpO2 finish time, 32. `ensureFreshData` missing iOS's `hasRecentData` fallback, 33. Workout notification elapsed includes paused time, 35. No content intent on workout notifications — tap does nothing (+4 more)
 
 ### Community 164 - "MqttDataSnapshot"
-Cohesion: 0.19
+Cohesion: 0.29
 Nodes (4): GrafanaLineProtocol, MqttDataSnapshot, SensorDescriptor, GrafanaLineProtocolTest
 
-### Community 165 - "CoachAttachmentStore.kt"
-Cohesion: 0.24
-Nodes (3): CoachAttachmentRef, CoachAttachmentStore, Composer()
+### Community 165 - "RingSyncWorker"
+Cohesion: 0.21
+Nodes (3): RingSyncWorker, Architectural decisions, Phase 1 — Vitals + the export engine
 
 ### Community 167 - "ActivityBucketEntity"
-Cohesion: 0.09
-Nodes (12): BatterySampleDao, DeviceMeasurementConfigDao, DataRepairs, ActivityBucketEntity, BatterySampleEntity, DeviceMeasurementConfigEntity, MeasurementDeletionEntity, UserProfileEntity (+4 more)
+Cohesion: 0.08
+Nodes (17): BatterySampleDao, DeviceMeasurementConfigDao, UserProfileDao, ActivityBucketEntity, BatterySampleEntity, DeviceMeasurementConfigEntity, UserProfileEntity, LuckRingActivityRepair (+9 more)
 
 ### Community 169 - "MetricKind"
-Cohesion: 0.05
-Nodes (37): MetricKind, BLOOD_PRESSURE, FATIGUE, GLUCOSE, HEART_RATE, HRV, SPO2, STRESS (+29 more)
+Cohesion: 0.11
+Nodes (20): MetricKind, BLOOD_PRESSURE, FATIGUE, GLUCOSE, HEART_RATE, HRV, SPO2, STRESS (+12 more)
 
-### Community 170 - ".bigDataSleep"
-Cohesion: 0.12
-Nodes (17): Are all Colmi rings handled the same on Android? — Yes, fully uniform, Colmi sleep sync — why sleep goes missing, and how QRing/iOS differ, Evidence from the diagnostics, How iOS (root repo) does it — same design as Android, same weaknesses, How the official JRing app does it — different ring, but a transferable lesson, How the official QRing app does it — per-ring, decoupled, two channels, How the sleep request is built (all three are byte-identical), Open questions (+9 more)
+### Community 170 - "PR #21 fixes — iOS parity handoff"
+Cohesion: 0.25
+Nodes (7): B1. Guard the sleep→HRV pipeline advance by stage — 🔸 iOS recommended, B2. Decouple sleep into on-demand `syncSleepNow()` — ⚪ Android-only, optional to port, B3. GATT write-queue hardening — ⚪ N/A to iOS, Part B — Colmi sleep, PR #21 fixes — iOS parity handoff, Questions, TL;DR — iOS action list
 
 ### Community 172 - "CRP (Colmi R11) driver hardening — implementation plan"
-Cohesion: 0.14
-Nodes (14): 1. Gate `CONNECTED` on the `fdd3` reply channel, 2. Stop re-querying firmware on every poll pass, 3. Key the timing follow-up guard on `day` as well as `cmd`, 5. (Same edit as item 4), 6. Verification, 8. When you're done, CRP (Colmi R11) driver hardening — implementation plan, The bug (+6 more)
+Cohesion: 0.09
+Nodes (20): CRPDriver, 1. Gate `CONNECTED` on the `fdd3` reply channel, 2. Stop re-querying firmware on every poll pass, 3. Key the timing follow-up guard on `day` as well as `cmd`, 5. (Same edit as item 4), 6. Verification, 7. Do NOT port these three, 7a. Frame-assembler reset across reconnects (+12 more)
+
+### Community 174 - ".build"
+Cohesion: 0.20
+Nodes (4): ActivityEventEntity, StravaTCXBuilder, PauseInterval, StravaTCXBuilderTest
 
 ### Community 175 - "Ring BLE Protocol"
-Cohesion: 0.19
+Cohesion: 0.23
 Nodes (6): LuckRingDriver, LuckRingDriverTest, FakeWriter, Branch note, Not on this list, and why, Outstanding — the single list
 
-### Community 176 - "UI Components"
-Cohesion: 0.22
-Nodes (3): ValuePoint, ZoneLineSplitter, ZoneLineSplitterTest
-
-### Community 178 - "HealthConnectPhase5MappingTest"
-Cohesion: 0.09
-Nodes (3): ActivityBucketDeletionTest, ActivityDailyDisplayTest, HealthConnectPhase5MappingTest
-
 ### Community 180 - "Settings & UI Screens"
-Cohesion: 0.17
-Nodes (6): CoachConversationSummary, CoachHistorySheet(), CoachHistoryText, HistoryRow(), JvmFallback, CoachHistoryTextTest
+Cohesion: 0.25
+Nodes (5): CoachConversationSummary, CoachHistorySheet(), CoachHistoryText, HistoryRow(), CoachHistoryTextTest
 
 ### Community 182 - "Ring BLE Protocol"
 Cohesion: 0.13
@@ -854,19 +822,19 @@ Nodes (11): LuckRingBytes, LuckRingCmdType, ACK, REQUEST, SEND, SEND_NO_ACK, Luc
 
 ### Community 189 - "MeasurementDeletionDao"
 Cohesion: 0.07
-Nodes (9): MeasurementDeletionDao, SleepRecordEditBounds, RestatedRow, historyMeasurementId(), resolveAdjustedTime(), MeasurementDeletionTest, FakeDeletionDao, SleepRecordDeletionTest (+1 more)
+Nodes (10): MeasurementDeletionDao, SleepRecordEditBounds, MeasurementDeletionEntity, RestatedRow, historyMeasurementId(), resolveAdjustedTime(), MeasurementDeletionTest, FakeDeletionDao (+2 more)
 
 ### Community 190 - ".publishNow"
-Cohesion: 0.17
+Cohesion: 0.11
 Nodes (6): Failure, GrafanaCloudExporter, Result, Skipped, Success, GrafanaCloudExporterTest
 
 ### Community 193 - "WidgetSnapshotPublisher.kt"
-Cohesion: 0.13
-Nodes (3): toCardInputs(), WidgetRefreshWorker, WidgetSnapshotPublisher
+Cohesion: 0.11
+Nodes (10): PulseLoopTheme(), toCardInputs(), PulseActivityWidget, PulseActivityWidgetReceiver, PulseDualMetricWidget, PulseDualMetricWidgetReceiver, PulseMetricWidget, PulseMetricWidgetReceiver (+2 more)
 
-### Community 194 - "PR #28 review findings — resume notes"
-Cohesion: 0.13
-Nodes (14): 1. Coach weather feature sends full-precision GPS to a third-party API, 4. Weather retry cooldown defeated in background/notification path, 5. SpO2 spot-poll during workout is ungated, no HR-restart, 6. LuckRing/TK18 first-pair byte hardcoded, 7. Pace floor far weaker than iOS, 8. Today coach-card tap loses conversational continuity, 9. Sleep carousel has no accessibility semantics, 🔴 High severity (+6 more)
+### Community 194 - "GpsRouteRecorder"
+Cohesion: 0.15
+Nodes (9): GpsRouteRecorder, RouteState, 1. Coach weather feature sends full-precision GPS to a third-party API, 🔴 High severity, ⚪ Informational (not regressions from this PR), 🟡 Low / cosmetic, Notes for resuming, PR #28 review findings — resume notes (+1 more)
 
 ### Community 198 - "Sync Services"
 Cohesion: 0.37
@@ -876,32 +844,32 @@ Nodes (3): clearPhoneStepsOnRow(), phoneStepRow(), EventPersistencePhoneWriteTes
 Cohesion: 0.11
 Nodes (5): RingClockStall, Pass, State, RingClockStallStore, RingClockStallTest
 
-### Community 201 - "CRPDriver"
-Cohesion: 0.18
-Nodes (7): CRPFrameAssembler, CRPDriver, 7. Do NOT port these three, 7a. Frame-assembler reset across reconnects, 7b. Half-open sleep-backfill loop, 7c. "Once per connection" comment corrections, 2026-08-22 triage (since `88c0f6b` → `439ca81`, 12 commits / 1 first-parent)
+### Community 201 - "CoachNotificationOutcome"
+Cohesion: 0.25
+Nodes (8): CoachNotificationOutcome, Sent, SkippedDisabled, SkippedDuplicate, SkippedNoData, SkippedNoSleepData, SkippedNoSlot, SkippedStaleData
+
+### Community 203 - "🟠 Medium severity"
+Cohesion: 0.29
+Nodes (7): 4. Weather retry cooldown defeated in background/notification path, 5. SpO2 spot-poll during workout is ungated, no HR-restart, 6. LuckRing/TK18 first-pair byte hardcoded, 7. Pace floor far weaker than iOS, 8. Today coach-card tap loses conversational continuity, 9. Sleep carousel has no accessibility semantics, 🟠 Medium severity
 
 ### Community 204 - "Notifications"
-Cohesion: 0.17
-Nodes (9): NotificationContextPacket, DayContext, GoalContext, MemoryContext, MetricStats, SleepContext, VitalsContext, WorkoutContext (+1 more)
+Cohesion: 0.13
+Nodes (13): CoachNotificationContent, CoachNotificationSlot, EVENING, MORNING, NotificationContextPacket, DayContext, GoalContext, MemoryContext (+5 more)
+
+### Community 205 - "Visual & UX Differences from iOS"
+Cohesion: 0.29
+Nodes (7): Activity, Data Architecture, Settings & Calibration, Simplified Ring Management, Sleep Score, Visual & UX Differences from iOS, Vitals Dashboard
 
 ### Community 207 - "Ring BLE Protocol"
 Cohesion: 0.35
 Nodes (3): SubscriptionSetupGate, Observed, SubscriptionSetupGateTest
 
-### Community 209 - "ActivityGpsPointEntity"
-Cohesion: 0.41
-Nodes (7): ActivityGpsPointEntity, ActivityTrackingProfile, RouteDistanceEngine, Accumulator, Splits, 2026-07-18 session (cont'd) — #57b RouteDistanceEngine (branch `iOS_sync_2026-07-16`), ✅ Verified clean (no action needed)
-
 ### Community 210 - "Ring BLE Protocol"
 Cohesion: 0.35
 Nodes (3): LuckRingHistorySyncTest, FakeWriter, Spy
 
-### Community 211 - "Notifications"
-Cohesion: 0.20
-Nodes (5): CoachSlotProductionEngine, CoachNotificationContent, CoachNotificationSlot, EVENING, MORNING
-
 ### Community 212 - "MqttProtocol"
-Cohesion: 0.23
+Cohesion: 0.24
 Nodes (3): MqttProtocol, ConnAck, MqttPacket
 
 ### Community 213 - "HeartRateZones"
@@ -909,7 +877,7 @@ Cohesion: 0.20
 Nodes (7): HeartRateZones, Zone, CARDIO, FAT_BURN, MAX, PEAK, REST
 
 ### Community 214 - "UI Components"
-Cohesion: 0.24
+Cohesion: 0.20
 Nodes (3): MarkdownLite(), mdInline(), MarkdownLiteTest
 
 ### Community 215 - "Coach Providers & Config"
@@ -917,8 +885,12 @@ Cohesion: 0.17
 Nodes (10): CoachProviderMode, BACKEND_PROXY, LOCAL_OPENAI_COMPAT, OFFLINE_STUB, USER_GEMINI_KEY, USER_MINIMAX_KEY, USER_OPENAI_KEY, USER_OPENCODE_GO_KEY (+2 more)
 
 ### Community 217 - "FramePending"
-Cohesion: 0.13
-Nodes (8): CommandAck, FirmwareRevision, FramePending, Unknown, 4. Validate the firmware string instead of coercing it, The bug, The fix, The tests
+Cohesion: 0.15
+Nodes (6): CommandAck, FramePending, Unknown, 4. Validate the firmware string instead of coercing it, The fix, The tests
+
+### Community 219 - "VitalCardState.kt"
+Cohesion: 0.05
+Nodes (22): MeasurementContext, ACTIVE, FASTING, POST_MEAL, RANDOM, RESTING, SLEEPING, UNKNOWN (+14 more)
 
 ### Community 220 - "Ring BLE Protocol"
 Cohesion: 0.18
@@ -929,7 +901,7 @@ Cohesion: 0.20
 Nodes (10): OpenCodeConsoleModel, CLAUDE_HAIKU, CLAUDE_OPUS, CLAUDE_SONNET, DEEPSEEK, GEMINI_ARGON, GEMINI_FLASH, GLM (+2 more)
 
 ### Community 224 - "EstimatedSpo2Test"
-Cohesion: 0.19
+Cohesion: 0.18
 Nodes (4): EstimatedSpo2, Sample, EstimatedSpo2Test, Ring
 
 ### Community 225 - "Notifications"
@@ -939,10 +911,6 @@ Nodes (8): SerializablePacket, SerializableDayContext, SerializableGoalContext, 
 ### Community 227 - "Ring BLE Protocol"
 Cohesion: 0.20
 Nodes (10): Stage, ACTIVITY, DONE, HEART_RATE, HRV, IDLE, SLEEP, SPO2 (+2 more)
-
-### Community 228 - "ActivityEventEntity"
-Cohesion: 0.27
-Nodes (3): ActivityEventEntity, StravaTCXBuilder, PauseInterval
 
 ### Community 230 - "MQTT Integration"
 Cohesion: 0.15
@@ -957,32 +925,32 @@ Cohesion: 0.42
 Nodes (3): DebugDao, DebugDatabaseRow, DebugTableCount
 
 ### Community 235 - ".enqueueWrite"
-Cohesion: 0.21
+Cohesion: 0.12
 Nodes (4): GattOp, CommandWrite, DescriptorWrite, Read
 
 ### Community 238 - ".calories"
 Cohesion: 0.31
 Nodes (3): MetricsProfileValues, WorkoutMetricsEngine, WorkoutMetricsEngineTest
 
+### Community 240 - "Test"
+Cohesion: 0.20
+Nodes (6): LocalModelCatalog, ModelInfo, Result, Failure, Success, LocalModelCatalogTest
+
 ### Community 243 - "UnitSystem"
 Cohesion: 0.05
-Nodes (20): UserGoalEntity, UnitConverter, UnitSystem, IMPERIAL, METRIC, GoalDraft, LocalizedDecimalInput, OnboardingProgressStore (+12 more)
+Nodes (15): UserGoalEntity, weightLabel(), GoalDraft, LocalizedDecimalInput, OnboardingProgressStore, OnboardingStep, BASELINE, GOALS (+7 more)
 
 ### Community 244 - "Grafana Cloud Integration"
-Cohesion: 0.20
+Cohesion: 0.22
 Nodes (7): Cadence and staleness, Configuration (`Settings → Grafana Cloud`), Exported fields, Grafana Cloud Integration, Metric layout, Security notes, Troubleshooting
 
 ### Community 247 - "PulseLoop Android"
-Cohesion: 0.18
-Nodes (11): PulseLoop Android, Известные проблемы, ИИ-коуч, Лицензия, Поддержка колец, Подключение кольца, Профиль и калибровка, Русский язык в приложении (+3 more)
+Cohesion: 0.17
+Nodes (12): PulseLoop Android, Известные проблемы, ИИ-коуч, Лицензия, Поддержка колец, Подключение кольца, Профиль и калибровка, Русский язык в приложении (+4 more)
 
 ### Community 248 - ".directive"
-Cohesion: 0.27
-Nodes (3): CoachLanguage, SummaryLanguageSignatureTest, Как устроен перевод (для разработчиков)
-
-### Community 253 - "DiagnosticsRetention"
 Cohesion: 0.31
-Nodes (3): DiagnosticsRetention, DiagnosticsRetentionTest, Recorder
+Nodes (3): CoachLanguage, SummaryLanguageSignatureTest, Как устроен перевод (для разработчиков)
 
 ### Community 255 - "Sync Services"
 Cohesion: 0.40
@@ -992,9 +960,9 @@ Nodes (5): Outcome, FAILED, REJECTED, RUNNING, SUCCEEDED
 Cohesion: 0.25
 Nodes (8): OpenCodeGoModel, CLAUDE_HAIKU, DEEPSEEK, GEMINI_ARGON, GLM, GLM_FLASH, GPT_LUNA, KIMI_PRO
 
-### Community 257 - "SettingsRowItem"
-Cohesion: 0.47
-Nodes (3): SettingsRow(), SettingsRowItem, SettingsSection()
+### Community 257 - "SettingsScreen"
+Cohesion: 0.19
+Nodes (6): DeviceHeroCard(), fallbackRingImage(), SettingsRow(), SettingsRowItem, SettingsSection(), SettingsScreen()
 
 ### Community 258 - "MiniMaxModel"
 Cohesion: 0.40
@@ -1004,21 +972,13 @@ Nodes (5): MiniMaxModel, M2, M21, M21_HIGHSPEED, M3
 Cohesion: 0.22
 Nodes (4): MqttTransport, TCP, WEBSOCKET, defaultPortFor()
 
-### Community 272 - "SourceQuality"
-Cohesion: 0.25
-Nodes (8): SourceQuality, ESTIMATED, GOOD, LOOSE_FIT, MOTION_ARTIFACT, NEEDS_CALIBRATION, STALE, UNKNOWN
-
 ### Community 273 - "Charts.kt"
-Cohesion: 0.06
-Nodes (13): BarChartPlot(), chartColor(), CoachChartView(), LineChartPlot(), ScatterPlot(), CoachResponseView(), NoteRow(), ActivityRing (+5 more)
+Cohesion: 0.04
+Nodes (10): CoachActionCardView(), CoachResponseView(), NoteRow(), WorkoutMapView(), MeasurePhase, ERROR, MEASURING, PREPARING (+2 more)
 
 ### Community 275 - "Faceless (screenless) health-band ODM survey — white-label sourcing"
 Cohesion: 0.29
 Nodes (6): 1. The headline finding: it's one shared reference design, 2. Grading rubric: the PPG/ECG chipset, not the metric list, 3. White-label ODM comparison (R10-class or better), 4. What this means for PulseLoop, Faceless (screenless) health-band ODM survey — white-label sourcing, Sources
-
-### Community 276 - ".message"
-Cohesion: 0.33
-Nodes (5): Problem, BLANK, MALFORMED, PUBLIC_CLEARTEXT, UNSUPPORTED_SCHEME
 
 ### Community 277 - "RWfit (#130) — rebuilt from the vendor app, 2026-08-09"
 Cohesion: 0.33
@@ -1028,24 +988,20 @@ Nodes (6): Deliberate quirk replication, One iOS error found, RWfit (#130) — r
 Cohesion: 0.40
 Nodes (5): AnalysisPhase, Analyzing, Failed, Input, Review
 
-### Community 279 - "MeasurePhase"
-Cohesion: 0.40
-Nodes (5): MeasurePhase, ERROR, MEASURING, PREPARING, RESULT
+### Community 280 - "Local / self-hosted LLM support for the AI Coach"
+Cohesion: 0.18
+Nodes (10): LocalCapabilityProbe, 1. What the engines actually implement, 5. Capability toggles, because local ≠ uniform, 5a. Self-discovery — why the toggles are probed, not looked up, 5b. Max tokens is derived from the context window, never copied from it, 6. Changes in this repo, Local / self-hosted LLM support for the AI Coach, Measured on a real server (vLLM 0.27.1, Qwen3.8-27B-INT8) (+2 more)
 
-### Community 280 - "5a. Self-discovery — why the toggles are probed, not looked up"
-Cohesion: 0.50
-Nodes (4): LocalCapabilityProbe, 5a. Self-discovery — why the toggles are probed, not looked up, 5b. Max tokens is derived from the context window, never copied from it, Measured on a real server (vLLM 0.27.1, Qwen3.8-27B-INT8)
-
-### Community 282 - "BarcodeScannerScreen"
+### Community 281 - "MetricPrefsStore"
 Cohesion: 0.22
-Nodes (5): awaitFuture(), BarcodeScannerDialog(), BarcodeScannerScreen(), object@L127, BarcodeSymbologies
+Nodes (3): MetricPrefsStore, CoachModelPicker(), MenuHeader()
 
 ### Community 288 - ".validate"
 Cohesion: 0.21
 Nodes (6): ManualActivityError, EndsInFuture, InvalidActivityType, InvalidDuration, ManualActivityService, ManualActivityServiceTest
 
 ### Community 290 - "YCBTHealthRecords"
-Cohesion: 0.21
+Cohesion: 0.18
 Nodes (3): YCBTHealthRecords, SleepSegment, YCBTBytes
 
 ### Community 291 - "Test"
@@ -1053,60 +1009,40 @@ Cohesion: 0.24
 Nodes (3): VitalsExporter, PendingKind, VitalsExporterFilteringTest
 
 ### Community 292 - "QRing BLE Stack vs PulseLoop — Comparative Analysis & Safe-Adoption Guide"
-Cohesion: 0.11
-Nodes (15): ColmiBytes, ColmiCommandID, ColmiUUIDs, 10. Source map (for re-verification), 1. The rings and who speaks what, 2. Wire framing (identical on both apps — verified), 3. Command reference (the opcodes this analysis touched), 4. Auto-HR — root cause and fix (+7 more)
-
-### Community 293 - "MeasurementContext"
-Cohesion: 0.25
-Nodes (8): MeasurementContext, ACTIVE, FASTING, POST_MEAL, RANDOM, RESTING, SLEEPING, UNKNOWN
+Cohesion: 0.09
+Nodes (16): ColmiDriver, ColmiBytes, ColmiCommandID, ColmiUUIDs, 10. Source map (for re-verification), 1. The rings and who speaks what, 2. Wire framing (identical on both apps — verified), 3. Command reference (the opcodes this analysis touched) (+8 more)
 
 ### Community 295 - "RingRestartStep"
-Cohesion: 0.24
-Nodes (8): RingClockStallCard(), RingRestartDialog(), RingRestartStep, CHARGE, CONFIRM, NONE, NOT_CONNECTED, UNSUPPORTED
+Cohesion: 0.15
+Nodes (11): RestartResult, NOT_CONNECTED, SENT, UNSUPPORTED, RingRestartDialog(), RingRestartStep, CHARGE, CONFIRM (+3 more)
 
-### Community 296 - "RingConnectionState"
-Cohesion: 0.12
-Nodes (16): DeviceStateChanged, RingConnectionState, CONNECTED, CONNECTING, DISCONNECTED, FAILED, IDLE, RECONNECTING (+8 more)
-
-### Community 297 - "MealAnalysisDialog"
-Cohesion: 0.33
-Nodes (5): decodeSubsampled(), decodeSubsampledUri(), EditRow(), MealAnalysisDialog(), mealTypeLabel()
+### Community 296 - "r"
+Cohesion: 0.05
+Nodes (23): CoachSummarySchema, RingConnectionState, CONNECTED, CONNECTING, DISCONNECTED, FAILED, IDLE, RECONNECTING (+15 more)
 
 ### Community 299 - "RawPacket"
 Cohesion: 0.29
 Nodes (4): PacketDirection, INCOMING, OUTGOING, RawPacket
 
-### Community 301 - "SleepQualityLabel"
-Cohesion: 0.40
-Nodes (5): SleepQualityLabel, EXCELLENT, FAIR, GOOD, NEEDS_WORK
-
-### Community 302 - "Period"
-Cohesion: 0.40
-Nodes (4): Period, DAY, MONTH, WEEK
-
-### Community 303 - "ResetAction"
-Cohesion: 0.50
-Nodes (4): ResetAction, ResetAppData, UnpairAndReset, UnpairRing
-
 ## Knowledge Gaps
 - **493 isolated node(s):** `InvalidUrl`, `RateLimited`, `SkippedDisabled`, `SkippedDuplicate`, `SkippedNoData` (+488 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1302 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **117 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1305 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **107 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PulseLoopDatabase` connect `PulseLoopDatabase` to `Room DAOs & Queries`, `CoachViewModel`, `MealAnalysisSheet.kt`, `Second pass (2026-07-20, continuation)`, `VitalDetailViewModel`, `Room DAOs & Queries`, `HealthConnectExportWorker.kt`, `User Preferences`, `CoachNotificationSlotRunner.kt`, `OnboardingScreen.kt`, `Settings & UI Screens`, `StravaTokenStore`, `WorkoutSummaryScreen.kt`, `Core / Device + NutritionExporter`, `MQTT Integration`, `Settings & UI Screens`, `.validate`, `Test`, `ActivityBucketEntity`, `Sync Services`, `AppServices`, `L10n`, `ToolResult`, `ActivitySessionEntity`, `Data Layer`, `WidgetSnapshotPublisher.kt`, `SleepStageBlockEntity`, `ActivityGpsPointEntity`, `Notifications`, `Coach / CoachClientResolver + Resolution`, `Ring BLE Protocol`, `CoachViewModel`, `ActivityEventEntity`, `HealthConnectExporter.kt`, `DiagnosticsViewModel.kt`, `Room Entities`, `UnitSystem`, `EventPersistenceSubscriber`, `CoachSummaryEntity`, `ScheduledSpo2Worker`, `HealthConnectPrefsStore`?**
-  _High betweenness centrality (0.128) - this node is a cross-community bridge._
+- **Why does `PulseLoopDatabase` connect `PulseLoopDatabase` to `Room DAOs & Queries`, `MealAnalysisSheet.kt`, `CoachNotificationSlotRunner.kt`, `VitalDetailViewModel`, `Room DAOs & Queries`, `.profile`, `HealthConnectExportWorker.kt`, `User Preferences`, `ApiKeyStore`, `dispatchers`, `Charts.kt`, `OnboardingScreen.kt`, `SettingsSubScreens.kt`, `StravaTokenStore`, `WorkoutSummaryScreen.kt`, `Core / Device + NutritionExporter`, `MQTT Integration`, `Settings & UI Screens`, `.validate`, `Test`, `ActivityBucketEntity`, `r`, `Sync Services`, `AppServices`, `.build`, `NutritionScreen.kt`, `ApiKeyStore`, `ActivitySessionEntity`, `MeasurementDeletionDao`, `Data Layer`, `WidgetSnapshotPublisher.kt`, `GpsRouteRecorder`, `SleepStageBlockEntity`, `Ring BLE Protocol`, `ActivityScreen.kt`, `Coach / CoachClientResolver + Resolution`, `Ring BLE Protocol`, `CoachViewModel`, `MeasurementKind`, `CoachDataAccess`, `DebugScreen.kt`, `Room Entities`, `UnitSystem`, `iOS → Android Sync Ledger`, `EventPersistenceSubscriber`, `CoachSummaryEntity`, `ScheduledSpo2Worker`?**
+  _High betweenness centrality (0.147) - this node is a cross-community bridge._
 - **Are the 15 inferred relationships involving `RingBLEClient` (e.g. with `Connecting must never delete stored history` and `Diagnostics masking keeps the routing header (issue #58)`) actually correct?**
   _`RingBLEClient` has 15 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `InvalidUrl`, `RateLimited`, `SkippedDisabled` to the rest of the system?**
   _493 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Room DAOs & Queries` be split into smaller, more focused modules?**
-  _Cohesion score 0.030303030303030304 - nodes in this community are weakly interconnected._
-- **Why does `Port priority — open items (as of 2026-08-08)` connect `ActivitySessionEntity` to `Room DAOs & Queries`, `RingDecoder`, `Ring BLE Protocol`, `Second pass (2026-07-20, continuation)`, `Coach / CoachSleepSyncGate + CoachSleepSyncGateTest`, `Ring BLE Protocol`, `r`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `PulseLoopDatabase`, `Test`, `Ring BLE Protocol`, `CoachNotificationSlotRunner.kt`, `Coach Providers & Config`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Settings & UI Screens`, `RingEncoder`, `Ring BLE Protocol`, `Ring BLE Protocol`, `ColmiSyncEngine`, `ActivityBucketEntity`, `Sync Services`, `Ring BLE Protocol`, `ApiKeyStore`, `Settings & UI Screens`, `Ring BLE Protocol`, `CRPDriver`, `Ring BLE Protocol`, `Ring BLE Protocol`, `ActivityGpsPointEntity`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Coach / CoachVarietyHints + CoachVarietyHintsTest`, `Coach / CoachClientResolver + Resolution`, `Sync Services`, `Sync Services`, `.enqueueWrite`, `JringClock`, `UnitSystem`, `iOS → Android Sync Ledger`, `EventPersistenceSubscriber`, `CoachSummaryEntity`?**
+  _Cohesion score 0.029325243610957896 - nodes in this community are weakly interconnected._
+- **Why does `Port priority — open items (as of 2026-08-08)` connect `ActivitySessionEntity` to `RingDecoder`, `Ring BLE Protocol`, `Second pass (2026-07-20, continuation)`, `Coach / CoachSleepSyncGate + CoachSleepSyncGateTest`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `.profile`, `Ring BLE Protocol`, `PulseLoopDatabase`, `Ring BLE Protocol`, `CoachAttachmentStore.kt`, `ApiKeyStore`, `Coach Providers & Config`, `Ring BLE Protocol`, `RingEncoder`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `RingSyncWorker`, `ActivityBucketEntity`, `Sync Services`, `CRP (Colmi R11) driver hardening — implementation plan`, `Ring BLE Protocol`, `Settings & UI Screens`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Ring BLE Protocol`, `Coach / CoachVarietyHints + CoachVarietyHintsTest`, `Sync Services`, `Sync Services`, `.enqueueWrite`, `JringClock`, `iOS → Android Sync Ledger`, `EventPersistenceSubscriber`, `CoachSummaryEntity`?**
   _High betweenness centrality (0.104) - this node is a cross-community bridge._
 - **Are the 15 inferred relationships involving `RingSyncCoordinator` (e.g. with `Deleting a reading needs a tombstone, not just a DELETE (issue #60)` and `Diagnostics masking keeps the routing header (issue #58)`) actually correct?**
   _`RingSyncCoordinator` has 15 INFERRED edges - model-reasoned connections that need verification._
-- **Should `QuietHoursPrefsTest` be split into smaller, more focused modules?**
-  _Cohesion score 0.0680672268907563 - nodes in this community are weakly interconnected._
+- **Should `RingDecoder` be split into smaller, more focused modules?**
+  _Cohesion score 0.14518002322880372 - nodes in this community are weakly interconnected._
