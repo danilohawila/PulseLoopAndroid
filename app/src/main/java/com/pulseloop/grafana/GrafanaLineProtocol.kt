@@ -63,7 +63,6 @@ object GrafanaLineProtocol {
                 "${escapeTagOrKey(entry.key)}=${entry.value}"
             })
         }
-    }
 
     /**
      * Collects the exportable field map from the snapshot, gated to [activeSensors]'s
