@@ -316,6 +316,19 @@ class RingSyncCoordinator(
         }
     }
 
+    /** Called on Main before a scheduled jring measurement. The UI progress can expire early. */
+    suspend fun awaitJringHistoryDrain(): Boolean {
+        val targetEngine = engine as? JringSyncEngine ?: return false
+        // CONNECTED is visible before the onConnected callback runs. Start the same
+        // idempotent sequence here so an idle pager can't be mistaken for a finished pass.
+        runStartupSequence()
+        startupJob?.join()
+        while (isConnected && engine === targetEngine && targetEngine.isHistorySyncRunning) {
+            delay(250)
+        }
+        return isConnected && engine === targetEngine
+    }
+
     /** The persisted per-device measurement config, or null when the user never saved one. */
     private suspend fun loadMeasurementSettings(): MeasurementSettings? =
         loadPersistedMeasurementSettings(db)

@@ -126,6 +126,7 @@ class JringSyncEngine(
     private val historySync: JringHistorySync = JringHistorySync(writer),
 ) : RingSyncEngine {
     override val supportsCombinedMeasurement: Boolean = true
+    val isHistorySyncRunning: Boolean get() = historySync.isRunning
     private val encoder = RingEncoder
 
     /** The ring's self-reported feature bits (0x20 reply), or `null` if it never answered.

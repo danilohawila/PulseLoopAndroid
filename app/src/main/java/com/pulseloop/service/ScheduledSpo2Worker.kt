@@ -60,6 +60,7 @@ class ScheduledSpo2Worker(
         private const val CONNECT_TIMEOUT_MS = 45_000L
         /** Startup history has to drain before the sensor is taken — the ring serves one thing at a time. */
         private const val SYNC_DRAIN_TIMEOUT_MS = 45_000L
+        private const val JRING_SYNC_DRAIN_TIMEOUT_MS = 90_000L
 
         @Volatile
         var isMeasuring: Boolean = false
@@ -206,20 +207,40 @@ class ScheduledSpo2Worker(
      * [ScheduledSpo2Slots.nextClear].
      */
     private suspend fun measureInternal(db: PulseLoopDatabase, ringInterval: Int, isJring: Boolean = false): Boolean {
+        // An overdue jring slot can be released as the Activity opens, before AppServices
+        // exists or GATT notifications are ready. Give the app's own reconnect time to finish.
+        if (isJring && isAppForeground()) {
+            withTimeoutOrNull(CONNECT_TIMEOUT_MS) {
+                while (isAppForeground() && AppServices.peek()?.bleClient?.isConnected != true) {
+                    delay(250)
+                }
+            }
+        }
         // The app's own link, if it has one: a second client can't connect while it holds GATT.
         AppServices.peek()?.coordinator?.let { coordinator ->
             val ran = withContext(Dispatchers.Main) {
                 if (!coordinator.isConnected) return@withContext false
                 // A workout polls SpO₂ itself, and a measurement in flight holds the sensor.
-                if (!coordinator.workoutHRActive) {
-                    if (isJring) coordinator.measureCombined() else coordinator.measureSpO2Only()
+                if (isJring) {
+                    if (!awaitJringHistoryDrain(coordinator)) {
+                        return@withContext true
+                    }
+                    if (!coordinator.workoutHRActive) {
+                        coordinator.measureCombined()
+                        enqueueExports()
+                    }
+                } else if (!coordinator.workoutHRActive) {
+                    coordinator.measureSpO2Only()
                 }
                 true
             }
             if (ran) return true
         }
         // The app is opening and owns the connection it is about to make.
-        if (isAppForeground()) return true
+        if (isAppForeground()) {
+            if (isJring) Log.i(TAG, "Skipped jring combined measurement: app link not ready")
+            return true
+        }
 
         val client = RingBLEClient(applicationContext, transientOwner = true)
         if (!client.hasPermissions()) { client.destroy(); return true }
@@ -250,11 +271,12 @@ class ScheduledSpo2Worker(
             }
             if (!coordinator.isConnected) return true
 
-            // runStartupSequence opens the progress just after connect; wait for it to open, then
-            // to drain (the same wait factoryResetRing uses before it takes the ring).
-            withTimeoutOrNull(3_000L) { coordinator.syncProgress.first { it != null } }
-            withTimeoutOrNull(SYNC_DRAIN_TIMEOUT_MS) {
-                coordinator.syncProgress.first { it == null || it >= 100 }
+            if (!isJring) {
+                // Wait for the startup progress to open, then give it time to drain.
+                withTimeoutOrNull(3_000L) { coordinator.syncProgress.first { it != null } }
+                withTimeoutOrNull(SYNC_DRAIN_TIMEOUT_MS) {
+                    coordinator.syncProgress.first { it == null || it >= 100 }
+                }
             }
             delay(800)
             // Hand the ring over to the app if it opened meanwhile; once measuring, finish — the
@@ -269,7 +291,12 @@ class ScheduledSpo2Worker(
                 return false
             }
             if (isJring) {
-                withContext(Dispatchers.Main) { coordinator.measureCombined() }
+                val measured = withContext(Dispatchers.Main) {
+                    if (!awaitJringHistoryDrain(coordinator) || isAppForeground()) return@withContext false
+                    coordinator.measureCombined()
+                    true
+                }
+                if (!measured) return true
                 Log.i(TAG, "Scheduled jring combined vitals measurement completed")
             } else {
                 val value = withContext(Dispatchers.Main) { coordinator.measureSpO2Only() }
@@ -277,8 +304,7 @@ class ScheduledSpo2Worker(
             }
             // The stop frame is only enqueued; let it reach the ring before the link closes.
             client.awaitOpsFlushed()
-            com.pulseloop.mqtt.MqttExportWorker.enqueue(applicationContext)
-            com.pulseloop.grafana.GrafanaCloudExportWorker.enqueue(applicationContext)
+            enqueueExports()
             return true
         } finally {
             withContext(NonCancellable) {
@@ -294,6 +320,19 @@ class ScheduledSpo2Worker(
                 }
             }
         }
+    }
+
+    private suspend fun awaitJringHistoryDrain(coordinator: RingSyncCoordinator): Boolean {
+        val ready = withTimeoutOrNull(JRING_SYNC_DRAIN_TIMEOUT_MS) {
+            coordinator.awaitJringHistoryDrain()
+        } == true
+        if (!ready) Log.i(TAG, "Skipped jring combined measurement: history or link not ready")
+        return ready
+    }
+
+    private fun enqueueExports() {
+        com.pulseloop.mqtt.MqttExportWorker.enqueue(applicationContext)
+        com.pulseloop.grafana.GrafanaCloudExportWorker.enqueue(applicationContext)
     }
 
     private suspend fun isAppForeground(): Boolean = withContext(Dispatchers.Main.immediate) {
